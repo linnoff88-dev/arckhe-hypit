@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypit — clona videos virales con agentes de IA</title>
+<meta name="description" content="Guía INEMA de Hypit: el agente lee un video viral y rehace todo el flujo (voz, subtítulos, b-roll y efectos) como un proyecto editable. Instalación, prueba local sin API y qué aprovechar.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/hypit/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/hypit/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/hypit/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#fde047; --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#854d0e; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light pre{background:#0e0e14;color:#d6d6e0}
+  body.light pre .c{color:#8a8a98}
+  body.light pre .k{color:#fde047}
+  body.light .btn{background:#FACC15}
+  body.light .step .b{background:#FACC15}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code,pre{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  body.light nav{background:rgba(246,247,249,.85)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro:hover{filter:brightness(1.15)}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:1000px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.18),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;display:block}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .card pre{margin:.9em 0 0}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+  .step>div,.card{min-width:0}
+  p code,li code,td code{overflow-wrap:anywhere}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:1.12rem;margin-bottom:.3em}
+  .step p{color:var(--mut);margin:.2em 0 .7em}
+  .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:560px}
+  @media(max-width:680px){.ex{grid-template-columns:1fr}}
+  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .ex figure img{width:100%;display:block}
+  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border:none}
+  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+  .phase .d strong{display:block;margin-bottom:.2em}
+  .phase .d span{color:var(--mut);font-size:.92rem}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="emoji">🎬</span> Hypit</a>
+  <span class="sep">|</span>
+  <span class="clubpro">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <div class="links">
+    <a class="sec" href="#oque">Qué es</a>
+    <a class="sec" href="#fluxo">Cómo funciona</a>
+    <a class="sec" href="#guia">Guía de uso</a>
+    <a class="sec" href="#limites">Límites</a>
+    <a class="sec" href="#roadmap">Para INEMA</a>
+    <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
+    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/hypit" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="chip">Video con agentes · fork INEMA</span>
+      <h1>Clona el video <span class="amb">viral</span>, no solo el guion</h1>
+      <p class="lead">Tú entregas un video y el agente rehace todo el flujo como un proyecto editable: voz, subtítulos, b-roll y efectos.</p>
+      <div class="cta">
+        <a class="btn" href="#guia">Empezar la guía</a>
+        <a class="btn ghost" href="https://github.com/inematds/hypit" target="_blank" rel="noopener">Ver en GitHub</a>
+      </div>
+    </div>
+    <figure><img src="../assets/banner-es.jpg" alt="Banner Hypit: clona lo viral"></figure>
+  </div>
+</header>
+
+<section id="resumo" class="resumo"><div class="wrap">
+  <span class="chip">En resumen</span>
+  <p>Hypit es una herramienta de código abierto que enseña a agentes como Claude Code y Codex a producir video. Tú muestras un video de referencia y el agente arma un proyecto con la misma forma de funcionar: el guion, las imágenes, la voz, los subtítulos y las animaciones, todo amarrado a las palabras habladas. Sirve para quien hace videos cortos y quiere variaciones rápidas (otro presentador, otro tema, otro idioma). Para ejecutarlo se necesita Node, pnpm y FFmpeg; las partes de video e imagen generadas por IA usan servicios de pago, pero la animación hecha en código se renderiza en local, sin costo. Este es un fork de <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, probado en el servidor de INEMA.</p>
+</div></section>
+
+<section id="oque"><div class="wrap">
+  <span class="chip">Qué es</span>
+  <h2>Un video se convierte en un proyecto que se rehace</h2>
+  <p class="sub">En vez de editar en la línea de tiempo, el agente escribe un archivo de texto (SVML) que describe el video. Si cambia la voz, lo demás la acompaña.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las seis partes de Hypit: referencia, guion SVML, palabra ancla, subtítulos karaoke, render local y variaciones" loading="lazy" style="width:100%;display:block"></figure>
+  <div class="grid g3">
+    <div class="card"><h3>🎯 Clona el sistema, no el texto</h3><p>El agente ve la referencia, la transcribe con el tiempo de cada palabra y anota por qué cada corte, imagen y subtítulo aparece donde aparece.</p></div>
+    <div class="card"><h3>🔗 Eventos atados a la palabra</h3><p>En el guion, <code>@{trofeu} … @{/trofeu}</code> marca cuándo una imagen entra y sale. Si la frase cambia o pasa a otro idioma, el tiempo se ajusta solo.</p></div>
+    <div class="card"><h3>♻️ Una base, muchas variaciones</h3><p>Cambia el presentador, el gancho, el producto o el idioma y renderiza de nuevo, reutilizando el material que no cambió.</p></div>
+  </div>
+</div></section>
+
+<section id="fluxo"><div class="wrap">
+  <span class="chip">Cómo funciona</span>
+  <h2>De la referencia al MP4</h2>
+  <p class="sub">El agente usa la skill <code>/hypit</code> para leer la referencia y escribir el proyecto; la CLI <code>hypit</code> verifica y renderiza.</p>
+  <div class="flow">
+    <span>Video de referencia</span><span class="arr">→</span>
+    <span>Transcripción con tiempo por palabra</span><span class="arr">→</span>
+    <span>Lectura de por qué funciona</span><span class="arr">→</span>
+    <span>Proyecto SVML</span><span class="arr">→</span>
+    <span>hypit check</span><span class="arr">→</span>
+    <span>hypit build</span><span class="arr">→</span>
+    <span>final.video (MP4)</span>
+  </div>
+  <div class="grid g3" style="margin-top:26px">
+    <div class="card"><h3>SVML</h3><p>Archivo tipo HTML con guion, pedidos de imagen/voz/video, clips, subtítulos y componentes visuales.</p></div>
+    <div class="card"><h3>Componentes</h3><p>Paquetes de diseño y movimiento: marcador de ranking, subtítulos karaoke, sticker de comentario, pantalla dividida de podcast.</p></div>
+    <div class="card"><h3>Runtime</h3><p>Define dónde corre cada etapa: render de HTML en un Chrome sin ventana + FFmpeg local, o servicios de generación externos.</p></div>
+  </div>
+</div></section>
+
+<section id="pre"><div class="wrap">
+  <span class="chip">Requisitos previos</span>
+  <h2>Qué se necesita en la máquina</h2>
+  <p class="sub">Para la prueba local de esta guía no se paga nada. Probado el 15/10/2026 en un servidor Linux ARM (NVIDIA GB10).</p>
+  <div class="grid g3">
+    <div class="card"><h3>Node 22.15+ y pnpm 10</h3><p>Usamos Node 24 y pnpm 10.33.</p><pre><span class="k">node</span> -v; <span class="k">pnpm</span> -v</pre></div>
+    <div class="card"><h3>FFmpeg</h3><p>Monta el video final y lee los medios.</p><pre><span class="k">ffmpeg</span> -version | head -1</pre></div>
+    <div class="card"><h3>Chrome sin ventana</h3><p>Dibuja los cuadros. En x86 Hypit descarga el suyo; en ARM apunta al de Playwright (paso 4).</p><pre><span class="k">npx</span> playwright install chromium-headless-shell</pre></div>
+  </div>
+</div></section>
+
+<section id="guia"><div class="wrap">
+  <span class="chip">Guía de uso · paso a paso</span>
+  <h2>Del clon al primer video, sin API</h2>
+  <p class="sub">El ejemplo <code>chat.svml</code> es una animación de chat de 8 s dibujada solo en código. No usa guion hablado, IA de imagen ni video de origen.</p>
+
+  <div class="step"><div class="b">1</div><div>
+    <h3>Clona e instala</h3>
+    <p>La instalación solo descarga paquetes de JavaScript; no descarga navegador.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/hypit</span>
+<span class="k">cd</span> hypit
+<span class="k">pnpm install</span> --frozen-lockfile</pre>
+  </div></div>
+
+  <div class="step"><div class="b">2</div><div>
+    <h3>Compila los tipos y el componente del ejemplo</h3>
+    <p>El componente <code>@example/chat-scene</code> es el que dibuja los mensajes.</p>
+<pre><span class="k">pnpm</span> build:public-types
+<span class="k">pnpm</span> --filter @example/chat-scene build</pre>
+  </div></div>
+
+  <div class="step"><div class="b">3</div><div>
+    <h3>Verifica el proyecto</h3>
+    <p><code>check</code> valida el SVML y no llama a ningún servicio.</p>
+<pre><span class="k">node</span> bin/hypit.mjs check examples/semantic-composition/chat.svml \
+  --project examples/semantic-composition
+<span class="c"># ✓ Source is valid · Outputs 11</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">4</div><div>
+    <h3>Solo en ARM: apunta el Chrome</h3>
+    <p>Hypit intenta usar un Chrome x86 que no existe en ARM (error <code>MANAGED_PROGRAM_DOWN</code>). Crea un runtime con <code>chromePath</code> apuntando al headless ARM de Playwright. En x86, omite este paso y usa <code>hypit.runtime.json</code>.</p>
+<pre><span class="c"># examples/semantic-composition/hypit.runtime.arm.json</span>
+{
+  "format": "hypit.runtime-local@1",
+  "dataRoot": ".hypit/runtimes/local",
+  "endpoints": {
+    "media.local": { "use": "@hypit/media-local", "config": { "defaultConcurrency": 2 } },
+    "html.local": { "use": "@hypit/provider-html-local", "config": { "workers": 2,
+      "chromePath": <span class="s">"~/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux-arm64/chrome-headless-shell"</span> } }
+  }
+}
+<span class="c"># cambia ~ por la ruta absoluta de tu carpeta personal</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">5</div><div>
+    <h3>Renderiza</h3>
+    <p>Aquí tardó cerca de 10 s para 240 cuadros.</p>
+<pre><span class="k">node</span> bin/hypit.mjs build examples/semantic-composition/chat.svrun \
+  --project examples/semantic-composition \
+  --runtime examples/semantic-composition/hypit.runtime.arm.json --follow
+<span class="c"># ✓ Build complete · Build bld_...</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">6</div><div>
+    <h3>Exporta el MP4</h3>
+    <p>Usa el id del build que apareció en el paso anterior.</p>
+<pre><span class="k">node</span> bin/hypit.mjs get <span class="s">bld_...</span> --output final.video \
+  --project examples/semantic-composition --to chat.mp4
+<span class="c"># 540×960, 8 s, h264 + aac</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">7</div><div>
+    <h3>Pídeselo al agente</h3>
+    <p>Instala la skill en Claude Code o en Codex y describe el video, con o sin referencia.</p>
+<pre><span class="k">npx skills add</span> hypit-ai/hypit -g
+<span class="c"># dentro del agente:</span>
+/hypit Clona este video: /ruta/video.mp4 y cambia el tema por herramientas de IA
+/hypit Haz un video de ranking que ponga a INEMA.CLUB en el S tier</pre>
+  </div></div>
+</div></section>
+
+<section id="exemplos"><div class="wrap">
+  <span class="chip">Ejemplos</span>
+  <h2>Lo que salió en nuestra prueba</h2>
+  <p class="sub">Cuadros del <code>chat.mp4</code> renderizado en el servidor de INEMA, sin ninguna llamada a una API.</p>
+  <div class="ex">
+    <figure><img src="../assets/ex1.jpg" alt="Cuadro a los 2,5 s: primeros mensajes del chat" loading="lazy"><figcaption>2,5 s: los mensajes llegan en los tiempos definidos en el SVML.</figcaption></figure>
+    <figure><img src="../assets/ex2.jpg" alt="Cuadro a los 6 s: cuatro mensajes en pantalla" loading="lazy"><figcaption>6 s: la escena completa es un componente HTML/CSS que sigue siendo editable.</figcaption></figure>
+  </div>
+  <p class="sub" style="margin-top:22px">Los ejemplos virales del proyecto original (ranking de fútbol, podcast, entrevista callejera) costaron cerca de US$ 1 cada uno, con video e imagen generados por servicios de pago. Mira la carpeta <a href="https://github.com/inematds/hypit/tree/main/examples" target="_blank" rel="noopener">examples/</a>.</p>
+</div></section>
+
+<section id="limites"><div class="wrap">
+  <span class="chip">Límites</span>
+  <h2>Qué saber antes de usarlo</h2>
+  <p class="sub">Lo que pesamos al probar.</p>
+  <div class="grid g3">
+    <div class="card"><h3>💳 La generación es de pago</h3><p>Los clones virales usan Seedance (video), GPT Image (imagen) y Fish Audio o ElevenLabs (voz), mediante una cuenta propia en cada servicio. Sin ellos, queda lo que es local: transcripción WhisperX, animación en código y FFmpeg.</p></div>
+    <div class="card"><h3>📜 Licencia con condiciones</h3><p>Apache 2.0 modificada: el uso propio, incluso comercial, es libre. Ofrecerlo como servicio a terceros o revenderlo exige una licencia comercial, y no se puede quitar el nombre ni el logo de la CLI. Los videos generados son tuyos.</p></div>
+    <div class="card"><h3>🧩 Un motor más</h3><p>Es un motor de video completo. Quien ya usa HyperFrames u otro motor puede aprovechar las ideas sin cambiar de herramienta.</p></div>
+  </div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <span class="chip">Para INEMA</span>
+  <h2>Lo que vamos a estudiar a partir de él</h2>
+  <p class="sub">Ideas anotadas para los motores de video de INEMA. Ninguna se ha aplicado todavía.</p>
+  <div class="phase"><div class="tag">Idea 1</div><div class="d"><strong>Cue atado a la palabra</strong><span>Marcar en el guion dónde entra y sale cada imagen, para que el tiempo acompañe la voz y las traducciones EN/ES.</span></div></div>
+  <div class="phase"><div class="tag">Idea 2</div><div class="d"><strong>Lectura de la referencia</strong><span>Su guion para entender por qué un video engancha: cada elemento ligado a la palabra a la que sirve.</span></div></div>
+  <div class="phase"><div class="tag">Idea 3</div><div class="d"><strong>Formatos listos</strong><span>Ranking/tier list, podcast en pantalla dividida, entrevista callejera, talking head, short dramático y demo narrada.</span></div></div>
+  <div class="phase"><div class="tag">Idea 4</div><div class="d"><strong>Variaciones en lote</strong><span>Un video base que genera varios ganchos e idiomas sin rehacer lo que no cambió.</span></div></div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="pill">TypeScript</div><div class="pill">SVML</div><div class="pill">Chrome headless</div><div class="pill">FFmpeg</div>
+    <p style="margin-top:18px">Hypit © 2026 Hypit.AI, licencia Hypit Open Source · fork
+      <a href="https://github.com/inematds/hypit">inematds/hypit</a> · original
+      <a href="https://github.com/hypit-ai/hypit">hypit-ai/hypit</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var KEY='hypit-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>

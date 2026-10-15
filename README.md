@@ -1,3 +1,21 @@
+# Hypit — fork INEMA
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+[![Hypit: clone o viral](guia/assets/banner.jpg)](https://inematds.github.io/hypit/guia/)
+
+## O que é
+
+O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo.
+
+## 📖 Guia de uso
+
+Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://inematds.github.io/hypit/guia/**
+
+Este repositório é um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hypit), mantido sob a mesma [licença](LICENSE) (© 2026 Hypit.AI). O README original segue abaixo, sem alterações.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/public/hypit-logo-light.svg">
