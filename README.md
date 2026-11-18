@@ -1,18 +1,24 @@
-# Hypit — fork INEMA
+﻿# Hypit â€” fork INEMA
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
+
+
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 [![Hypit: clone o viral](guia/assets/banner.jpg)](https://inematds.github.io/hypit/guia/)
 
-## O que é
+## O que Ã©
 
-O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo.
+O Hypit Ã© uma ferramenta de cÃ³digo aberto que ensina agentes como o Claude Code e o Codex a produzir vÃ­deo. VocÃª mostra um vÃ­deo de referÃªncia e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animaÃ§Ãµes, tudo amarrado Ã s palavras faladas. Serve para quem faz vÃ­deo curto e quer variaÃ§Ãµes rÃ¡pidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vÃ­deo e imagem gerados por IA usam serviÃ§os pagos, mas animaÃ§Ã£o feita em cÃ³digo renderiza local, sem custo.
 
-## 📖 Guia de uso
+## ðŸ“– Guia de uso
 
 Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://inematds.github.io/hypit/guia/**
 
-Este repositório é um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hypit), mantido sob a mesma [licença](LICENSE) (© 2026 Hypit.AI). O README original segue abaixo, sem alterações.
+Este repositÃ³rio Ã© um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hypit), mantido sob a mesma [licenÃ§a](LICENSE) (Â© 2026 Hypit.AI). O README original segue abaixo, sem alteraÃ§Ãµes.
 
 ---
 
@@ -33,7 +39,7 @@ Este repositório é um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hyp
   &nbsp;&bull;&nbsp;
   <a href="https://hypit.ai/guide/develop/"><strong>Develop</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="./README.zh-CN.md"><strong>简体中文</strong></a>
+  <a href="./README.zh-CN.md"><strong>ç®€ä½“ä¸­æ–‡</strong></a>
 </p>
 
 <p align="center">
@@ -61,7 +67,7 @@ Este repositório é um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hyp
 </p>
 
 <p align="center">
-  ⭐ <em>Help more people find Hypit and grow the community. Star this repo!</em>
+  â­ <em>Help more people find Hypit and grow the community. Star this repo!</em>
 </p>
 
 ## Hypit
@@ -87,14 +93,14 @@ Hypit is free to use; your Coding Agent and model services have their own accoun
 HypiHub is our recommended hosted model service. You can also use your own API or local models;
 tell your agent the service name and API documentation so it can set up the appropriate connection.
 
-[Agent environments and entry partners](./docs/guide/agents.md) ·
+[Agent environments and entry partners](./docs/guide/agents.md) Â·
 [Model and deployment services](./docs/guide/service-partners.md)
 
 ## Examples
 
 ### UGC
 
-[Generation source](examples/ranking-football/reference.svml) · [Run and production notes](examples/ranking-football/README.md)
+[Generation source](examples/ranking-football/reference.svml) Â· [Run and production notes](examples/ranking-football/README.md)
 
 <table>
   <tr>
@@ -110,13 +116,13 @@ tell your agent the service name and API documentation so it can set up the appr
     <td width="28%"><video src="https://github.com/user-attachments/assets/9ba050f6-355d-460c-b684-7344cf49c051" controls muted></video></td>
   </tr>
   <tr>
-    <td colspan="4"><p><b>"GOAT DEBATE"</b> — a 20-second football tier list that puts Ronaldo in D and Messi in S. Two Seedance 2 Mini 720p trolling A-rolls, a 2K goth girl portrait and ten 1K brain-rot B-rolls by GPT Image 2, WhisperX word alignment, a sound-synced ranking board, color-box karaoke captions, buttery-smooth animation and catchy background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap the narrator to banana cat, flip the rankings and Ronaldo becomes GOAT, or replace all players with tech founders — same viral structure, different viral video.</p><p>Total cost: <b>$1.15</b>.</p></td>
+    <td colspan="4"><p><b>"GOAT DEBATE"</b> â€” a 20-second football tier list that puts Ronaldo in D and Messi in S. Two Seedance 2 Mini 720p trolling A-rolls, a 2K goth girl portrait and ten 1K brain-rot B-rolls by GPT Image 2, WhisperX word alignment, a sound-synced ranking board, color-box karaoke captions, buttery-smooth animation and catchy background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap the narrator to banana cat, flip the rankings and Ronaldo becomes GOAT, or replace all players with tech founders â€” same viral structure, different viral video.</p><p>Total cost: <b>$1.15</b>.</p></td>
   </tr>
 </table>
 
 ### Podcast
 
-[Generation source](examples/podcast/reference.svml) · [Run and production notes](examples/podcast/README.md)
+[Generation source](examples/podcast/reference.svml) Â· [Run and production notes](examples/podcast/README.md)
 
 <table>
   <tr>
@@ -132,13 +138,13 @@ tell your agent the service name and API documentation so it can set up the appr
     <td width="28%"><video src="https://github.com/user-attachments/assets/92f9bf8b-4f83-4d9b-a0e8-ca27fab2cc94" controls muted></video></td>
   </tr>
   <tr>
-    <td colspan="4"><p><b>"DAILY CREATINE"</b> — an 18-second podcast clip where a muscle barbie forces creatine on a skinny college kid. Three confrontational A-rolls and an aspirational lifestyle B-roll by Seedance 2 Mini 720p, two 2K AI character portraits and three 1K montage panels by GPT Image 2, WhisperX word alignment, split-screen interview layout, speaker-aware karaoke captions, a product-handoff moment and background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap both hosts to Pepe and Doge arguing about doggy arms, replace the creatine with retinol where a pretty boy roasts a tomboy's pores, or ditch the physical product for a CheatGPT app where a himbo jock out-GPAs a PhD student — same podcast format, three ad verticals.</p><p>Total cost: <b>$1.07</b>.</p></td>
+    <td colspan="4"><p><b>"DAILY CREATINE"</b> â€” an 18-second podcast clip where a muscle barbie forces creatine on a skinny college kid. Three confrontational A-rolls and an aspirational lifestyle B-roll by Seedance 2 Mini 720p, two 2K AI character portraits and three 1K montage panels by GPT Image 2, WhisperX word alignment, split-screen interview layout, speaker-aware karaoke captions, a product-handoff moment and background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap both hosts to Pepe and Doge arguing about doggy arms, replace the creatine with retinol where a pretty boy roasts a tomboy's pores, or ditch the physical product for a CheatGPT app where a himbo jock out-GPAs a PhD student â€” same podcast format, three ad verticals.</p><p>Total cost: <b>$1.07</b>.</p></td>
   </tr>
 </table>
 
 ### Street Interview
 
-[Generation source](examples/interview/reference.svml) · [Run and production notes](examples/interview/README.md)
+[Generation source](examples/interview/reference.svml) Â· [Run and production notes](examples/interview/README.md)
 
 <table>
   <tr>
@@ -154,7 +160,7 @@ tell your agent the service name and API documentation so it can set up the appr
     <td width="28%"><video src="https://github.com/user-attachments/assets/d9cab2e7-e08b-48ef-8d25-bc28ca9efc17" controls muted></video></td>
   </tr>
   <tr>
-    <td colspan="4"><p><b>"NICE RIDE"</b> — a 26-second street interview where a mob wife drops three rules for making her first million. Three A-rolls by Seedance 2 Mini 720p, one 2K AI character portrait by GPT Image 2, WhisperX word alignment, head-tracked speaker-colored captions driven by face bounding boxes from Google Video Intelligence and YOLOv8 AnimeFace, a sound-synced emoji reveal board with color flashes and reveal sound effects, plus background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap hosts to Wojak and Chad, translate everything to Spanish with exactly the same punchlines, or swap the Lambo for an F1 car where Ada explains to Leon how driving Uber led to an accidental Grand Prix win — same three-stage reveal, distinct street-interview remixes.</p><p>Total cost: <b>$1.09</b>.</p></td>
+    <td colspan="4"><p><b>"NICE RIDE"</b> â€” a 26-second street interview where a mob wife drops three rules for making her first million. Three A-rolls by Seedance 2 Mini 720p, one 2K AI character portrait by GPT Image 2, WhisperX word alignment, head-tracked speaker-colored captions driven by face bounding boxes from Google Video Intelligence and YOLOv8 AnimeFace, a sound-synced emoji reveal board with color flashes and reveal sound effects, plus background music, concurrently rendered in 64 headless Chromium processes.</p><p>Three clones included: swap hosts to Wojak and Chad, translate everything to Spanish with exactly the same punchlines, or swap the Lambo for an F1 car where Ada explains to Leon how driving Uber led to an accidental Grand Prix win â€” same three-stage reveal, distinct street-interview remixes.</p><p>Total cost: <b>$1.09</b>.</p></td>
   </tr>
 </table>
 
@@ -175,26 +181,26 @@ Or start without a reference video:
 
 Your agent can check the environment, request the credentials the video needs, generate the material, and build the finished composition.
 
-### **👉 [Get 100 FREE AI Avatars with unique voices](https://drive.google.com/drive/u/2/folders/18J9Fz7mkU3OQNJ-2Res3eIyFQ2cemIK5)**
+### **ðŸ‘‰ [Get 100 FREE AI Avatars with unique voices](https://drive.google.com/drive/u/2/folders/18J9Fz7mkU3OQNJ-2Res3eIyFQ2cemIK5)**
 
 ## Why Hypit
 
-- **Clone any video:** drop in a video, get the whole workflow — footage, captions, B-roll, effects. Not a script breakdown.
+- **Clone any video:** drop in a video, get the whole workflow â€” footage, captions, B-roll, effects. Not a script breakdown.
 - **One workflow, 100 variants:** reuse the composition and existing material; generate the parts that change.
 - **Pluggable components:** swap the host without touching the captions. Use an installed package, adapt an example, or write your own.
 - **Open source:** no Hypit seat pricing, per-render fees or added watermark. Model-service usage is billed by the service you choose.
 
 ## What Hypit Can Build
 
-Drop in a video and your agent clones the whole workflow — or describe what you want and it writes one from scratch. Either way you get an editable, re-runnable composition, not a one-off render.
+Drop in a video and your agent clones the whole workflow â€” or describe what you want and it writes one from scratch. Either way you get an editable, re-runnable composition, not a one-off render.
 
-- **Paid social ads** — clone a winning ad from the Meta Ad Library, swap in your product, ship 50 hook variants the same day. When it fatigues in two weeks, re-run with fresh openings; the body never changes.
-- **Viral clones** — any TikTok, Reel, or Short becomes a template. Swap the host, the hook, the product, the language, the aspect ratio.
-- **TikTok Shop and affiliate videos** — one format that converts, a new SKU every day. Swap the product, the price, the CTA; the structure that worked stays untouched.
-- **AI UGC and talking heads** — narration, word-level captions, B-roll, comment stickers, beat-synced cuts, all wired automatically.
-- **Podcast and interview clips** — split-screen layouts, speaker-aware captions, reaction overlays.
-- **Code-rendered videos** — visuals driven entirely by front-end code, rendered locally without generation API calls.
-- **Localized versions** — the same video in ten languages. Rewrite a line and the timing re-flows itself.
+- **Paid social ads** â€” clone a winning ad from the Meta Ad Library, swap in your product, ship 50 hook variants the same day. When it fatigues in two weeks, re-run with fresh openings; the body never changes.
+- **Viral clones** â€” any TikTok, Reel, or Short becomes a template. Swap the host, the hook, the product, the language, the aspect ratio.
+- **TikTok Shop and affiliate videos** â€” one format that converts, a new SKU every day. Swap the product, the price, the CTA; the structure that worked stays untouched.
+- **AI UGC and talking heads** â€” narration, word-level captions, B-roll, comment stickers, beat-synced cuts, all wired automatically.
+- **Podcast and interview clips** â€” split-screen layouts, speaker-aware captions, reaction overlays.
+- **Code-rendered videos** â€” visuals driven entirely by front-end code, rendered locally without generation API calls.
+- **Localized versions** â€” the same video in ten languages. Rewrite a line and the timing re-flows itself.
 
 ## Stay Tuned with Us
 
@@ -232,7 +238,7 @@ commands and the repository layout.
   </tr>
   <tr>
     <td>Upgrading existing projects</td>
-    <td><a href="./migrations/0.3.md">0.3 migration guide</a> · <a href="./migrations/0.3.1.md">0.3.1 SDK migration guide</a></td>
+    <td><a href="./migrations/0.3.md">0.3 migration guide</a> Â· <a href="./migrations/0.3.1.md">0.3.1 SDK migration guide</a></td>
   </tr>
 </table>
 
@@ -276,7 +282,7 @@ commands and the repository layout.
     <td width="220" align="center">
       <a href="https://autoclaw.z.ai"><img alt="AutoClaw" src="./docs/public/autoclaw.png" width="180"></a>
     </td>
-    <td><a href="https://autoclaw.z.ai">AutoClaw</a> is Z.ai’s desktop AI assistant for work, deeply optimized for GLM models and integrated with specialized knowledge bases and workflows for legal, finance, design, and more.</td>
+    <td><a href="https://autoclaw.z.ai">AutoClaw</a> is Z.aiâ€™s desktop AI assistant for work, deeply optimized for GLM models and integrated with specialized knowledge bases and workflows for legal, finance, design, and more.</td>
   </tr>
   <tr>
     <td width="220" align="center">
@@ -315,7 +321,7 @@ commands and the repository layout.
   </tr>
 </table>
 
-## ⭐ Star History
+## â­ Star History
 
 <a href="https://www.star-history.com/?repos=hypit-ai%2Fhypit&type=date&logscale=&legend=bottom-right">
  <picture>
@@ -336,3 +342,10 @@ commands and the repository layout.
 Hypit is released under the [Hypit Open Source License](./LICENSE). The videos and other outputs you create belong to you; third-party models and services may have their own terms.
 
 Partnership Community: [LINUX DO](https://linux.do/)
+
+---
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
