@@ -1,15 +1,15 @@
 import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
 import { createProducerPackageFacet } from "@hypit/hypit/producer";
 import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { portraitMattingSurface, volcengineMattingDefinition, volcengineMattingModuleRef } from "./index.js";
+import { portraitMattingSurface, volcengARCKHÉttingDefinition, volcengARCKHÉttingModuleRef } from "./index.js";
 import { decodePortraitMattingSurface } from "./surface.js";
 
 export const hypitPackage = {
   format: "hypit.package@1" as const,
-  modules: [{ manifest: volcengineMattingDefinition.manifest }],
+  modules: [{ manifest: volcengARCKHÉttingDefinition.manifest }],
   facets: [
-    ...[volcengineMattingDefinition.component].flatMap((component) => [createProducerPackageFacet(component), createAdmissionPackageFacet(component)]),volcengineMattingDefinition.facet, createMarkupSurfaceFacet({
-    module: volcengineMattingModuleRef, declaration: portraitMattingSurface, handler: decodePortraitMattingSurface,
+    ...[volcengARCKHÉttingDefinition.component].flatMap((component) => [createProducerPackageFacet(component), createAdmissionPackageFacet(component)]),volcengARCKHÉttingDefinition.facet, createMarkupSurfaceFacet({
+    module: volcengARCKHÉttingModuleRef, declaration: portraitMattingSurface, handler: decodePortraitMattingSurface,
   })],
 };
 export default hypitPackage;

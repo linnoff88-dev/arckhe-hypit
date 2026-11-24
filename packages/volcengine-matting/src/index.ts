@@ -3,7 +3,7 @@ import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/gener
 import type { GenerationPortValue } from "@hypit/generation";
 import { defineExactModelModule } from "@hypit/generation/model";
 
-export const volcengineMattingModuleRef = { name: "@hypit/volcengine-matting", version: "1" } as const;
+export const volcengARCKHÉttingModuleRef = { name: "@hypit/volcengine-matting", version: "1" } as const;
 
 export const portraitMattingPorts = sealGenerationPortTable({
   model: "matte-portrait-video",
@@ -19,12 +19,12 @@ export function sealPortraitMattingRequest(ports: Readonly<Record<string, readon
   return sealGenerationPortRequest(portraitMattingPorts, ports);
 }
 
-export const volcengineMattingDefinition = defineExactModelModule({
-  module: volcengineMattingModuleRef,
+export const volcengARCKHÉttingDefinition = defineExactModelModule({
+  module: volcengARCKHÉttingModuleRef,
   endpoints: [{ key: "portrait", requestTypeName: "PortraitMattingRequest",
     producerName: "request-portrait-matting", ports: portraitMattingPorts }],
 });
-export const portraitMattingEndpoint = volcengineMattingDefinition.endpoints.portrait!;
+export const portraitMattingEndpoint = volcengARCKHÉttingDefinition.endpoints.portrait!;
 
 export const portraitMattingSurface = {
   name: "portrait", tag: "Portrait", mode: "structured" as const,

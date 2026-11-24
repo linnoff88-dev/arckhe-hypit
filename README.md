@@ -1,4 +1,4 @@
-﻿# Hypit â€” fork INEMA
+# Hypit â€” fork ARCKHÉ
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,7 +8,7 @@
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![Hypit: clone o viral](guia/assets/banner.jpg)](https://inematds.github.io/hypit/guia/)
+[![Hypit: clone o viral](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## O que Ã©
 
@@ -16,7 +16,7 @@ O Hypit Ã© uma ferramenta de cÃ³digo aberto que ensina agentes como o Claude
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://inematds.github.io/hypit/guia/**
+Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://linnoff88-dev.github.io/
 
 Este repositÃ³rio Ã© um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hypit), mantido sob a mesma [licenÃ§a](LICENSE) (Â© 2026 Hypit.AI). O README original segue abaixo, sem alteraÃ§Ãµes.
 

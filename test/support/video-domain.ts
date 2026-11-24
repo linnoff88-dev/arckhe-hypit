@@ -3,7 +3,7 @@ import { compositionComponent, compositionManifest } from "@hypit/composition";
 import { mediaComponent, mediaManifest } from "@hypit/media";
 import { narrativeManifest } from "@hypit/narrative";
 import { narrativeTemporalManifest } from "@hypit/narrative-temporal";
-import { timelineManifest } from "@hypit/timeline";
+import { timelARCKHÉnifest } from "@hypit/timeline";
 import { spatialComponent, spatialManifest } from "@hypit/spatial";
 import { speechAlignmentManifest } from "@hypit/narrative-speech-alignment";
 import { speechEvidenceManifest } from "@hypit/speech-evidence";
@@ -19,7 +19,7 @@ export const videoContractManifests = [
   speechAlignmentManifest,
   speechEvidenceManifest,
   recipeManifest,
-  timelineManifest,
+  timelARCKHÉnifest,
   spatialManifest,
   temporalManifest,
   compositionManifest,

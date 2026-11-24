@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hypit — clone vídeos virais com agentes de IA</title>
-<meta name="description" content="Guia INEMA do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalação, teste local sem API e o que aproveitar.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/hypit/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/hypit/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/hypit/guia/es/">
+<meta name="description" content="Guia ARCKHÉ do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalação, teste local sem API e o que aproveitar.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -43,8 +43,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -111,19 +111,19 @@
   <a class="brand" href="#top"><span class="emoji">🎬</span> Hypit</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
     <a class="sec" href="#fluxo">Como funciona</a>
     <a class="sec" href="#guia">Guia de uso</a>
     <a class="sec" href="#limites">Limites</a>
-    <a class="sec" href="#roadmap">Para o INEMA</a>
+    <a class="sec" href="#roadmap">Para o ARCKHÉ</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/hypit" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/hypit" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,12 +131,12 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">Vídeo com agentes · fork INEMA</span>
+      <span class="chip">Vídeo com agentes · fork ARCKHÉ</span>
       <h1>Clone o vídeo <span class="amb">viral</span>, não só o roteiro</h1>
       <p class="lead">Você entrega um vídeo e o agente refaz o fluxo inteiro como projeto editável: fala, legenda, b-roll e efeitos.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/inematds/hypit" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/hypit" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/banner.jpg" alt="Banner Hypit: clone o viral"></figure>
@@ -145,7 +145,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do INEMA.</p>
+  <p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do ARCKHÉ.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -199,7 +199,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Clone e instale</h3>
     <p>A instalação só baixa pacotes JavaScript; não baixa navegador.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/hypit</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/hypit</span>
 <span class="k">cd</span> hypit
 <span class="k">pnpm install</span> --frozen-lockfile</pre>
   </div></div>
@@ -258,19 +258,19 @@
 <pre><span class="k">npx skills add</span> hypit-ai/hypit -g
 <span class="c"># dentro do agente:</span>
 /hypit Clone este vídeo: /caminho/video.mp4 e troque o tema por ferramentas de IA
-/hypit Faça um vídeo de ranking que põe o INEMA.CLUB no S tier</pre>
+/hypit Faça um vídeo de ranking que põe o ARCKHÉ AI no S tier</pre>
   </div></div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>O que saiu no nosso teste</h2>
-  <p class="sub">Quadros do <code>chat.mp4</code> renderizado no servidor do INEMA, sem nenhuma chamada de API.</p>
+  <p class="sub">Quadros do <code>chat.mp4</code> renderizado no servidor do ARCKHÉ, sem nenhuma chamada de API.</p>
   <div class="ex">
     <figure><img src="assets/ex1.jpg" alt="Quadro aos 2,5 s: primeiras mensagens do chat" loading="lazy"><figcaption>2,5 s: as mensagens chegam nos tempos definidos no SVML.</figcaption></figure>
     <figure><img src="assets/ex2.jpg" alt="Quadro aos 6 s: quatro mensagens na tela" loading="lazy"><figcaption>6 s: a cena inteira é um componente HTML/CSS que continua editável.</figcaption></figure>
   </div>
-  <p class="sub" style="margin-top:22px">Os exemplos virais do projeto original (ranking de futebol, podcast, entrevista de rua) custaram cerca de US$ 1 cada, em vídeo e imagem gerados por serviços pagos. Veja a pasta <a href="https://github.com/inematds/hypit/tree/main/examples" target="_blank" rel="noopener">examples/</a>.</p>
+  <p class="sub" style="margin-top:22px">Os exemplos virais do projeto original (ranking de futebol, podcast, entrevista de rua) custaram cerca de US$ 1 cada, em vídeo e imagem gerados por serviços pagos. Veja a pasta <a href="https://github.com/linnoff88-dev/hypit/tree/main/examples" target="_blank" rel="noopener">examples/</a>.</p>
 </div></section>
 
 <section id="limites"><div class="wrap">
@@ -285,9 +285,9 @@
 </div></section>
 
 <section id="roadmap"><div class="wrap">
-  <span class="chip">Para o INEMA</span>
+  <span class="chip">Para o ARCKHÉ</span>
   <h2>O que vamos estudar a partir dele</h2>
-  <p class="sub">Ideias anotadas para os motores de vídeo do INEMA. Nenhuma foi aplicada ainda.</p>
+  <p class="sub">Ideias anotadas para os motores de vídeo do ARCKHÉ. Nenhuma foi aplicada ainda.</p>
   <div class="phase"><div class="tag">Ideia 1</div><div class="d"><strong>Deixa presa à palavra</strong><span>Marcar no roteiro onde cada imagem entra e sai, para o tempo acompanhar a fala e as traduções EN/ES.</span></div></div>
   <div class="phase"><div class="tag">Ideia 2</div><div class="d"><strong>Leitura da referência</strong><span>O roteiro deles para entender por que um vídeo prende: cada elemento ligado à palavra que ele serve.</span></div></div>
   <div class="phase"><div class="tag">Ideia 3</div><div class="d"><strong>Formatos prontos</strong><span>Ranking/tier list, podcast em tela dividida, entrevista de rua, talking head, short drama e demo narrada.</span></div></div>
@@ -298,9 +298,9 @@
   <div class="wrap">
     <div class="pill">TypeScript</div><div class="pill">SVML</div><div class="pill">Chrome headless</div><div class="pill">FFmpeg</div>
     <p style="margin-top:18px">Hypit © 2026 Hypit.AI, licença Hypit Open Source · fork
-      <a href="https://github.com/inematds/hypit">inematds/hypit</a> · original
+      <a href="https://github.com/linnoff88-dev/hypit">linnoff88-dev/hypit</a> · original
       <a href="https://github.com/hypit-ai/hypit">hypit-ai/hypit</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

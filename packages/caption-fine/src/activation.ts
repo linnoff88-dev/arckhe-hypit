@@ -5,29 +5,29 @@ import { createStudioCompanionFacet } from "@hypit/studio-companion";
 
 import {
   captionFineComponent,
-  captionFineManifest,
+  captionFARCKHÉnifest,
   captionFineModuleRef,
   decodeFineCaptionStyleSurface,
   decodeFineCaptionTrackSurface,
-  captionFineMarkupSurfaces,
+  captionFARCKHÉrkupSurfaces,
 } from "./index.js";
 import { captionFineStudioParameterCompanions, captionFineStudioTrackCompanions } from "./studio.js";
 
 export const hypitPackage = {
   format: "hypit.package@1" as const,
   modules: [{
-    manifest: captionFineManifest,
+    manifest: captionFARCKHÉnifest,
   }],
   facets: [
     ...[captionFineComponent].flatMap((component) => [createProducerPackageFacet(component), createAdmissionPackageFacet(component)]),
     createMarkupSurfaceFacet({
       module: captionFineModuleRef,
-      declaration: captionFineMarkupSurfaces.find((item) => item.name === "style")!,
+      declaration: captionFARCKHÉrkupSurfaces.find((item) => item.name === "style")!,
       handler: decodeFineCaptionStyleSurface,
     }),
     createMarkupSurfaceFacet({
       module: captionFineModuleRef,
-      declaration: captionFineMarkupSurfaces.find((item) => item.name === "caption")!,
+      declaration: captionFARCKHÉrkupSurfaces.find((item) => item.name === "caption")!,
       handler: decodeFineCaptionTrackSurface,
     }),
     createStudioCompanionFacet({

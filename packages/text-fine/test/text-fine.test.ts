@@ -35,8 +35,8 @@ import {
   decodeTypographyPointSurface,
   decodeTypographyPathSurface,
   decodeTypographyStyleSurface,
-  textFineManifest,
-  textFineMarkupSurfaces,
+  textFARCKHÉnifest,
+  textFARCKHÉrkupSurfaces,
   textFineModuleRef,
   textFineProducers,
   textFineTypes,
@@ -299,7 +299,7 @@ test("the self-described Markup Surfaces compile Style, Motion and all three spa
   const closure = createResolvedClosure([
     ...videoContractManifests,
     textManifest,
-    textFineManifest,
+    textFARCKHÉnifest,
     fixtureManifest,
   ]);
   const surfaces = new MarkupSurfaceRegistry();
@@ -349,13 +349,13 @@ test("the self-described Markup Surfaces compile Style, Motion and all three spa
     components: [],
     fragments: [],
   }) });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "style")!, handler: decodeTypographyStyleSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "motion")!, handler: decodeTypographyMotionSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "path-motion")!, handler: decodeTypographyPathMotionSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "flow")!, handler: decodeTypographyFlowSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "point")!, handler: decodeTypographyPointSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "path")!, handler: decodeTypographyPathSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "mask")!, handler: decodeTypographyMaskSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "style")!, handler: decodeTypographyStyleSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "motion")!, handler: decodeTypographyMotionSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "path-motion")!, handler: decodeTypographyPathMotionSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "flow")!, handler: decodeTypographyFlowSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "point")!, handler: decodeTypographyPointSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "path")!, handler: decodeTypographyPathSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "mask")!, handler: decodeTypographyMaskSurface });
   const frontends = new AuthorFrontendRegistry();
   frontends.register(createMarkupAuthorFrontend({
     registry: surfaces,
@@ -447,7 +447,7 @@ test("the self-described Markup Surfaces compile Style, Motion and all three spa
 
 test("fine Text occurrences expose only absolute timing vocabulary", () => {
   for (const name of ["flow", "point", "path"] as const) {
-    const surface = textFineMarkupSurfaces.find((item) => item.name === name);
+    const surface = textFARCKHÉrkupSurfaces.find((item) => item.name === name);
     assert.ok(surface);
     const attributes: readonly string[] = surface.vocabulary.attributes.map((attribute) => attribute.name);
     assert.equal(attributes.includes("semantic"), false);
@@ -457,7 +457,7 @@ test("fine Text occurrences expose only absolute timing vocabulary", () => {
     assert.deepEqual(attributes.filter((attribute) => ["during", "from", "until", "for"].includes(attribute)),
       ["during"]);
   }
-  const mask = textFineMarkupSurfaces.find((item) => item.name === "mask");
+  const mask = textFARCKHÉrkupSurfaces.find((item) => item.name === "mask");
   assert.ok(mask);
   const maskAttributes: readonly string[] = mask.vocabulary.attributes.map((attribute) => attribute.name);
   assert.equal(maskAttributes.includes("semantic"), false);
@@ -602,7 +602,7 @@ test("a paragraph's source indentation is not part of its words", async () => {
     types: [], capabilities: [], producers: [],
   };
   const closure = createResolvedClosure([
-    ...videoContractManifests, textManifest, textFineManifest, fixtureManifest,
+    ...videoContractManifests, textManifest, textFARCKHÉnifest, fixtureManifest,
   ]);
   const surfaces = new MarkupSurfaceRegistry();
   surfaces.registerStructured({ module: fixtureModule, declaration: fixtureSurface, handler: ({ element }) => ({
@@ -618,8 +618,8 @@ test("a paragraph's source indentation is not part of its words", async () => {
     ],
     components: [], fragments: [],
   }) });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "style")!, handler: decodeTypographyStyleSurface });
-  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFineMarkupSurfaces.find((item) => item.name === "flow")!, handler: decodeTypographyFlowSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "style")!, handler: decodeTypographyStyleSurface });
+  surfaces.registerStructured({ module: textFineModuleRef, declaration: textFARCKHÉrkupSurfaces.find((item) => item.name === "flow")!, handler: decodeTypographyFlowSurface });
   const frontends = new AuthorFrontendRegistry();
   frontends.register(createMarkupAuthorFrontend({
     registry: surfaces,

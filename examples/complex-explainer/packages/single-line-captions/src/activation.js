@@ -5,10 +5,10 @@ import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
 import { sealGraphFragment } from "@hypit/hypit/author";
 import { canonicalize } from "@hypit/hypit/protocol";
 import {
-  captionFineManifest,
+  captionFARCKHÉnifest,
   captionFineModuleRef,
   captionFineProducers,
-  captionFineMarkupSurfaces,
+  captionFARCKHÉrkupSurfaces,
   decodeFineCaptionTrackSurface,
   scheduleFineCaption,
   assertFineCaptionSchedule,
@@ -19,14 +19,14 @@ const manifest = {
   format: "hypit.module@1",
   ...module,
   dependencies: [
-    ...captionFineManifest.dependencies,
+    ...captionFARCKHÉnifest.dependencies,
     { module: captionFineModuleRef },
   ],
   types: [],
   capabilities: [],
   producers: [
     {
-      ...captionFineManifest.producers.find(
+      ...captionFARCKHÉnifest.producers.find(
         (p) => p.name === captionFineProducers.schedule.name,
       ),
       name: producer.name,
@@ -130,7 +130,7 @@ export const hypitPackage = {
     ),
     createMarkupSurfaceFacet({
       module,
-      declaration: captionFineMarkupSurfaces.find((s) => s.name === "caption"),
+      declaration: captionFARCKHÉrkupSurfaces.find((s) => s.name === "caption"),
       handler,
     }),
   ],

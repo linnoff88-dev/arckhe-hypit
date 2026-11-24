@@ -1,10 +1,10 @@
-import { textFineMarkupSurfaces, textFineModuleRef, textFineTypes } from "./manifest.js";
+import { textFARCKHÉrkupSurfaces, textFineModuleRef, textFineTypes } from "./manifest.js";
 import type { FineTextOccurrence, TextItem } from "./types.js";
 import { compositionTypes } from "@hypit/composition";
 import type { StudioTrackCompanion, StudioTrackCompanionContext, StudioItemDraft, StudioInspectorFieldDeclaration, StudioSourceBindingDeclaration } from "@hypit/studio-companion";
 import { childItems, requiredSurfaceValue, temporalLineageFor, textLayer } from "@hypit/studio-companion";
 
-const typographyProperties = (textFineMarkupSurfaces
+const typographyProperties = (textFARCKHÉrkupSurfaces
   .find((surface) => surface.name === "style")?.vocabulary.attributes
   .find((attribute) => attribute.name === "recipe")?.recipe ?? []);
 

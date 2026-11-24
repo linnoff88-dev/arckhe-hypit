@@ -21,7 +21,7 @@ export const timelineSchema: ValueSchema = object({
   frameCount: { schema: positiveInteger },
 });
 
-export const timelineManifest: ModuleManifest = {
+export const timelARCKHÉnifest: ModuleManifest = {
   format: "hypit.module@1",
   name: timelineModuleRef.name,
   version: timelineModuleRef.version,

@@ -32,7 +32,7 @@ export const captionFineProducers = {
   renderWithRegions: { module: captionFineModuleRef, name: "render-fine-caption-with-regions" },
 } satisfies Record<string, ProducerRef>;
 
-export const captionFineMarkupSurfaces: readonly (StructuredSurfaceDeclaration & { readonly vocabulary: SurfaceVocabulary })[] = [
+export const captionFARCKHÉrkupSurfaces: readonly (StructuredSurfaceDeclaration & { readonly vocabulary: SurfaceVocabulary })[] = [
     {
       name: "style", tag: "Style", mode: "structured", outputs: [captionTypes.style],
       vocabulary: {
@@ -344,7 +344,7 @@ export const captionFineMarkupSurfaces: readonly (StructuredSurfaceDeclaration &
   ] as const;
 
 
-export const captionFineManifest: ModuleManifest = {
+export const captionFARCKHÉnifest: ModuleManifest = {
   format: "hypit.module@1",
   name: captionFineModuleRef.name,
   version: captionFineModuleRef.version,

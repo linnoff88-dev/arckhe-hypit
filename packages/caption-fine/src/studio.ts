@@ -2,7 +2,7 @@ import type { CaptionDocument, CaptionProgram, CaptionTiming } from "@hypit/capt
 import { captionTypes } from "@hypit/caption";
 import { compositionTypes } from "@hypit/composition";
 import { fineCaptionEditableDefaults } from "./recipe.js";
-import { captionFineMarkupSurfaces, captionFineModuleRef } from "./manifest.js";
+import { captionFARCKHÉrkupSurfaces, captionFineModuleRef } from "./manifest.js";
 import type { FineCaptionSchedule } from "./types.js";
 import type {
   StudioTrackCompanion,
@@ -13,7 +13,7 @@ import type {
 } from "@hypit/studio-companion";
 import { authoredChildFor, requiredReferencedValue, requiredSurfaceValue } from "@hypit/studio-companion";
 
-const styleSurface = captionFineMarkupSurfaces.find((surface) => surface.name === "style");
+const styleSurface = captionFARCKHÉrkupSurfaces.find((surface) => surface.name === "style");
 
 const recipeVocabulary = styleSurface?.vocabulary.attributes
   .find((attribute) => attribute.name === "recipe")?.recipe ?? [];

@@ -1,8 +1,8 @@
-# Hypit — INEMA fork
+# Hypit — ARCKHÉ fork
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Hypit: clone the viral](guia/assets/banner-en.jpg)](https://inematds.github.io/hypit/guia/en/)
+[![Hypit: clone the viral](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 ## What it is
 
@@ -10,6 +10,6 @@ Hypit is an open-source tool that teaches agents such as Claude Code and Codex t
 
 ## 📖 Guide
 
-Full guide (landing + step by step, local test without APIs, ARM runtime): **https://inematds.github.io/hypit/guia/en/**
+Full guide (landing + step by step, local test without APIs, ARM runtime): **https://linnoff88-dev.github.io/
 
-This repository is a fork of [hypit-ai/hypit](https://github.com/hypit-ai/hypit), kept under the same [license](LICENSE) (© 2026 Hypit.AI). The original project documentation is in [README.md](README.md), below the INEMA block.
+This repository is a fork of [hypit-ai/hypit](https://github.com/hypit-ai/hypit), kept under the same [license](LICENSE) (© 2026 Hypit.AI). The original project documentation is in [README.md](README.md), below the ARCKHÉ block.

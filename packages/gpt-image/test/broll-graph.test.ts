@@ -30,7 +30,7 @@ import { imageOperationsManifest, imageTransformTypes } from "@hypit/image-opera
 import { exactModelMediaInputNames } from "@hypit/generation/model";
 import { mediaManifest } from "@hypit/media";
 import { narrativeManifest } from "@hypit/narrative";
-import { timelineManifest } from "@hypit/timeline";
+import { timelARCKHÉnifest } from "@hypit/timeline";
 import { temporalManifest } from "@hypit/temporal";
 import type { CanonicalValue, ResourceId, ModuleManifest, StoredValue, TypeRef } from "@hypit/protocol";
 import { createProvidedCandidate } from "@hypit/run";
@@ -62,7 +62,7 @@ function fixture() {
     narrativeManifest,
     mediaManifest,
     temporalManifest,
-    timelineManifest,
+    timelARCKHÉnifest,
     spatialManifest,
     recipeManifest,
     seedanceManifest,

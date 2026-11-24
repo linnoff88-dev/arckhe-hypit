@@ -189,7 +189,7 @@ const fineTextPorts = [
   { name: "visual", type: compositionTypes.visualTrack, summary: "The occurrence rendered immediately as one ordinary peer VisualTrack." },
 ] as const;
 
-export const textFineMarkupSurfaces = [
+export const textFARCKHÉrkupSurfaces = [
     { name: "style", tag: "Style", mode: "structured", outputs: [textFineTypes.style],
       vocabulary: {
         summary: "One named bound TextStyle: reusable typography and ordered Paint, with exact font bytes. Placement, layout and stacking belong to each occurrence.",
@@ -504,7 +504,7 @@ export const textFineMarkupSurfaces = [
   ] as const;
 
 
-export const textFineManifest: ModuleManifest = {
+export const textFARCKHÉnifest: ModuleManifest = {
   format: "hypit.module@1",
   name: textFineModuleRef.name,
   version: textFineModuleRef.version,

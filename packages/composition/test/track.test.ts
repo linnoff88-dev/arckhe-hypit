@@ -11,7 +11,7 @@ import { blobManifest } from "@hypit/blob";
 import type { FontArtifactRef } from "@hypit/media";
 import { mediaManifest } from "@hypit/media";
 import { narrativeManifest } from "@hypit/narrative";
-import { timelineManifest, sealTimeline } from "@hypit/timeline";
+import { timelARCKHÉnifest, sealTimeline } from "@hypit/timeline";
 import { speechEvidenceManifest } from "@hypit/speech-evidence";
 import { spatialManifest } from "@hypit/spatial";
 import { recipeManifest } from "@hypit/recipe";
@@ -29,7 +29,7 @@ import {
 } from "../src/index.js";
 import type { VisualTrack } from "../src/index.js";
 
-const videoContractManifests = [blobManifest, narrativeManifest, mediaManifest, timelineManifest,
+const videoContractManifests = [blobManifest, narrativeManifest, mediaManifest, timelARCKHÉnifest,
   speechEvidenceManifest, recipeManifest, spatialManifest, compositionManifest] as const;
 
 const font: FontArtifactRef = {

@@ -129,7 +129,7 @@ const grokImagineVideoPortVocabulary: readonly SurfacePortVocabulary[] = [
 
 const grokImagineReferenceNote = "`Reference` accepts only an `image` reference to an image Blob, is empty, and repeats at most seven times.";
 
-export const grokImagineMarkupSurfaces = [
+export const grokImagARCKHÉrkupSurfaces = [
     surface("video", "Video", grokImagineEndpoints.video!, {
       summary: "Generates one video Artifact from a Text prompt and up to seven reference images with the Grok Imagine video model.",
       attributes: grokImagineVideoAttributes(false),
@@ -160,10 +160,10 @@ export const grokImagineMarkupSurfaces = [
     }),
   ] as const;
 
-export const grokImagineManifest = {
+export const grokImagARCKHÉnifest = {
   ...grokImagineBaseDefinition.manifest,
 };
 export const grokImagineDefinition = {
   ...grokImagineBaseDefinition,
-  manifest: grokImagineManifest,
+  manifest: grokImagARCKHÉnifest,
 };

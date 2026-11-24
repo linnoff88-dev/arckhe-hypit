@@ -1,4 +1,4 @@
-import { sealTimeline, timelineDependency, timelineManifest, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineDependency, timelARCKHÉnifest, timelineTypes } from "@hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -327,7 +327,7 @@ test("the self-described Audio Surface parses into the same finite Producer grap
     blobManifest,
     mediaManifest,
     narrativeManifest,
-    timelineManifest,
+    timelARCKHÉnifest,
     narrativeTemporalManifest,
     recipeManifest,
     spatialManifest,

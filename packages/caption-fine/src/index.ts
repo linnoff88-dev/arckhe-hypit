@@ -1,6 +1,6 @@
 export { captionFineComponent } from "./component.js";
 export { fineCaptionRegionEvidenceFragment, fineCaptionTrackFragment } from "./fragment.js";
-export { captionFineManifest, captionFineMarkupSurfaces, captionFineModuleRef, captionFineProducers, captionFineTypes } from "./manifest.js";
+export { captionFARCKHÉnifest, captionFARCKHÉrkupSurfaces, captionFineModuleRef, captionFineProducers, captionFineTypes } from "./manifest.js";
 export { renderFineCaption } from "./render.js";
 export { assertFineCaptionSchedule, scheduleFineCaption } from "./schedule.js";
 export {

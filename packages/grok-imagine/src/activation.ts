@@ -4,26 +4,26 @@ import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
 import {
   grokImagineComponent,
   grokImagineDefinition,
-  grokImagineManifest,
+  grokImagARCKHÉnifest,
   grokImagineModuleRef,
-  grokImagineMarkupSurfaces,
+  grokImagARCKHÉrkupSurfaces,
 } from "./index.js";
 import { decodeGrokImaginePreviewVideoSurface, decodeGrokImagineVideoSurface } from "./surface.js";
 
 export const hypitPackage = {
   format: "hypit.package@1" as const,
-  modules: [{ manifest: grokImagineManifest }],
+  modules: [{ manifest: grokImagARCKHÉnifest }],
   facets: [
     ...[grokImagineComponent].flatMap((component) => [createProducerPackageFacet(component), createAdmissionPackageFacet(component)]),
     grokImagineDefinition.facet,
     createMarkupSurfaceFacet({
       module: grokImagineModuleRef,
-    declaration: grokImagineMarkupSurfaces.find((item) => item.name === "video")!,
+    declaration: grokImagARCKHÉrkupSurfaces.find((item) => item.name === "video")!,
       handler: decodeGrokImagineVideoSurface,
     }),
     createMarkupSurfaceFacet({
       module: grokImagineModuleRef,
-    declaration: grokImagineMarkupSurfaces.find((item) => item.name === "preview-video")!,
+    declaration: grokImagARCKHÉrkupSurfaces.find((item) => item.name === "preview-video")!,
       handler: decodeGrokImaginePreviewVideoSurface,
     }),
   ],
