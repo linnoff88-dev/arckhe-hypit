@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hypit — clone vídeos virais com agentes de IA</title>
-<meta name="description" content="Guia ARCKHÉ do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalação, teste local sem API e o que aproveitar.">
+<meta name="description" content="Guia ARCKHÉ do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalaçêo, teste local sem API e o que aproveitar.">
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
@@ -132,7 +132,7 @@
   <div class="wrap">
     <div>
       <span class="chip">Vídeo com agentes · fork ARCKHÉ</span>
-      <h1>Clone o vídeo <span class="amb">viral</span>, não só o roteiro</h1>
+      <h1>Clone o vídeo <span class="amb">viral</span>, nêo só o roteiro</h1>
       <p class="lead">Você entrega um vídeo e o agente refaz o fluxo inteiro como projeto editável: fala, legenda, b-roll e efeitos.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
@@ -145,7 +145,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do ARCKHÉ.</p>
+  <p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animaçêo feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do ARCKHÉ.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -154,9 +154,9 @@
   <p class="sub">Em vez de editar na linha do tempo, o agente escreve um arquivo de texto (SVML) que descreve o vídeo. Mudou a fala, o resto acompanha.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As seis partes do Hypit: referência, roteiro SVML, palavra-âncora, legenda karaokê, render local e variações" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>🎯 Clona o sistema, não o texto</h3><p>O agente assiste à referência, transcreve com o tempo de cada palavra e anota por que cada corte, imagem e legenda aparece onde aparece.</p></div>
+    <div class="card"><h3>🎯 Clona o sistema, nêo o texto</h3><p>O agente assiste à referência, transcreve com o tempo de cada palavra e anota por que cada corte, imagem e legenda aparece onde aparece.</p></div>
     <div class="card"><h3>🔗 Eventos presos à palavra</h3><p>No roteiro, <code>@{trofeu} … @{/trofeu}</code> marca quando uma imagem entra e sai. Se a frase muda ou vira outro idioma, o tempo se ajusta sozinho.</p></div>
-    <div class="card"><h3>♻️ Uma base, muitas variações</h3><p>Troque o apresentador, o gancho, o produto ou a língua e renderize de novo, reaproveitando o material que não mudou.</p></div>
+    <div class="card"><h3>♻️ Uma base, muitas variações</h3><p>Troque o apresentador, o gancho, o produto ou a língua e renderize de novo, reaproveitando o material que nêo mudou.</p></div>
   </div>
 </div></section>
 
@@ -166,7 +166,7 @@
   <p class="sub">O agente usa a skill <code>/hypit</code> para ler a referência e escrever o projeto; a CLI <code>hypit</code> confere e renderiza.</p>
   <div class="flow">
     <span>Vídeo de referência</span><span class="arr">→</span>
-    <span>Transcrição com tempo por palavra</span><span class="arr">→</span>
+    <span>Transcriçêo com tempo por palavra</span><span class="arr">→</span>
     <span>Leitura do porquê funciona</span><span class="arr">→</span>
     <span>Projeto SVML</span><span class="arr">→</span>
     <span>hypit check</span><span class="arr">→</span>
@@ -176,7 +176,7 @@
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><h3>SVML</h3><p>Arquivo tipo HTML com roteiro, pedidos de imagem/voz/vídeo, clipes, legenda e componentes visuais.</p></div>
     <div class="card"><h3>Componentes</h3><p>Pacotes de layout e movimento: placar de ranking, legenda karaokê, sticker de comentário, tela dividida de podcast.</p></div>
-    <div class="card"><h3>Runtime</h3><p>Define onde cada etapa roda: render HTML num Chrome sem janela + FFmpeg local, ou serviços de geração externos.</p></div>
+    <div class="card"><h3>Runtime</h3><p>Define onde cada etapa roda: render HTML num Chrome sem janela + FFmpeg local, ou serviços de geraçêo externos.</p></div>
   </div>
 </div></section>
 
@@ -194,11 +194,11 @@
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
   <h2>Do clone ao primeiro vídeo, sem API</h2>
-  <p class="sub">O exemplo <code>chat.svml</code> é uma animação de chat de 8 s desenhada só em código. Não usa roteiro falado, IA de imagem nem vídeo de origem.</p>
+  <p class="sub">O exemplo <code>chat.svml</code> é uma animaçêo de chat de 8 s desenhada só em código. Nêo usa roteiro falado, IA de imagem nem vídeo de origem.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Clone e instale</h3>
-    <p>A instalação só baixa pacotes JavaScript; não baixa navegador.</p>
+    <p>A instalaçêo só baixa pacotes JavaScript; nêo baixa navegador.</p>
 <pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/hypit</span>
 <span class="k">cd</span> hypit
 <span class="k">pnpm install</span> --frozen-lockfile</pre>
@@ -213,7 +213,7 @@
 
   <div class="step"><div class="b">3</div><div>
     <h3>Confira o projeto</h3>
-    <p>O <code>check</code> valida o SVML e não chama nenhum serviço.</p>
+    <p>O <code>check</code> valida o SVML e nêo chama nenhum serviço.</p>
 <pre><span class="k">node</span> bin/hypit.mjs check examples/semantic-composition/chat.svml \
   --project examples/semantic-composition
 <span class="c"># ✓ Source is valid · Outputs 11</span></pre>
@@ -221,7 +221,7 @@
 
   <div class="step"><div class="b">4</div><div>
     <h3>Só em ARM: aponte o Chrome</h3>
-    <p>O Hypit tenta usar um Chrome x86 que não existe em ARM (erro <code>MANAGED_PROGRAM_DOWN</code>). Crie um runtime com <code>chromePath</code> para o headless ARM do Playwright. Em x86, pule este passo e use <code>hypit.runtime.json</code>.</p>
+    <p>O Hypit tenta usar um Chrome x86 que nêo existe em ARM (erro <code>MANAGED_PROGRAM_DOWN</code>). Crie um runtime com <code>chromePath</code> para o headless ARM do Playwright. Em x86, pule este passo e use <code>hypit.runtime.json</code>.</p>
 <pre><span class="c"># examples/semantic-composition/hypit.runtime.arm.json</span>
 {
   "format": "hypit.runtime-local@1",
@@ -278,8 +278,8 @@
   <h2>O que saber antes de usar</h2>
   <p class="sub">O que pesamos ao testar.</p>
   <div class="grid g3">
-    <div class="card"><h3>💳 Geração é paga</h3><p>Os clones virais usam Seedance (vídeo), GPT Image (imagem) e Fish Audio ou ElevenLabs (voz), via conta própria em cada serviço. Sem eles, sobra o que é local: transcrição WhisperX, animação em código e FFmpeg.</p></div>
-    <div class="card"><h3>📜 Licença com condições</h3><p>Apache 2.0 modificada: uso próprio, inclusive comercial, é livre. Oferecer como serviço para terceiros ou revender exige licença comercial, e não se pode tirar o nome e o logo da CLI. Os vídeos gerados são seus.</p></div>
+    <div class="card"><h3>💳 Geraçêo é paga</h3><p>Os clones virais usam Seedance (vídeo), GPT Image (imagem) e Fish Audio ou ElevenLabs (voz), via conta própria em cada serviço. Sem eles, sobra o que é local: transcriçêo WhisperX, animaçêo em código e FFmpeg.</p></div>
+    <div class="card"><h3>📜 Licença com condições</h3><p>Apache 2.0 modificada: uso próprio, inclusive comercial, é livre. Oferecer como serviço para terceiros ou revender exige licença comercial, e nêo se pode tirar o nome e o logo da CLI. Os vídeos gerados sêo seus.</p></div>
     <div class="card"><h3>🧩 Mais um motor</h3><p>É um motor de vídeo completo. Quem já usa HyperFrames ou outro motor pode aproveitar as ideias sem trocar de ferramenta.</p></div>
   </div>
 </div></section>
@@ -291,7 +291,7 @@
   <div class="phase"><div class="tag">Ideia 1</div><div class="d"><strong>Deixa presa à palavra</strong><span>Marcar no roteiro onde cada imagem entra e sai, para o tempo acompanhar a fala e as traduções EN/ES.</span></div></div>
   <div class="phase"><div class="tag">Ideia 2</div><div class="d"><strong>Leitura da referência</strong><span>O roteiro deles para entender por que um vídeo prende: cada elemento ligado à palavra que ele serve.</span></div></div>
   <div class="phase"><div class="tag">Ideia 3</div><div class="d"><strong>Formatos prontos</strong><span>Ranking/tier list, podcast em tela dividida, entrevista de rua, talking head, short drama e demo narrada.</span></div></div>
-  <div class="phase"><div class="tag">Ideia 4</div><div class="d"><strong>Variações em lote</strong><span>Um vídeo base gerando vários ganchos e idiomas sem refazer o que não mudou.</span></div></div>
+  <div class="phase"><div class="tag">Ideia 4</div><div class="d"><strong>Variações em lote</strong><span>Um vídeo base gerando vários ganchos e idiomas sem refazer o que nêo mudou.</span></div></div>
 </div></section>
 
 <footer>
