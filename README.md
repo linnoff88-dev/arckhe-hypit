@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md) · [English](README.en.md) · [Español](README.es.md)
+
 # Hypit ê¢â¬â fork ARCKHê
 
 <div align="center">
