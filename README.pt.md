@@ -12,7 +12,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Hypit: clone o viral](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Hypit: clone o viral](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-hypit/
 
 ## O que êÂ©
 
@@ -21,7 +21,7 @@ Para rodar precisa de Node, pnpm e FFmpeg; as partes de vêÂ­deo e imagem ge
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://linnoff88-dev.github.io/
+Guia completo (landing + passo a passo, teste local sem API, runtime para ARM): **https://linnoff88-dev.github.io/arckhe-hypit/
 
 Este repositêÂ³rio êÂ© um fork de [hypit-ai/hypit](https://github.com/hypit-ai/hypit), mantido sob a mesma [licenêÂ§a](LICENSE) (êÂ© 2026 Hypit.AI). O README original segue abaixo, sem alteraêÂ§êÂµes.
 
