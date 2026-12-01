@@ -1,11 +1,11 @@
-import { assertTimelineIdentity, timelineFrameSampleBoundary, timelineSampleFrames } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertTimelineIdentity, timelineFrameSampleBoundary, timelineSampleFrames } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   assertAudioTrackIdentity,
   assertVisualTrackIdentity,
   sealAudioTrack,
   sealVisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   AudioClip,
   AudioTrack,
@@ -14,8 +14,8 @@ import type {
   VisualPresent,
   VisualStyleDeclaration,
   VisualTrack,
-} from "@hypit/composition";
-import { synchronizedMediaSampleFrames, verifySynchronizedMedia } from "@hypit/media";
+} from "@arckhe-hypit/composition";
+import { synchronizedMediaSampleFrames, verifySynchronizedMedia } from "@arckhe-hypit/media";
 
 import {
   assertColumnProgram,

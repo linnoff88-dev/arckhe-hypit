@@ -1,17 +1,17 @@
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "env": {
-      "use": "@hypit/credential-store-env"
+      "use": "@arckhe-hypit/credential-store-env"
     },
     "local": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "hypihub.default": {
-      "use": "@hypit/provider-hypihub",
+      "use": "@arckhe-hypit/provider-hypihub",
       "config": {
         "baseUrl": "https://hypit.ai",
         "apiKey": {
@@ -23,13 +23,13 @@
       }
     },
     "media.local": {
-      "use": "@hypit/media-local",
+      "use": "@arckhe-hypit/media-local",
       "config": {
         "defaultConcurrency": 2
       }
     },
     "html.local": {
-      "use": "@hypit/provider-html-local",
+      "use": "@arckhe-hypit/provider-html-local",
       "config": {
         "workers": 2,
         "quality": "standard",

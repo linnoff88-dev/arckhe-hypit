@@ -1,6 +1,6 @@
-# `@hypit/caption`
+# `@arckhe-hypit/caption`
 
-External components import `@hypit/caption`. Source uses the `@hypit/caption@1` Module
+External components import `@arckhe-hypit/caption`. Source uses the `@arckhe-hypit/caption@1` Module
 identity for shared declarations such as `Hidden`.
 
 Caption has independent content, timing and presentation structures: CaptionDocument owns display
@@ -55,7 +55,7 @@ The public helpers and Types are in [index.ts](src/index.ts):
 - `captionUseVisibility(program, index, role, envelope)` intersects a Cue envelope with a Use and
   subtracts later matching windows. Hidden participates even though it renders nothing.
 - `CaptionTiming` retains only `timelineId`, `documentId` and complete absolute unit boundaries.
-  Narrative-specific binding and projection belong to `@hypit/narrative-caption`.
+  Narrative-specific binding and projection belong to `@arckhe-hypit/narrative-caption`.
 
 Derive layout and animation from authored Cue content and original timing. Apply Use coverage as a
 visibility mask. Fine keeps the original Present span and element animations, with separate
@@ -68,7 +68,7 @@ Word attributes remain on `CaptionDocument.words`. A structural family can inter
 attribute as a keyword role while retaining complete display/alignment units. Time selection does
 not split `<display|speech>` text, and elapsed Cue progress is not a replacement for word timing.
 The content query helpers for Role and attributes remain here. Narrative Selection-to-unit queries
-belong to `@hypit/narrative-caption`; neither defines the Use time language.
+belong to `@arckhe-hypit/narrative-caption`; neither defines the Use time language.
 
 See Fine's [Surface](../caption-fine/src/surface.ts), [schedule](../caption-fine/src/schedule.ts) and
 [renderer](../caption-fine/src/render.ts) for a concrete implementation. New family behavior belongs

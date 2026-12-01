@@ -1,4 +1,4 @@
-import { sealTimeline, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -6,12 +6,12 @@ import { narrativeProjectionFixture, timelineFixture } from "../../../test/timel
 import { projectMomentWindow, projectProgramWindow, projectSegmentWindow, projectSelectionWindow } from "../../../test/temporal-fixture.js";
 import type { TemporalWindowProjection } from "../../../test/temporal-fixture.js";
 
-import { sealComposition } from "@hypit/composition";
-import { compileHtmlProgram } from "@hypit/html-program";
-import { mediaTypes } from "@hypit/media";
-import type { CompositableSurfaceRef, SynchronizedMedia } from "@hypit/media";
-import { blobTypes } from "@hypit/blob";
-import { temporalTypes } from "@hypit/temporal";
+import { sealComposition } from "@arckhe-hypit/composition";
+import { compileHtmlProgram } from "@arckhe-hypit/html-program";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, SynchronizedMedia } from "@arckhe-hypit/media";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 import {
   appendMediaPaintLayer,
   appendMappedStillMediaLayer,
@@ -35,14 +35,14 @@ import {
   visualTrackManifest,
   visualTrackMarkupSurfaces,
   visualTrackTypes,
-} from "@hypit/visual-track";
-import type { VisualClipSpec, MediaLayerSet, VisualSourceTimeSpec } from "@hypit/visual-track";
-import type { NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import type { BlobRef } from "@hypit/protocol";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/recipe";
-import type { Recipe } from "@hypit/recipe";
-import type { StructuredElement, StructuredNode, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/markup";
+} from "@arckhe-hypit/visual-track";
+import type { VisualClipSpec, MediaLayerSet, VisualSourceTimeSpec } from "@arckhe-hypit/visual-track";
+import type { NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import type { BlobRef } from "@arckhe-hypit/protocol";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/recipe";
+import type { StructuredElement, StructuredNode, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/markup";
 
 const space = sealTimeline({ id: "test-space", frameCount: 120, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -711,7 +711,7 @@ test("the Visual author Surface emits explicit graph edges for layers, absolute 
   assert.ok(producers.includes("bind-visual-clip-path"));
   assert.ok(producers.includes("bind-visual-clip-motion"));
   assert.equal(result.fragments.some((candidate) => candidate.operations.some((operation) =>
-    operation.producer.module.name === "@hypit/narrative-temporal")), false);
+    operation.producer.module.name === "@arckhe-hypit/narrative-temporal")), false);
   assert.equal(producers.some((name) => name.includes("sound") || name.includes("audio")), false);
   assert.ok(fragment.inputs.some((entry) => entry.type.name === blobTypes.blob.name));
   assert.ok(fragment.inputs.some((entry) => entry.type.name === mediaTypes.synchronized.name));

@@ -1,7 +1,7 @@
-# `@hypit/narrative`
+# `@arckhe-hypit/narrative`
 
-External components declare `@hypit/narrative` as an ordinary npm dependency. The package
-owns the types and helpers below; Source imports retain the `@hypit/narrative@1` Module identity.
+External components declare `@arckhe-hypit/narrative` as an ordinary npm dependency. The package
+owns the types and helpers below; Source imports retain the `@arckhe-hypit/narrative@1` Module identity.
 
 
 Public, provider-neutral values for complete authored content and its semantic references.
@@ -22,7 +22,7 @@ Selection retains its Narrative identity; content lookup checks that identity. S
 remain distinct even when they resolve to the same token boundary, and an empty Segment can select
 no Tokens. Authored order is independent of gaps, overlap or placement order in a Timeline.
 
-`@hypit/narrative-caption` combines an explicit binding with these content queries to select complete
+`@arckhe-hypit/narrative-caption` combines an explicit binding with these content queries to select complete
 subtitle units or project them into absolute Caption timing. Timeline projection uses the same
 semantic references to locate events in physical time. Neither operation substitutes for the other. Token lookup returns Tokens, not reconstructed
 source prose: comments and source-preserving edits remain the author language's concern. Caption

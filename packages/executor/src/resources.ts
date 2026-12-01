@@ -1,5 +1,5 @@
-import type { BlobRef, ResourceId } from "@hypit/protocol";
-import type { ResourceIOOptions, ResourceStore } from "@hypit/runtime";
+import type { BlobRef, ResourceId } from "@arckhe-hypit/protocol";
+import type { ResourceIOOptions, ResourceStore } from "@arckhe-hypit/runtime";
 
 export class MemoryResourceStore implements ResourceStore {
   readonly #values = new Map<ResourceId, Uint8Array>();

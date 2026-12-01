@@ -2,8 +2,8 @@ import { stat } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
-import type { CliCommandModule, CliIo } from "@hypit/hypit/cli";
-import type { CaptureOptions, CaptureOutput, CaptureScript } from "@hypit/browser-capture";
+import type { CliCommandModule, CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CaptureOptions, CaptureOutput, CaptureScript } from "@arckhe-hypit/browser-capture";
 
 export function writeCaptureHelp(io: CliIo): void {
   io.write(`Browser capture — save website or local HTML material to project files.
@@ -96,7 +96,7 @@ export async function runCaptureCli(argv: readonly string[], io: CliIo, cwd = pr
       if (!["json", "debug", "verbose", "color", "no-color", "browser-version", "browser-cache", "browser-download-base-url"].includes(name)) throw new Error(`install-browser does not use --${name}`);
     }
     io.writeProgress?.("Preparing the capture browser…\n");
-    const { installCaptureBrowser } = await import("@hypit/browser-capture");
+    const { installCaptureBrowser } = await import("@arckhe-hypit/browser-capture");
     const path = await installCaptureBrowser(managedBrowser);
     io.write(values.json ? `${JSON.stringify({ format: "hypit.capture-browser@1", path })}\n` : `Capture browser ready: ${path}\n`);
     return;
@@ -181,7 +181,7 @@ export async function runCaptureCli(argv: readonly string[], io: CliIo, cwd = pr
   const show = (output: CaptureOutput) => progress(`Saved ${output.path} (${output.width}×${output.height}${
     output.duration === undefined ? "" : `, ${output.duration.toFixed(2)}s`})`);
   // Loading the browser library is specific to capture; ordinary Hypit commands do not load it.
-  const { withCapture } = await import("@hypit/browser-capture");
+  const { withCapture } = await import("@arckhe-hypit/browser-capture");
   const outputs = await withCapture({ ...options, launch, ...(timeoutMs === undefined ? {} : { timeoutMs }) },
     async (session) => await script({ ...session, args, log: progress }), show);
   if (values.json) io.write(`${JSON.stringify({ format: "hypit.capture@1", outputs }, null, 2)}\n`);
@@ -190,7 +190,7 @@ export async function runCaptureCli(argv: readonly string[], io: CliIo, cwd = pr
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/browser-capture",
+  id: "@arckhe-hypit/browser-capture",
   commands: ["capture"],
   writeRootHelp(io) {
     io.write("\nBrowser capture\n  capture screenshot | run | install-browser\n  hypit capture --help for options\n");

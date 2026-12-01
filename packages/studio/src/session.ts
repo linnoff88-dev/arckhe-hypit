@@ -1,9 +1,9 @@
 import { existsSync, readFileSync } from "node:fs";
 import { relative } from "node:path";
 
-import { markupAuthorFrontendId } from "@hypit/hypit/markup";
-import type { CliTransientExecution as RuntimeHostTransientExecution } from "@hypit/hypit/cli";
-import { recipeFrontendId } from "@hypit/hypit/recipe";
+import { markupAuthorFrontendId } from "@arckhe-hypit/arckhe-hypit/markup";
+import type { CliTransientExecution as RuntimeHostTransientExecution } from "@arckhe-hypit/arckhe-hypit/cli";
+import { recipeFrontendId } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import type { ServedFile } from "./compile.js";
 import type { StudioDomain } from "./domain.js";
@@ -17,7 +17,7 @@ import { snapshot } from "./snapshot.js";
 import { inspectStudioRun } from "./studio-preflight.js";
 import type { StudioViewRequirement } from "./studio-preflight.js";
 import type { StudioSourceFile } from "./parameters.js";
-import type { BuildState } from "@hypit/hypit/protocol";
+import type { BuildState } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type { Placement } from "./observe.js";
 
 function sourceFiles(run: RunPlan): readonly StudioSourceFile[] {
@@ -50,7 +50,7 @@ function sourceFiles(run: RunPlan): readonly StudioSourceFile[] {
 export type StudioSession = {
   readonly declarationIssues: readonly string[];
   readonly snapshot: StudioSnapshot;
-  readonly document: import("@hypit/html-program").HtmlProgram;
+  readonly document: import("@arckhe-hypit/html-program").HtmlProgram;
   readonly visualHtml: string;
   readonly material: ReadonlyMap<string, ServedFile>;
   readonly observations: Observations;

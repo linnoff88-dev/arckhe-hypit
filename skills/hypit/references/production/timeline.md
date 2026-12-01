@@ -8,7 +8,7 @@ Timeline is the work's finite absolute frame domain. Its author declaration is a
 Instant and Window expressions with one required `end`.
 
 ```svml
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 <time:Clock id="clock" frame-rate="30"/>
 <time:Timeline id="program" clock={clock}
   end="latest(answer.end,outro.end)">

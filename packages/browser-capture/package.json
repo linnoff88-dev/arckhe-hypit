@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/browser-capture",
+  "name": "@arckhe-hypit/browser-capture",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -9,16 +9,16 @@
     "./cli": "./src/cli.ts"
   },
   "dependencies": {
-    "@hypit/media-local": "workspace:^0.2.0",
+    "@arckhe-hypit/media-local": "workspace:^0.2.0",
     "@puppeteer/browsers": "3.2.2",
     "puppeteer-core": "25.10.0",
     "sharp": "0.35.4"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/hypit": "workspace:*"
   },
   "hypit": {
     "captureBrowser": {

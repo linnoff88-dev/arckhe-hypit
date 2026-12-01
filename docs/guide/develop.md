@@ -40,7 +40,7 @@ See [Testing](./testing.md) for environment-gated tests and test patterns.
 ## Repository layout
 
 ```text
-hypit/
+arckhe-hypit/
 ├── packages/              workspace packages
 ├── docs/                  VitePress documentation site
 ├── examples/              runnable example sources
@@ -60,6 +60,6 @@ hypit/
 | [Adding an author package](./author-packages.md) | Step-by-step: new component, Surface, vocabulary and preview, activation |
 | [Models and Providers](./providers.md) | Select accounts and APIs; develop a Model or Provider package |
 | [Runtime](./runtime.md) | Profile, Workspace, execution and lifecycle boundaries |
-| [Studio localization](https://github.com/hypit-ai/hypit/blob/main/packages/studio/LOCALIZATION.md) | Translate interface messages; load a local JSON file or an installed language pack |
+| [Studio localization](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/studio/LOCALIZATION.md) | Translate interface messages; load a local JSON file or an installed language pack |
 | [Testing](./testing.md) | Test runner, patterns, examples, boundary tests |
 | [Conventions](./conventions.md) | Naming, module boundaries, wire data, TypeScript config |

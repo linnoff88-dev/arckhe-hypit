@@ -57,7 +57,7 @@ function distributionPublicEntry(root: string, specifier: string): string | unde
 
 /** Resolve one import owned by an explicit Hypit Distribution. */
 export function resolveDistributionPackageImport(root: string, specifier: string): string | undefined {
-  if (specifier.startsWith("@hypit/")) {
+  if (specifier.startsWith("@arckhe-hypit/")) {
     return distributionPublicEntry(resolve(root), specifier) ?? distributionPackageEntry(resolve(root), specifier);
   }
   return undefined;
@@ -80,7 +80,7 @@ export function installDistributionPackageResolution(roots: readonly string[]): 
   setActiveDistributionPackageRoots(installed);
   registerHooks({
     resolve(specifier, context, nextResolve) {
-      if (specifier.startsWith("@hypit/")) {
+      if (specifier.startsWith("@arckhe-hypit/")) {
         for (const root of installed) {
           const entry = resolveDistributionPackageImport(root, specifier);
           if (entry !== undefined) return nextResolve(pathToFileURL(entry).href, context);

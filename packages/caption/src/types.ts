@@ -1,4 +1,4 @@
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 /** One author-visible word surface. Punctuation owned by the surface is preserved. */
 export type CaptionDisplayWord = {
@@ -50,7 +50,7 @@ export type CaptionStyleIntent = {
 /** Ordered, resolved Uses owned by a Caption Track, not a separate author element. */
 export type CaptionUse = {
   readonly id: string;
-  readonly window?: import("@hypit/temporal").TemporalWindow;
+  readonly window?: import("@arckhe-hypit/temporal").TemporalWindow;
   readonly styleId: string;
   readonly role?: string;
 };

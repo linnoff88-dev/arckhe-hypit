@@ -1,5 +1,5 @@
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
 const string = { kind: "string", minLength: 1 } as const;
 const unsignedInteger = { kind: "number", integer: true, minimum: 0 } as const;
@@ -28,7 +28,7 @@ export * from "./schedule.js";
 export * from "./sample.js";
 export type * from "./types.js";
 
-export const temporalModuleRef = { name: "@hypit/temporal", version: "1" } as const;
+export const temporalModuleRef = { name: "@arckhe-hypit/temporal", version: "1" } as const;
 export const temporalTypes = {
   duration: { module: temporalModuleRef, name: "TemporalDuration" },
   extent: { module: temporalModuleRef, name: "TemporalExtent" },

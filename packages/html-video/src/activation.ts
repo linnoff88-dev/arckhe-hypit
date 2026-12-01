@@ -1,4 +1,4 @@
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
 import {
   decodeHtmlVideoSurface, htmlVideoManifest,
   htmlVideoModuleRef,

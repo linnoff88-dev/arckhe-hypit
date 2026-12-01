@@ -1,11 +1,11 @@
-# `@hypit/studio-companion`
+# `@arckhe-hypit/studio-companion`
 
 The stable companion-package ABI understood by Hypit Studio. It carries only
 presentation, lineage, inspector and interaction DTOs plus helpers that do not
 encode the official video UI policy. Domain computation and manifests do not depend on it;
 package activation can combine domain facets with a separate Companion implementation.
 
-External packages peer-depend on both `@hypit/hypit` and `@hypit/studio-companion`, use the public imports
+External packages peer-depend on both `@arckhe-hypit/hypit` and `@arckhe-hypit/studio-companion`, use the public imports
 below, then ship compiled JavaScript. The active Distribution supplies both packages when Studio loads the
 component.
 
@@ -16,8 +16,8 @@ accepts a literal string `label` attribute. The Companion can reuse generic term
 adding package-specific presentation and one Inspector field:
 
 ```ts
-import { compositionTypes } from "@hypit/composition";
-import type { StudioTrackCompanion } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioTrackCompanion } from "@arckhe-hypit/studio-companion";
 
 export const companions: readonly StudioTrackCompanion[] = [{
   id: "score-strip",
@@ -69,7 +69,7 @@ Merge the facet into the package's existing activation. In this example `authorC
 exports its existing modules, deterministic component and Markup facets:
 
 ```ts
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
 import authorContribution from "./author-activation.js";
 import { companions } from "./studio.js";
 
@@ -124,8 +124,8 @@ a short child interval. Expose that distinction rather than making a long rectan
 entrance animation. Qualify child ids across Track instances; never use an array index as authored
 identity merely because it currently lines up.
 
-Read [Ranking's Companion](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/studio.ts) for board/reveal lanes,
-Caption Fine's `@hypit/caption-fine/studio` facet for Cue text and Style selection, and
+Read [Ranking's Companion](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/studio.ts) for board/reveal lanes,
+Caption Fine's `@arckhe-hypit/caption-fine/studio` facet for Cue text and Style selection, and
 [Visual Track's](../visual-track/src/studio.ts) for material and occupancy.
 
 ## Preserve executed temporal lineage
@@ -205,7 +205,7 @@ records. Trace is how a private materialization, offset or domain projection pre
 edit authority without making Studio recognize the package's Producer names or input vocabulary.
 
 This is how an author package keeps private construction values private. For example,
-`@hypit/timeline-author` explains how its materialized Window leads to a construction Span, and how
+`@arckhe-hypit/timeline-author` explains how its materialized Window leads to a construction Span, and how
 that Span leads to its Point and Extent inputs. Studio does not import or enumerate those Producer
 names. A relation with no unique inverse returns no plan; a relation with several genuine author
 choices returns several plans. Studio evaluates them through the remaining graph and rejects the
@@ -258,7 +258,7 @@ preview hints. Text may be multiline; colors may offer package-chosen swatches. 
 [Inspector presentation and conversion](../studio/INSPECTOR.md) for examples and ownership.
 
 Structured controls keep a local draft and commit one complete canonical value.
-Their codec is the author language (`@hypit/recipe` for Recipe values), not a
+Their codec is the author language (`@arckhe-hypit/recipe` for Recipe values), not a
 Companion callback. Companions cannot inject DOM, CSS, parsing code or filesystem
 mutations. Official companions also use explicit field tables: an undeclared
 new domain property fails Companion loading instead of inheriting UI from its name.

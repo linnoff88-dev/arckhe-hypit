@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/media",
+  "name": "@arckhe-hypit/media",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -11,21 +11,21 @@
     "activation": "./src/activation.ts"
   },
   "dependencies": {
-    "@hypit/temporal": "workspace:^0.1.0"
+    "@arckhe-hypit/temporal": "workspace:^0.1.0"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   }
 }

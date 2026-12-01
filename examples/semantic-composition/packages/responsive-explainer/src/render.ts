@@ -1,11 +1,11 @@
-import { sealVisualTrack } from "@hypit/composition";
-import type { VisualElement } from "@hypit/composition";
-import { htmlVisual } from "@hypit/html-program";
-import type { FontArtifactRef } from "@hypit/media";
-import type { SynchronizedMedia } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import { sealVisualTrack } from "@arckhe-hypit/composition";
+import type { VisualElement } from "@arckhe-hypit/composition";
+import { htmlVisual } from "@arckhe-hypit/html-program";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import type { SynchronizedMedia } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 export type ExplainerOptions = { id: string; title: string; transitionFrames: number; stackingOrder: number };
 

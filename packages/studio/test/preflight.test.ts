@@ -1,9 +1,9 @@
-import { timelineTypes } from "@hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { compositionTypes } from "@hypit/composition";
-import type { StudioFilmCompanion, StudioPlacement } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioFilmCompanion, StudioPlacement } from "@arckhe-hypit/studio-companion";
 
 import type { CompiledSource } from "../src/compile.js";
 import type { RunPlan } from "../src/run.js";

@@ -1,8 +1,8 @@
 import { mkdir, stat } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
-import type { CliCommandModule, CliIo } from "@hypit/hypit/cli";
-import { probeMedia } from "@hypit/media-local/files";
+import type { CliCommandModule, CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
+import { probeMedia } from "@arckhe-hypit/media-local/files";
 
 import { downloadVideo, isVideoUrl } from "./download.js";
 import { prepareVideoDownload } from "./environment.js";
@@ -77,7 +77,7 @@ export async function runDownloadCli(argv: readonly string[], io: CliIo, cwd = p
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/yt-dlp",
+  id: "@arckhe-hypit/yt-dlp",
   commands: ["download"],
   writeRootHelp(io) { io.write("\nNetwork media\n  download\n  hypit download --help for preparation and destination options\n"); },
   writeHelp(_argv, io) { writeDownloadHelp(io); },

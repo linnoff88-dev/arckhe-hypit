@@ -1,4 +1,4 @@
-import type { ObjectFieldSchema, ValueSchema } from "@hypit/hypit/protocol";
+import type { ObjectFieldSchema, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export const generationResourceSchema = {
   kind: "string",

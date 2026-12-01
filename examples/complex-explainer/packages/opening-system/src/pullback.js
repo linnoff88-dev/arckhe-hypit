@@ -1,13 +1,13 @@
 import { placedVisualMedia } from "./placed-visual-media.js";
-import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { canonicalize } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
+import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 import { presenterStyle, presenterTypes } from "./presenter.js";
-import { sealVisualTrack, compositionTypes } from "@hypit/composition";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
-import { temporalTypes } from "@hypit/temporal";
-import { htmlVisual } from "@hypit/html-program";
+import { sealVisualTrack, compositionTypes } from "@arckhe-hypit/composition";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { htmlVisual } from "@arckhe-hypit/html-program";
 const styles = (o) =>
   Object.entries(o).map(([name, value]) => ({ name, value }));
 // A local Use owns the pullback's clock; media continues from its Source Window.

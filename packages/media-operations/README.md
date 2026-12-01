@@ -1,4 +1,4 @@
-# `@hypit/media-operations`
+# `@arckhe-hypit/media-operations`
 
 Provider-neutral media operation vocabulary. Ingestion contributes one ordinary finite Fragment:
 

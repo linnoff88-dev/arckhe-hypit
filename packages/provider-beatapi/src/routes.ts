@@ -4,11 +4,11 @@ import {
   generationTypes,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { beatApiMappings } from "./mapping.js";
 
 export type BeatApiPreparedRequest = {
@@ -42,7 +42,7 @@ function rejection(mapping: GenerationWireMapping, request: GenerationRequest): 
   const model = selectWireModelForRequest(mapping, request);
   const ratio = scalar(request, "aspectRatio");
   const resolution = scalar(request, "resolution");
-  if (mapping.capability.module.name === "@hypit/seedance") {
+  if (mapping.capability.module.name === "@arckhe-hypit/seedance") {
     if (scalar(request, "webSearch") === true) return `BeatAPI ${model} has no web_search field`;
     if (name === "seedance-2-mini" && scalar(request, "generateAudio") === true) {
       return "BeatAPI seedance-2-mini renders no generated audio";

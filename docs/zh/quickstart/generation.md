@@ -8,11 +8,11 @@ description: 声明媒体资源并使用 Seedance 生成视频。
 此处展示的每个组件在使用前都必须通过包标识符导入：
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 ```
 
 ## media:Image
@@ -67,7 +67,7 @@ hypit estimate main.svml --segment hook --language en --pace normal --rounding r
 一个可复用的字面 `Text` 值。它与模型无关，可以进入 Seedance、GPT Image 或任何声明的文字端口。
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
 
 <text:Value id="alice-direction">
   Locked medium close-up. Alice speaks directly to camera in a quiet daylight studio.
@@ -162,20 +162,20 @@ Seedance 2.5 复用同样的 Surface，而不是由 Runtime 把别的模型偷�
 
 ## Seedance 语义 Kit
 
-`@hypit/seedance-kits` 包含七个纯数据 Text Template。Kit 不是模型包装器：先用通用
+`@arckhe-hypit/seedance-kits` 包含七个纯数据 Text Template。Kit 不是模型包装器：先用通用
 `text:Render` 生成 prompt，再把该 Text 与真实媒体引用显式接入低层 Seedance Surface。
 
 直接从已安装的包导入选中的公开 Kit Source。包管理器或当前 Distribution 管理实际安装版本，
 Source Closure 沿着这个显式包导入读取内容。如果共享措辞不适合当前作品，也可以在项目里创作并导入自己的 Kit。
 
 创作前阅读
-[`@hypit/seedance-kits` 指南](https://github.com/hypit-ai/hypit/blob/main/packages/seedance-kits/README.md)
-和 [所选 Kit 源文件](https://github.com/hypit-ai/hypit/tree/main/packages/seedance-kits/kits)，判断它的镜头假设和措辞是否适合当前表演。也可以直接编写 prompt Text，或创作项目自己的 Kit。提示词语言按所选模型决定，对白使用实际需要说出的语言。
+[`@arckhe-hypit/seedance-kits` 指南](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/seedance-kits/README.md)
+和 [所选 Kit 源文件](https://github.com/hypit-ai/arckhe-hypit/tree/main/packages/seedance-kits/kits)，判断它的镜头假设和措辞是否适合当前表演。也可以直接编写 prompt Text，或创作项目自己的 Kit。提示词语言按所选模型决定，对白使用实际需要说出的语言。
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="broll-kit" source="@hypit/seedance-kits/broll"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="broll-kit" source="@arckhe-hypit/seedance-kits/broll"/>
 
 <text:Value id="product-story">
   Show the product opening, the primary feature activating, and the finished result in one readable sequence.
@@ -213,9 +213,9 @@ Source Closure 沿着这个显式包导入读取内容。如果共享措辞不�
 使用 `street-interview-v1` 复用视角顺序、角色、麦克风、音色和无叠加文字契约。构图、节奏、表演、反应与手势由 SVS Recipe 选择；每段的镜头变化和表演按实际发生顺序直接写在 `action` 中：
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="interview-kit" source="@hypit/seedance-kits/street-interview"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="interview-kit" source="@arckhe-hypit/seedance-kits/street-interview"/>
 
 <text:Value id="interview-action">
   Begin with the shared view from @image3 while A asks the question.
@@ -248,9 +248,9 @@ Source Closure 沿着这个显式包导入读取内容。如果共享措辞不�
 dialogue/action 由普通 Text 模块组装，结果再像其他生成任务一样通过显式 `prompt` 边进入 Seedance。
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 
 <text:Value id="hook-action">
   Begin with urgent direct eye contact, then let the final admission land more quietly.
@@ -279,11 +279,11 @@ dialogue/action 由普通 Text 模块组装，结果再像其他生成任务一�
 一个两段拍摄的设置，量好的时长写成字面量，显式 Text 组装与 Seedance 生成：
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
 <import as="recipes" source="./recipes.svs"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 
 <media:Image id="presenter-clean" src="./assets/presenter-clean.png"/>
 <media:Image id="presenter-alt" src="./assets/presenter-alt.png"/>

@@ -1,4 +1,4 @@
-import { sealGraphFragment } from "@hypit/hypit/author";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 import { spatialProducers, spatialTypes } from "./manifest.js";
 
 const input = (name: string) => ({ kind: "fragment-input" as const, name });

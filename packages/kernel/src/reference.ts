@@ -1,4 +1,4 @@
-import type { CapabilityRef, ModuleRef, ProducerRef, TypeRef } from "@hypit/protocol";
+import type { CapabilityRef, ModuleRef, ProducerRef, TypeRef } from "@arckhe-hypit/protocol";
 
 export function moduleKey(ref: ModuleRef): string {
   return `${ref.name}@${ref.version}`;

@@ -1,4 +1,4 @@
-import type { BuildState, CompiledGraph } from "@hypit/protocol";
+import type { BuildState, CompiledGraph } from "@arckhe-hypit/protocol";
 
 export type UnreachedGeneration = {
   /** The Producer that would have run, as the Source named it. */

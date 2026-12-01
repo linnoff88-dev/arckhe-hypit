@@ -22,8 +22,8 @@ import type {
   StudioTimelinePresentation,
   StudioTimelineTone,
   StudioTrackFamily,
-} from "@hypit/studio-companion";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/studio-companion";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export type {
   Range,
@@ -40,7 +40,7 @@ export type {
   StudioTimelinePresentation,
   StudioTimelineTone,
   StudioTrackFamily,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 export type CandidateOrigin = "run" | "source" | "none";
 export type CandidateStatus = "resolved" | "unresolved";
@@ -260,13 +260,13 @@ export type StudioMutation =
         | {
             readonly kind: "instant";
             readonly frame: number;
-            readonly domain?: import("@hypit/studio-companion").StudioTemporalDomainEditTarget;
+            readonly domain?: import("@arckhe-hypit/studio-companion").StudioTemporalDomainEditTarget;
           }
         | {
             readonly kind: "window";
             readonly startFrame: number;
             readonly endFrameExclusive: number;
-            readonly domain?: import("@hypit/studio-companion").StudioTemporalDomainEditTarget;
+            readonly domain?: import("@arckhe-hypit/studio-companion").StudioTemporalDomainEditTarget;
           };
     }
   | {

@@ -1,5 +1,5 @@
-import type { GenerationRequestDraft } from "@hypit/generation";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import type { GenerationRequestDraft } from "@arckhe-hypit/generation";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 /** Seedance's reference-audio rule, shared by known imports and request assembly. */
 export function validateSeedanceAudio(artifact: BlobRef, subject = "Seedance reference audio"): void {

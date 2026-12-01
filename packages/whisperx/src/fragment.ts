@@ -1,10 +1,10 @@
-import { narrativeTypes } from "@hypit/narrative";
-import { narrativeTemporalProducers, narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import { mediaTypes } from "@hypit/media";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { speechEvidenceProducers } from "@hypit/speech-evidence";
-import { speechAlignmentProducers } from "@hypit/narrative-speech-alignment";
-import { temporalTypes } from "@hypit/temporal";
+import { narrativeTypes } from "@arckhe-hypit/narrative";
+import { narrativeTemporalProducers, narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { speechEvidenceProducers } from "@arckhe-hypit/speech-evidence";
+import { speechAlignmentProducers } from "@arckhe-hypit/narrative-speech-alignment";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { whisperXProducers, whisperXTypes } from "./manifest.js";
 

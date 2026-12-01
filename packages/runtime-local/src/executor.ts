@@ -1,5 +1,5 @@
 import { setImmediate, setTimeout as pause } from "node:timers/promises";
-import { NodeModuleScope } from "@hypit/hypit/loader/node/module-scope";
+import { NodeModuleScope } from "@arckhe-hypit/arckhe-hypit/loader/node/module-scope";
 import { SqliteRuntimeState } from "./sqlite-state.js";
 import { createRuntimeForBuild, statePath } from "./config.js";
 import type { LocalRuntime } from "./types.js";

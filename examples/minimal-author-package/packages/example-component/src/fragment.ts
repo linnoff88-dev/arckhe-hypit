@@ -1,8 +1,8 @@
-import { compositionTypes } from "@hypit/composition";
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 import { exampleProducers } from "./manifest.js";
 import { exampleTypes } from "./manifest.js";
 

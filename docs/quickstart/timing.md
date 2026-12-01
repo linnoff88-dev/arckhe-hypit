@@ -18,13 +18,13 @@ word evidence; reframing picture does not change audio; a pure animation needs T
 or Script.
 
 ```svml
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="whisperx" from="@hypit/whisperx@1"/>
-<import as="semantic" from="@hypit/narrative-temporal@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="whisperx" from="@arckhe-hypit/whisperx@1"/>
+<import as="semantic" from="@arckhe-hypit/narrative-temporal@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
 ```
 
 ## Normalize local media

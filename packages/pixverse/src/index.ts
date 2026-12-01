@@ -1,19 +1,19 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
 import type {
   GenerationPort,
   GenerationPortRequirement,
   GenerationPortTable,
   GenerationPortValue,
   GenerationRequest,
-} from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { pixverseRequestValidator } from "./validation.js";
 
-export const pixverseModuleRef = { name: "@hypit/pixverse", version: "1" } as const;
+export const pixverseModuleRef = { name: "@arckhe-hypit/pixverse", version: "1" } as const;
 export const pixverseModels = ["pixverse-v6", "pixverse-c1"] as const;
 export type PixverseModel = typeof pixverseModels[number];
 

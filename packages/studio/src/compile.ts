@@ -1,7 +1,7 @@
-import type { CompiledAuthorSource } from "@hypit/hypit/compiler";
-import type { AuthorElementProvenance, AuthorValueRef } from "@hypit/hypit/author";
-import type { BlobAttachment } from "@hypit/hypit/workspace";
-import type { TypeRef } from "@hypit/hypit/protocol";
+import type { CompiledAuthorSource } from "@arckhe-hypit/arckhe-hypit/compiler";
+import type { AuthorElementProvenance, AuthorValueRef } from "@arckhe-hypit/arckhe-hypit/author";
+import type { BlobAttachment } from "@arckhe-hypit/arckhe-hypit/workspace";
+import type { TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { Observations } from "./observe.js";
 import type { Placement } from "./observe.js";

@@ -1,4 +1,4 @@
-import { sealTimeline, timelineDependency, timelARCKHÉnifest, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineDependency, timelARCKHÉnifest, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -19,30 +19,30 @@ import {
   sealAudioClipSpec,
   sealAudioTrackHeader,
   decodeAudioTrackSurface,
-} from "@hypit/audio-track";
-import type { AudioClipSpec, AudioSourceTimeSpec, AudioTrackSet } from "@hypit/audio-track";
-import { blobManifest } from "@hypit/blob";
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { sealComposition, compositionManifest, compositionTypes } from "@hypit/composition";
-import { createResolvedClosure, sealBuildRequest, start } from "@hypit/kernel";
-import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@hypit/author";
-import { compileSourceClosure } from "@hypit/compiler";
-import type { SynchronizedMedia } from "@hypit/media";
-import { mediaComponent, mediaDependency, mediaManifest, mediaTypes } from "@hypit/media";
-import type { NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import { narrativeManifest } from "@hypit/narrative";
-import { compileAudioProgramPlan } from "@hypit/media-operations";
-import type { ModuleManifest } from "@hypit/protocol";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import type { TemporalDuration } from "@hypit/temporal";
-import { speechEvidenceManifest } from "@hypit/speech-evidence";
-import { narrativeTemporalManifest } from "@hypit/narrative-temporal";
-import { spatialManifest } from "@hypit/spatial";
-import { recipeManifest } from "@hypit/recipe";
-import { temporalManifest } from "@hypit/temporal";
-import { MarkupSurfaceRegistry, createMarkupAuthorFrontend } from "@hypit/markup";
-import { createRecordAdmitter, TypeValidatorRegistry } from "@hypit/admission";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/audio-track";
+import type { AudioClipSpec, AudioSourceTimeSpec, AudioTrackSet } from "@arckhe-hypit/audio-track";
+import { blobManifest } from "@arckhe-hypit/blob";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { sealComposition, compositionManifest, compositionTypes } from "@arckhe-hypit/composition";
+import { createResolvedClosure, sealBuildRequest, start } from "@arckhe-hypit/kernel";
+import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@arckhe-hypit/author";
+import { compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { SynchronizedMedia } from "@arckhe-hypit/media";
+import { mediaComponent, mediaDependency, mediaManifest, mediaTypes } from "@arckhe-hypit/media";
+import type { NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import { narrativeManifest } from "@arckhe-hypit/narrative";
+import { compileAudioProgramPlan } from "@arckhe-hypit/media-operations";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalDuration } from "@arckhe-hypit/temporal";
+import { speechEvidenceManifest } from "@arckhe-hypit/speech-evidence";
+import { narrativeTemporalManifest } from "@arckhe-hypit/narrative-temporal";
+import { spatialManifest } from "@arckhe-hypit/spatial";
+import { recipeManifest } from "@arckhe-hypit/recipe";
+import { temporalManifest } from "@arckhe-hypit/temporal";
+import { MarkupSurfaceRegistry, createMarkupAuthorFrontend } from "@arckhe-hypit/markup";
+import { createRecordAdmitter, TypeValidatorRegistry } from "@arckhe-hypit/admission";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 
 const space = sealTimeline({ id: "test-space", frameCount: 300, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -364,10 +364,10 @@ test("the self-described Audio Surface parses into the same finite Producer grap
     entry: resolveSelfDescribedTextSource({
       id: "/project/audio.svml",
       name: "audio.svml",
-      text: `<?svml using="@hypit/markup@1"?>
+      text: `<?svml using="@arckhe-hypit/markup@1"?>
       <svml>
         <import as="fixture" from="example.audio-inputs@1"/>
-        <import as="audio" from="@hypit/audio-track@1"/>
+        <import as="audio" from="@arckhe-hypit/audio-track@1"/>
         <fixture:Inputs/>
         <audio:Track id="sound" timeline={semantic}>
           <audio:Clip source={source} during={whole} gain="0.5" fade-in="2f" fade-out="3f">

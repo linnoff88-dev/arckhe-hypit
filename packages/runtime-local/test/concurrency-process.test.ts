@@ -6,8 +6,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { setTimeout as pause } from "node:timers/promises";
 import test from "node:test";
-import { defineBuild } from "@hypit/kernel";
-import { FileBuildResultRepository } from "@hypit/result/node";
+import { defineBuild } from "@arckhe-hypit/kernel";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
 import { createGreetingBuild, manifest, capabilities, producers, types } from "../../kernel/test/greeting-fixture.js";
 import { statePath } from "../src/config.js";
@@ -66,8 +66,8 @@ for (const scenario of scenarios) {
     await symlink(join(distribution, "packages", "runtime-local"), join(root, "node_modules", "@hypit", "runtime-local"), process.platform === "win32" ? "junction" : "dir");
       await writeFile(join(pkg, "package.json"), JSON.stringify({ name: "fixture-concurrency", version: "1.0.0", type: "module", hypit: { activation: "./activation.mjs" } }));
       await writeFile(join(pkg, "activation.mjs"), `
-        import {createRuntimeEndpointAdapterFacet} from '@hypit/runtime-local/extension';
-        import {defineEndpoint} from '@hypit/endpoint';
+        import {createRuntimeEndpointAdapterFacet} from '@arckhe-hypit/runtime-local/extension';
+        import {defineEndpoint} from '@arckhe-hypit/endpoint';
         const server=${JSON.stringify(endpoint)};
         async function call(path,name){const response=await fetch(server+path,{method:'POST',body:JSON.stringify({name,pid:process.pid,rss:process.memoryUsage().rss})});return response.json();}
         let localCount=0;

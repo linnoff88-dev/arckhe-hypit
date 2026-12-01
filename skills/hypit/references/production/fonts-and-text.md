@@ -11,8 +11,8 @@ the wording, placement and lifetime. Changing one of these can preserve the othe
 ## Select a face or a fallback stack
 
 ```svml
-<import as="fonts" from="@hypit/fontsource@1"/>
-<import as="media" from="@hypit/media@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 
 <fonts:Face id="headline-font" package="@fontsource/archivo-black" weight="400" style="normal"/>
 <fonts:Face id="body-latin" package="@fontsource-variable/inter" weight="700" style="normal"/>
@@ -45,7 +45,7 @@ so the chosen face travels with the build instead of depending on a family name 
 machine. For example, a project can use a local brand face alongside an explicit Chinese fallback:
 
 ```svml
-<import as="asset" from="@hypit/media@1"/>
+<import as="asset" from="@arckhe-hypit/media@1"/>
 <asset:Font id="brand-font" src="./assets/fonts/brand-semibold.woff2" weight="600" style="normal"/>
 <fonts:Face id="chinese-font" package="@fontsource-variable/noto-sans-sc" weight="600" style="normal"/>
 
@@ -92,8 +92,8 @@ Script Caption remains appropriate when the displayed wording follows the perfor
 The following excerpt assumes the named Fonts, layout Frames, Timeline and Recipes exist:
 
 ```svml
-<import as="copy" from="@hypit/text@1"/>
-<import as="typo" from="@hypit/text-fine@1"/>
+<import as="copy" from="@arckhe-hypit/text@1"/>
+<import as="typo" from="@arckhe-hypit/text-fine@1"/>
 
 <typo:Style id="headline-style" recipe={look.text.title} font={headline-font}>
   <typo:Fill color="#F1E7D8"/>
@@ -120,7 +120,7 @@ remains visible at the occurrence where it affects composition.
 | Flow | A SpatialFrame for wrapping and fitting text in a bounded region |
 | Path | A SpatialPath for text following an authored curve |
 
-Query `hypit vocabulary @hypit/text-fine --tag Style` for the Recipe properties and
+Query `hypit vocabulary @arckhe-hypit/text-fine --tag Style` for the Recipe properties and
 `--tag Flow`, `--tag Point` or `--tag Path` for placement, content and motion forms. [Spatial layout](spatial.md) explains the
 geometry these inputs carry.
 

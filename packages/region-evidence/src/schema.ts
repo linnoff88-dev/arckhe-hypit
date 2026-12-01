@@ -1,5 +1,5 @@
-import type { ValueSchema } from "@hypit/hypit/protocol";
-import { spatialFrameSchema } from "@hypit/spatial";
+import type { ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialFrameSchema } from "@arckhe-hypit/spatial";
 
 const object = (fields: Readonly<Record<string, { readonly schema: ValueSchema; readonly optional?: boolean }>>): ValueSchema => ({ kind: "object", fields });
 

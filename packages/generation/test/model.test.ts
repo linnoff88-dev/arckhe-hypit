@@ -6,14 +6,14 @@ import {
   sealGenerationMediaBinding,
   sealGenerationRequestDraft,
   sealGenerationPortTable,
-} from "@hypit/generation";
+} from "@arckhe-hypit/generation";
 import {
   createExactModelPrimaryGenerationFragment,
   defineExactModelModule,
   plannedExactModelRequest,
-} from "@hypit/generation/model";
-import type { BuildState } from "@hypit/protocol";
-import { sealText } from "@hypit/text";
+} from "@arckhe-hypit/generation/model";
+import type { BuildState } from "@arckhe-hypit/protocol";
+import { sealText } from "@arckhe-hypit/text";
 
 const ports = sealGenerationPortTable({
   model: "graph-native-image",
@@ -106,7 +106,7 @@ test("planning follows the model's declared assembly edges and leaves an upstrea
   const state = {
     records: [
       { id: "draft:initial", type: endpoint.draftType, value: { kind: "inline", value: sealGenerationRequestDraft(ports, {}) } },
-      { id: "prompt", type: { module: { name: "@hypit/text", version: "1" }, name: "Text" }, value: { kind: "inline", value: sealText("draw the authored scene") } },
+      { id: "prompt", type: { module: { name: "@arckhe-hypit/text", version: "1" }, name: "Text" }, value: { kind: "inline", value: sealText("draw the authored scene") } },
       { id: "binding", type: endpoint.mediaBindings.images!.type, value: { kind: "inline", value: sealGenerationMediaBinding(mediaPort as never, { role: "image" }) } },
       // Deliberately request-shaped, but not connected to the declared assembly chain.
       { id: "decoy", type: endpoint.requestType, value: { kind: "inline", value: { ports: { prompt: ["wrong"] } } } },

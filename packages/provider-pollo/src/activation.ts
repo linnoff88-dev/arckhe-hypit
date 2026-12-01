@@ -6,12 +6,12 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createPolloProvider } from "./provider.js";
 
 const adapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-pollo",
+  use: "@arckhe-hypit/provider-pollo",
   activate(context) {
     if (context.pool === undefined) throw new Error("Pollo Provider Pool is required");
     const config = runtimeConfigObject(context.config, "Pollo");

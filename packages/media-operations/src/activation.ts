@@ -1,7 +1,7 @@
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { createRunFragmentFacet } from "@hypit/hypit/run";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { createRunFragmentFacet } from "@arckhe-hypit/arckhe-hypit/run";
 import {
   decodeSynchronizedMediaSurface,
   decodeStillVideoSurface,
@@ -20,7 +20,7 @@ export const hypitPackage = {
   modules: [{ manifest: mediaOperationsManifest }],
   facets: [
     ...[mediaOperationsComponent].flatMap((component) => [createProducerPackageFacet(component), createAdmissionPackageFacet(component)]),createRunFragmentFacet({
-    name: "@hypit/media-operations@1",
+    name: "@arckhe-hypit/media-operations@1",
     fragments: {
       "still-video": stillVideoFragment,
     },

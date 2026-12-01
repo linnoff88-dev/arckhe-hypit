@@ -1,15 +1,15 @@
-import type { Narrative, NarrativeToken } from "@hypit/narrative";
-import { sealAlignedTranscriptEvidence } from "@hypit/speech-evidence";
-import type { AlignedTranscriptEvidence, SpeechCharacterEvidence, SpeechWordEvidence } from "@hypit/speech-evidence";
+import type { Narrative, NarrativeToken } from "@arckhe-hypit/narrative";
+import { sealAlignedTranscriptEvidence } from "@arckhe-hypit/speech-evidence";
+import type { AlignedTranscriptEvidence, SpeechCharacterEvidence, SpeechWordEvidence } from "@arckhe-hypit/speech-evidence";
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { narrativeValue, parseScript as parseScriptSource } from "@hypit/script";
+import { narrativeValue, parseScript as parseScriptSource } from "@arckhe-hypit/script";
 import {
   SpeechAlignmentError,
   alignWordGroups,
   materializeNarrativeAlignment,
-} from "@hypit/narrative-speech-alignment";
+} from "@arckhe-hypit/narrative-speech-alignment";
 import { locateAlignedSegmentTiming } from "../src/locate.js";
 import type { AlignmentBasis } from "../src/locate.js";
 

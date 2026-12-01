@@ -10,7 +10,7 @@ import type {
   ResolvedTypeDeclaration,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import { invariant } from "./error.js";
 import { capabilityKey, moduleKey, producerKey, typeKey } from "./reference.js";

@@ -1,14 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { createResolvedClosure } from "@hypit/kernel";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
 import {
   AuthorFrontendRegistry,
-} from "@hypit/author";
-import { SourceClosureError, compileSourceClosure } from "@hypit/compiler";
-import type { ResolvedSource } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
-import type { ModuleManifest, TypeRef } from "@hypit/protocol";
+} from "@arckhe-hypit/author";
+import { SourceClosureError, compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { ResolvedSource } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
+import type { ModuleManifest, TypeRef } from "@arckhe-hypit/protocol";
 
 const moduleRef = { name: "example.identity", version: "1" } as const;
 const identityType = { module: moduleRef, name: "PublicIdentity" } satisfies TypeRef;

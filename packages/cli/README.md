@@ -1,10 +1,10 @@
-# `@hypit/cli`
+# `@arckhe-hypit/cli`
 
 Domain neutral commands for checking, planning, building and inspecting Hypit projects.
 
 The command engine receives one explicit `CliDistribution`. A distribution supplies the compiler,
 trusted bootstrap packages, source package discovery and its Runtime Host. The official video
-executable assembles the Local Runtime through `@hypit/video`; another application may provide
+executable assembles the Local Runtime through `@arckhe-hypit/video`; another application may provide
 another Host without changing this package or pretending that a local Profile selected it.
 
 `CliDistribution` and the command surface are separate axes. The Distribution supplies compilation,
@@ -26,7 +26,7 @@ Distribution or project installation, while the ordinary package manager lockfil
 Installing a project package or importing it from Source never grants CLI authority. Two modules
 cannot own the same root or replace a domain-neutral or Distribution command.
 
-Command packages can import the structural authoring types from `@hypit/hypit/cli`; the selected
+Command packages can import the structural authoring types from `@arckhe-hypit/arckhe-hypit/cli`; the selected
 module export must expose a `cliCommandModules` array of `hypit.cli-command@1` values. That public
 surface contains no video types and does not let a contribution replace the Host.
 
@@ -73,7 +73,7 @@ promising to restart failed execution or describing the interruption as a Result
 
 `runtime`, `programs`, `paths` and the private Worker entry belong to the selected Local Runtime
 command module, not to this generic command engine. They still appear under the one `hypit` command
-because the official Distribution explicitly selects `@hypit/runtime-local/cli`.
+because the official Distribution explicitly selects `@arckhe-hypit/runtime-local/cli`.
 
 Run choices count explicit Candidate selections, which can supply existing work or execute an
 alternative producer. They are not a count of reused files. Result output counts describe all
@@ -110,7 +110,7 @@ available.
 
 Runtime-aware generic commands use an explicit `--runtime` for that invocation, or ask the selected
 Distribution for exactly the resolved project's Runtime selection. The official Local Runtime module
-owns the `.hypit/runtime` pointer and its `runtime use` command; the generic CLI does not know its
+owns the `.arckhe-hypit/runtime` pointer and its `runtime use` command; the generic CLI does not know its
 filesystem representation, Worker process or managed Programs. Project selection remains available on
 generic diagnosis/execution/auth commands and on the Local Runtime module's commands.
 
@@ -187,7 +187,7 @@ from a lookup that still needs the Build's Runtime or correct project selection.
 `inspect` exposes an available log separately from authored Outputs. `hypit runtime logs` reads the
 Worker process log instead, for Runtime startup or process-level failures.
 
-Project context resolution is owned by [`@hypit/project`](../project/README.md).
+Project context resolution is owned by [`@arckhe-hypit/project`](../project/README.md).
 History Source filters resolve existing filesystem links before comparing project-relative Result
 paths. A deleted Source or directory remains queryable: only its existing ancestor is resolved and
 the missing path suffix is retained. This is local argument handling, with no saved alias inventory.

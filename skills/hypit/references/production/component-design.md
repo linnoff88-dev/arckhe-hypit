@@ -111,16 +111,16 @@ its layout through the Timeline and shared temporal projections. Replacing a pro
 Script then changes content and semantic anchors while preserving the behavior. Source sampling comes
 from each source Window; final geometry comes from the component's explicit picture-plane Frames.
 
-The repository's [video examples](https://github.com/hypit-ai/hypit/tree/main/examples) show different
+The repository's [video examples](https://github.com/hypit-ai/arckhe-hypit/tree/main/examples) show different
 applications: a persistent ranking board, related podcast views, a shared interview encounter and
 coordinated explainer scenes. Trace why a behavior has its owner, what drives its time, and which
 inputs a changed brief would replace. Their notes explain those choices; the scene lists are each
 production's design. In the explainer, scenes retain fixed internal details while Script events,
 Caption and presenter framing remain independently authored.
 Install the selected example's declared dependencies with `npm ci` as its README directs;
-in another project selecting Ranking, use `npm install @hypit/ranking@^0.1.0`.
+in another project selecting Ranking, use `npm install @arckhe-hypit/ranking@^0.1.0`.
 For that whole-work relationship, read [Presenter-led visual explainers](../playbooks/formats/presenter-led-explainer.md).
-The [explainer's craft notes](https://github.com/hypit-ai/hypit/blob/main/examples/complex-explainer/productions/explainer/CRAFT-NOTES.md)
+The [explainer's craft notes](https://github.com/hypit-ai/arckhe-hypit/blob/main/examples/complex-explainer/productions/explainer/CRAFT-NOTES.md)
 trace concrete revisions back to their design decisions and source owners.
 
 ## Let meaning drive the behavior
@@ -217,7 +217,7 @@ adjustments the user needs, such as Caption position and color, through the exis
 An empty parameter panel alone is no reason to widen the component interface.
 [Companion authoring](studio-companions.md) owns those bindings.
 
-If the current project deliberately installed `@hypit/ranking`, its README is one example of
+If the current project deliberately installed `@arckhe-hypit/ranking`, its README is one example of
 semantic reveals, settled state, layout and editor Items. Do not assume that optional package is
 part of the Distribution or install it merely to begin a component. Carry only a relationship that
 answers the current video's need into the project component's own design.

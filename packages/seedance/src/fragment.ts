@@ -1,8 +1,8 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { generationProducers } from "@hypit/generation";
-import { createExactModelPrimaryGenerationFragment } from "@hypit/generation/model";
-import type { ExactModelEndpoint, ExactModelMediaInput, ExactModelTextInput } from "@hypit/generation/model";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { generationProducers } from "@arckhe-hypit/generation";
+import { createExactModelPrimaryGenerationFragment } from "@arckhe-hypit/generation/model";
+import type { ExactModelEndpoint, ExactModelMediaInput, ExactModelTextInput } from "@arckhe-hypit/generation/model";
 
 const input = (name: string) => ({ kind: "fragment-input" as const, name });
 const operation = (id: string) => ({ kind: "fragment-operation" as const, operation: id });

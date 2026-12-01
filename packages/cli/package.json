@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/cli",
+  "name": "@arckhe-hypit/cli",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,24 +8,24 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/result": "workspace:*",
-    "@hypit/compiler": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/executor": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/loader": "workspace:*",
-    "@hypit/project": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/run": "workspace:*",
-    "@hypit/runtime": "workspace:*",
-    "@hypit/source": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/workspace": "workspace:*",
+    "@arckhe-hypit/result": "workspace:*",
+    "@arckhe-hypit/compiler": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/loader": "workspace:*",
+    "@arckhe-hypit/project": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/run": "workspace:*",
+    "@arckhe-hypit/runtime": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/workspace": "workspace:*",
     "typescript": "5.9.3"
   },
   "devDependencies": {
-    "@hypit/markup": "workspace:*",
-    "@hypit/runtime-local": "workspace:*"
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*"
   }
 }

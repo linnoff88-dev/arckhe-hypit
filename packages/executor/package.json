@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/executor",
+  "name": "@arckhe-hypit/executor",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,11 +8,11 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/producer": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/endpoint": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/runtime": "workspace:*",
-    "@hypit/admission": "workspace:*"
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/endpoint": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/runtime": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*"
   }
 }

@@ -1,6 +1,6 @@
 import type {
   LogicalOutputRef,
-} from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export type BuildPublishedOutput = {
   /** Author-provided display name; the Output identifier remains unchanged. */

@@ -1,4 +1,4 @@
-# `@hypit/minimax-h3`
+# `@arckhe-hypit/minimax-h3`
 
 Exact author/compute contracts and package-owned author Surfaces for MiniMax H3 video generation.
 

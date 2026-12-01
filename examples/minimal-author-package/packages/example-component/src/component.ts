@@ -1,11 +1,11 @@
-import { sealVisualTrack } from "@hypit/composition";
-import type { Timeline } from "@hypit/timeline";
-import type { SpatialFrame } from "@hypit/spatial";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, TypedRecord } from "@hypit/hypit/protocol";
-import type { ProducerPackage, ProducerHandler } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+import { sealVisualTrack } from "@arckhe-hypit/composition";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, TypedRecord } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerPackage, ProducerHandler } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 import { exampleProducers, exampleTypes } from "./manifest.js";
 
 const inline = <T>(record: { readonly value: { readonly kind: string; readonly value?: unknown } } | undefined): T => {

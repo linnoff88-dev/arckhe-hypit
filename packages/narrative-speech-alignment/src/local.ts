@@ -1,7 +1,7 @@
-import type { Narrative, NarrativeSegmentRef } from "@hypit/narrative";
-import type { NarrativeAlignment } from "@hypit/narrative-temporal";
-import type { AlignedTranscriptEvidence } from "@hypit/speech-evidence";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import type { Narrative, NarrativeSegmentRef } from "@arckhe-hypit/narrative";
+import type { NarrativeAlignment } from "@arckhe-hypit/narrative-temporal";
+import type { AlignedTranscriptEvidence } from "@arckhe-hypit/speech-evidence";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import { locateAlignedSegmentTiming } from "./locate.js";
 import { materializeNarrativeAlignment } from "./materialize.js";

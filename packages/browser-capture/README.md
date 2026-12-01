@@ -1,12 +1,12 @@
-# `@hypit/browser-capture`
+# `@arckhe-hypit/browser-capture`
 
 Browser material capture for websites and authored HTML. The package owns browser lifecycle and file
 capture; the task owns navigation, page state and the material worth showing. It imports Puppeteer Core,
 the upstream browser installer and Sharp directly. Its library does not create a Source Graph, Build,
-Result or Runtime; completed recordings reuse `@hypit/media-local`'s explicit file probe instead of
+Result or Runtime; completed recordings reuse `@arckhe-hypit/media-local`'s explicit file probe instead of
 forking a second ffprobe parser. The package's CLI contribution uses the installed Hypit CLI host.
 
-This package also owns the `@hypit/browser-capture/cli` contribution used by the Distribution for
+This package also owns the `@arckhe-hypit/browser-capture/cli` contribution used by the Distribution for
 `hypit capture screenshot` and `hypit capture run`. See `hypit capture --help`
 for command options. Puppeteer Core is a pinned Distribution dependency, so a plain video project
 needs no browser-library installation or private `node_modules` import path.
@@ -88,5 +88,5 @@ belong in those scripts through normal Puppeteer APIs. A simple screenshot waits
 `--wait-for` and `--wait-ms` add an authored readiness condition. The package does not interpret
 websites or silently rewrite page content.
 
-Library consumers import `@hypit/browser-capture` directly. The root Distribution selects it as an
-ordinary npm dependency; it does not republish the library through an `@hypit/hypit/*` facade.
+Library consumers import `@arckhe-hypit/browser-capture` directly. The root Distribution selects it as an
+ordinary npm dependency; it does not republish the library through an `@arckhe-hypit/arckhe-hypit/*` facade.

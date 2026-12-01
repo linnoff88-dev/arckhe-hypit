@@ -1,4 +1,4 @@
-# `@hypit/author`
+# `@arckhe-hypit/author`
 
 Parser-independent author linking and static Graph Fragment elaboration outside SVML Core.
 
@@ -14,14 +14,14 @@ phases:
 Because all exports are collected before any input is resolved, declaration order has no meaning
 and a component may reference a later component. The linker itself does not parse `.svml`, execute
 package code or know any domain vocabulary. The non-video laboratory test demonstrates that the
-same layer works without `@hypit/markup` or audiovisual contracts.
+same layer works without `@arckhe-hypit/markup` or audiovisual contracts.
 
 The official Markup adapter emits this exact Author Module format. Its separate non-video
 integration fixture proves the complete `source → Surface → AuthorModule → Graph → BuildPlan` path;
 Markup still does not become a prerequisite for direct API or visual-editor callers.
 
 The package owns the parser-independent Frontend, Author Module, Source Closure and provenance
-contracts consumed by compilation. `@hypit/compiler` owns recursive discovery and closure
+contracts consumed by compilation. `@arckhe-hypit/compiler` owns recursive discovery and closure
 orchestration: it receives a `ResolvedSource`, exact Frontend registry, immutable module closure and
 Workspace resolver, rejects cycles and duplicate aliases, and decodes dependencies before their
 importers. The Author linker then qualifies private Record/component identities and binds only
@@ -50,7 +50,7 @@ browser upload, repository object or remote content store.
 
 Frontend output passes a Host-owned Record validation hook before linking. The hook is permitted to
 reject a Record but is forbidden to rewrite Record identity, Type or value.
-`@hypit/compiler` wires this to `@hypit/admission` by default, so authored
+`@arckhe-hypit/compiler` wires this to `@arckhe-hypit/admission` by default, so authored
 values use the same Type-owner gate as Producer, Provider and provided Candidate values.
 
 A `hypit.fragment@1` value may reference only declared Fragment inputs and local Operations. It
@@ -68,6 +68,6 @@ edges. The result is ordinary graph data that Core validates again before freezi
 does not name an Author Logical Output. Run frontends keep Candidate declaration and the explicit
 `output -> candidate` Satisfaction edge separate.
 
-`@hypit/author` is a reusable graph-construction owner, not a universal Author SDK facade. A domain
+`@arckhe-hypit/author` is a reusable graph-construction owner, not a universal Author SDK facade. A domain
 normally adds its own contract and component packages; Text remains only one
 optional frontend capable of producing the same Author Module data.

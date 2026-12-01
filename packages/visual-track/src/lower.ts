@@ -1,12 +1,12 @@
-import type { Timeline } from "@hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import type {
   VisualAnimation,
   VisualElement,
   VisualStyleDeclaration,
   VisualSourceTimeMap,
-} from "@hypit/composition";
-import { mapSpatialPoint } from "@hypit/spatial";
-import type { SpatialFrame, SpatialPath } from "@hypit/spatial";
+} from "@arckhe-hypit/composition";
+import { mapSpatialPoint } from "@arckhe-hypit/spatial";
+import type { SpatialFrame, SpatialPath } from "@arckhe-hypit/spatial";
 
 import { poseAnimation, samplingAnimation } from "./motion.js";
 import { resolveVisualSourceTime } from "./source-time.js";

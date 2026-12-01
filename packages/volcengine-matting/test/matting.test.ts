@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { blobTypes } from "@hypit/blob";
-import { parseStructuredElement } from "@hypit/markup";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
 import { sealPortraitMattingRequest } from "../src/index.js";
 import { decodePortraitMattingSurface } from "../src/surface.js";
 

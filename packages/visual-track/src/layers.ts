@@ -1,16 +1,16 @@
 import {
   assertCompositableSurfaceRef,
   verifySynchronizedMedia,
-} from "@hypit/media";
-import type { CompositableSurfaceRef, SynchronizedMedia } from "@hypit/media";
-import { canonicalize, isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, SynchronizedMedia } from "@arckhe-hypit/media";
+import { canonicalize, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   assertContentFit,
   assertIntrinsicExtent,
   assertSpatialMap2D,
-} from "@hypit/spatial";
-import type { ContentFit, IntrinsicExtent, SpatialMap2D } from "@hypit/spatial";
+} from "@arckhe-hypit/spatial";
+import type { ContentFit, IntrinsicExtent, SpatialMap2D } from "@arckhe-hypit/spatial";
 
 import type {
   MediaGradientStop,

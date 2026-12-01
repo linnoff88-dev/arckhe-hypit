@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 
-import { blobManifest, blobTypes } from "@hypit/blob";
+import { blobManifest, blobTypes } from "@arckhe-hypit/blob";
 import {
   createResolvedClosure,
   link,
@@ -10,13 +10,13 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
-import { elaborateAuthorGraph } from "@hypit/author";
+} from "@arckhe-hypit/kernel";
+import { elaborateAuthorGraph } from "@arckhe-hypit/author";
 import {
   generationManifest,
   sealGenerationMediaBinding,
   sealGenerationRequestDraft,
-} from "@hypit/generation";
+} from "@arckhe-hypit/generation";
 import {
   createGptImageCleanFragment,
   gptImage2Ports,
@@ -25,24 +25,24 @@ import {
   gptImageEndpoints,
   gptImageManifest,
   sealGptImage2Draft,
-} from "@hypit/gpt-image";
-import { imageOperationsManifest, imageTransformTypes } from "@hypit/image-operations";
-import { exactModelMediaInputNames } from "@hypit/generation/model";
-import { mediaManifest } from "@hypit/media";
-import { narrativeManifest } from "@hypit/narrative";
-import { timelARCKHÉnifest } from "@hypit/timeline";
-import { temporalManifest } from "@hypit/temporal";
-import type { CanonicalValue, ResourceId, ModuleManifest, StoredValue, TypeRef } from "@hypit/protocol";
-import { createProvidedCandidate } from "@hypit/run";
+} from "@arckhe-hypit/gpt-image";
+import { imageOperationsManifest, imageTransformTypes } from "@arckhe-hypit/image-operations";
+import { exactModelMediaInputNames } from "@arckhe-hypit/generation/model";
+import { mediaManifest } from "@arckhe-hypit/media";
+import { narrativeManifest } from "@arckhe-hypit/narrative";
+import { timelARCKHÉnifest } from "@arckhe-hypit/timeline";
+import { temporalManifest } from "@arckhe-hypit/temporal";
+import type { CanonicalValue, ResourceId, ModuleManifest, StoredValue, TypeRef } from "@arckhe-hypit/protocol";
+import { createProvidedCandidate } from "@arckhe-hypit/run";
 import {
   createSeedanceAssembledGenerationFragment,
   seedanceEndpoints,
   seedanceManifest,
   seedancePorts,
-} from "@hypit/seedance";
-import { spatialManifest } from "@hypit/spatial";
-import { recipeManifest } from "@hypit/recipe";
-import { textManifest } from "@hypit/text";
+} from "@arckhe-hypit/seedance";
+import { spatialManifest } from "@arckhe-hypit/spatial";
+import { recipeManifest } from "@arckhe-hypit/recipe";
+import { textManifest } from "@arckhe-hypit/text";
 
 const image = (name: string) => ({
   kind: "blob" as const,

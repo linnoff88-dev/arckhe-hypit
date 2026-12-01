@@ -1,6 +1,6 @@
 # Hypit local WhisperX runtime
 
-This is the trusted, warm Python process owned and shipped by `@hypit/provider-whisperx-local`.
+This is the trusted, warm Python process owned and shipped by `@arckhe-hypit/provider-whisperx-local`.
 It is Provider material, not another package, an author-importable SVML module or part of Core.
 
 The service has one narrow job:

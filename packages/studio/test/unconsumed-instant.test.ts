@@ -4,26 +4,26 @@ import type { TestContext } from "node:test";
 import { mkdtemp, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { createVideoDistribution } from "@hypit/video";
+import { createVideoDistribution } from "@arckhe-hypit/video";
 import { loadStudioDomain } from "../src/domain.js";
 import { loadStudioCompanionRegistry } from "../src/companion-assembly.js";
 import { loadStudioRun } from "../src/run.js";
 import { executeStudioProjection, MemoryResourceStore } from "../src/execute.js";
 import { observedTemporalValues, resolveStudioDeclarations } from "../src/temporal-declarations.js";
-import { Executor } from "@hypit/hypit/executor";
+import { Executor } from "@arckhe-hypit/arckhe-hypit/executor";
 import { readStudioSession } from "../src/session.js";
 
 async function fixture(t: TestContext, extra = "", target = "program.timeline") {
   const root = await mkdtemp(join(tmpdir(), "hypit-studio-unused-time-"));
   t.after(() => rm(root, { recursive: true, force: true }));
-  await writeFile(join(root, "main.svml"), `<?svml using="@hypit/markup@1"?>
+  await writeFile(join(root, "main.svml"), `<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import as="time" from="@hypit/timeline-author@1"/>
-  <import as="media" from="@hypit/media@1"/>
-  <import as="mediaop" from="@hypit/media-operations@1"/>
-  <import as="space" from="@hypit/spatial@1"/>
-  <import as="visual" from="@hypit/visual-track@1"/>
-  <import as="film" from="@hypit/film@1"/>
+  <import as="time" from="@arckhe-hypit/timeline-author@1"/>
+  <import as="media" from="@arckhe-hypit/media@1"/>
+  <import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+  <import as="space" from="@arckhe-hypit/spatial@1"/>
+  <import as="visual" from="@arckhe-hypit/visual-track@1"/>
+  <import as="film" from="@arckhe-hypit/film@1"/>
   <import as="look" source="./look.svs"/>
   <time:Clock id="clock" frame-rate="30"/>
   <time:Timeline id="program" clock={clock} end="3s">
@@ -35,9 +35,9 @@ async function fixture(t: TestContext, extra = "", target = "program.timeline") 
 </svml>`);
   await writeFile(join(root, "source.mp4"), "A probe must require the Runtime; this fixture is never decoded.");
   await writeFile(join(root, "pixel.png"), Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5ZkAAAAASUVORK5CYII=", "base64"));
-  await writeFile(join(root, "look.svs"), '<?svml using="@hypit/recipe@1"?><sheet version="1">film.main { background: #000000; }</sheet>');
+  await writeFile(join(root, "look.svs"), '<?svml using="@arckhe-hypit/recipe@1"?><sheet version="1">film.main { background: #000000; }</sheet>');
   const runPath = join(root, "main.svrun");
-  await writeFile(runPath, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runPath, `<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1"><author source="./main.svml"/><target output="${target}"/></svrun>`);
   const domain = await loadStudioDomain({ run: runPath, workspaceRoot: root,
     packageRoot: process.cwd(), distribution: createVideoDistribution() });

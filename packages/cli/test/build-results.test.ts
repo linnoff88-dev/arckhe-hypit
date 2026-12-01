@@ -11,13 +11,13 @@ import {
   FileBuildResult,
   FileBuildResultRepository,
   ownedFileReference,
-} from "@hypit/result/node";
-import { ModulePackageRegistry, Compiler } from "@hypit/compiler";
-import { AuthorFrontendRegistry, sealGraphFragment } from "@hypit/author";
-import { createMarkupAuthorFrontend, MarkupSurfaceRegistry } from "@hypit/markup";
-import type { BuildState, ModuleManifest, ProducerRef, TypeRef } from "@hypit/protocol";
-import { runMarkupFrontend } from "@hypit/markup/run";
-import { NodeFilesystemWorkspace } from "@hypit/workspace/node";
+} from "@arckhe-hypit/result/node";
+import { ModulePackageRegistry, Compiler } from "@arckhe-hypit/compiler";
+import { AuthorFrontendRegistry, sealGraphFragment } from "@arckhe-hypit/author";
+import { createMarkupAuthorFrontend, MarkupSurfaceRegistry } from "@arckhe-hypit/markup";
+import type { BuildState, ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/protocol";
+import { runMarkupFrontend } from "@arckhe-hypit/markup/run";
+import { NodeFilesystemWorkspace } from "@arckhe-hypit/workspace/node";
 
 import type { CliDistribution } from "../src/distribution.js";
 import { createCatalogDescriptor } from "../src/build-planning.js";
@@ -451,12 +451,12 @@ test("build-record selects one exact Result Output without leaking its storage a
 
     const authorFile = join(root, "main.svml");
     const runFile = join(root, "reuse.svrun");
-    await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+    await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
   <import as="media" from="example.result-reuse@1"/>
   <media:Video id="shot"/>
 </svml>`, "utf8");
-    await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+    await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="shot.video"/>
@@ -589,7 +589,7 @@ test("build-record selects one exact Result Output without leaking its storage a
     // Explicit export collects a standalone bundle, including same-named files with different owners.
     const bundle = join(root, "exported-layout");
     await jsonCommand(["get", "bld_20260902T110000003Z_0000000001", "--output", "shot.video", "--to", bundle], root);
-    const exported = JSON.parse(await readFile(join(bundle, "value.json"), "utf8")) as import("@hypit/result").BuildResultValueDocument;
+    const exported = JSON.parse(await readFile(join(bundle, "value.json"), "utf8")) as import("@arckhe-hypit/result").BuildResultValueDocument;
     assert.equal(exported.resources.length, 3);
     const exportedPaths = new Set<string>();
     for (const binding of exported.resources) {
@@ -605,7 +605,7 @@ test("build-record selects one exact Result Output without leaking its storage a
     // A file Candidate is a live address, even when republished by separate Builds.
     const externalPath = join(root, "selected.mp4");
     await writeFile(externalPath, bytes);
-    await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+    await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1"><author source="./main.svml"/><target output="shot.video"/>
 <file id="selected" type="example.result-reuse@1#Video" from="./selected.mp4" media-type="video/mp4"/>
 <satisfy output="shot.video" candidate="selected"/></svrun>`);
@@ -663,7 +663,7 @@ test("Composite Result resources rebuild each shared container once", async () =
     } }),
     describeFile: async () => file,
     openFile: async () => undefined,
-  } as unknown as import("@hypit/result").BuildResultRepository;
+  } as unknown as import("@arckhe-hypit/result").BuildResultRepository;
   const resolved = await resolveBuildResultValue(repository, "owner", "composite");
   assert.equal(resolved?.value.kind, "inline");
   assert.equal(visited, count, "the root array is rebuilt once rather than once per Resource binding");
@@ -706,14 +706,14 @@ test("logs reads finished evidence without a Runtime and clearly limits the tail
   const root = await mkdtemp(join(tmpdir(), "hypit-cli-logs-"));
   try {
     const id = "bld_20260913T130000000Z_0000000001";
-    const result = await FileBuildResult.create(join(root, ".hypit/results"), {
+    const result = await FileBuildResult.create(join(root, ".arckhe-hypit/results"), {
       id, source: { id: "main.svml" }, targets: [], publishedOutputs: [],
     });
     const records = ["started", "completed"].map((kind, time) => ({ format: "hypit.execution-log@1", time, kind, endpoint: "renderer", command: "c1" }));
     await result.finish({ outcome: "complete", executionLog: (async function* () {
       yield Buffer.from(records.map((record) => JSON.stringify(record) + "\n").join(""));
     })() });
-    await writeFile(join(root, ".hypit/runtime"), "missing-profile.json\n");
+    await writeFile(join(root, ".arckhe-hypit/runtime"), "missing-profile.json\n");
     assert.ok((await humanCommand(["inspect", id], root)).includes(
       commandHint(["logs", id], { projectRoot: await realpath(root) }),
     ));
@@ -767,7 +767,7 @@ test("logs reports unavailable evidence as unsuccessful, while an existing empty
     for (const state of ["missing", "no-log", "empty-log"] as const) {
       if (state === "no-log") await fixture(root);
       if (state === "empty-log") {
-        const result = await FileBuildResult.create(join(root, ".hypit/results"), {
+        const result = await FileBuildResult.create(join(root, ".arckhe-hypit/results"), {
           id: "bld_20260902T110000001Z_0000000001", source: { id: "main.svml" }, targets: [], publishedOutputs: [],
         });
         await result.finish({ outcome: "complete", executionLog: (async function* () {})() });

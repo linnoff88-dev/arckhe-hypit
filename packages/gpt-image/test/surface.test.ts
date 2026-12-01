@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { blobTypes } from "@hypit/blob";
-import { parseStructuredElement } from "@hypit/markup";
-import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/markup";
-import { textTypes } from "@hypit/text";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { textTypes } from "@arckhe-hypit/text";
 
 import {
   decodeCleanGptImageSurface,

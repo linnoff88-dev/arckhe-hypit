@@ -1,14 +1,14 @@
-import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import type { Timeline } from "@hypit/timeline";
+import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   composeTemporalWindow,
   projectProgramInstant,
   shiftTemporalInstant,
   temporalExtentFromDuration,
-} from "@hypit/temporal";
-import type { TemporalDuration, TemporalInstantExpression } from "@hypit/temporal";
-import { projectNarrativeInstant } from "@hypit/narrative-temporal";
-import type { NarrativeProjection } from "@hypit/narrative-temporal";
+} from "@arckhe-hypit/temporal";
+import type { TemporalDuration, TemporalInstantExpression } from "@arckhe-hypit/temporal";
+import { projectNarrativeInstant } from "@arckhe-hypit/narrative-temporal";
+import type { NarrativeProjection } from "@arckhe-hypit/narrative-temporal";
 
 export type TemporalWindowProjection = {
   readonly start: TemporalInstantExpression;
@@ -16,7 +16,7 @@ export type TemporalWindowProjection = {
 };
 type NarrativeInstantExpression = {
   readonly ref: "selection.start" | "selection.end" | "segment.start" | "segment.end" | "moment.cue";
-  readonly offset?: import("@hypit/temporal").TemporalDuration;
+  readonly offset?: import("@arckhe-hypit/temporal").TemporalDuration;
 };
 type NarrativeWindowProjection = { readonly start: NarrativeInstantExpression; readonly end: NarrativeInstantExpression };
 

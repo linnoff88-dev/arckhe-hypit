@@ -1,8 +1,8 @@
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
 import { temporalManifest } from "./index.js";
 import { temporalComponent } from "./component.js";
-import { createStudioCompanionFacet } from "@hypit/studio-companion";
+import { createStudioCompanionFacet } from "@arckhe-hypit/studio-companion";
 import { commonTemporalStudioRelations } from "./studio.js";
 
 export const hypitPackage = {

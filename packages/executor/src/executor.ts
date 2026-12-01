@@ -1,7 +1,7 @@
-import { reduce, resolveNeedCommand, resolveProducer } from "@hypit/kernel";
-import type { ProducerHandlerResult } from "@hypit/producer";
-import type { EndpointCredential, EndpointFulfillment, EndpointOutcome } from "@hypit/endpoint";
-import { endpointResourceClaims } from "@hypit/endpoint";
+import { reduce, resolveNeedCommand, resolveProducer } from "@arckhe-hypit/kernel";
+import type { ProducerHandlerResult } from "@arckhe-hypit/producer";
+import type { EndpointCredential, EndpointFulfillment, EndpointOutcome } from "@arckhe-hypit/endpoint";
+import { endpointResourceClaims } from "@arckhe-hypit/endpoint";
 import type {
   BuildState,
   CommandResult,
@@ -9,12 +9,12 @@ import type {
   FulfillNeedCommand,
   InvokeProducerCommand,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   TypeValidatorRegistry,
   validateValue,
-} from "@hypit/admission";
-import type { TypeValidatorRegistryLike } from "@hypit/admission";
+} from "@arckhe-hypit/admission";
+import type { TypeValidatorRegistryLike } from "@arckhe-hypit/admission";
 import type {
   ResourceStore,
   CredentialStore,
@@ -27,8 +27,8 @@ import type {
   RuntimeExecutionResult,
   RuntimePreparation,
   RuntimeRunnableCommand,
-} from "@hypit/runtime";
-import { writableCredentialStore } from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
+import { writableCredentialStore } from "@arckhe-hypit/runtime";
 
 import { MemoryResourceStore } from "./resources.js";
 import {
@@ -54,19 +54,19 @@ export type ExecutorOptions = {
   readonly operations?: OperationStore;
   readonly credentials?: CredentialStore;
   readonly validators?: TypeValidatorRegistryLike;
-  readonly actions?: import("@hypit/runtime").RuntimeActionExecutor;
+  readonly actions?: import("@arckhe-hypit/runtime").RuntimeActionExecutor;
 };
 
 type Executable =
   | {
       readonly command: InvokeProducerCommand;
-      readonly resources: readonly import("@hypit/runtime").RuntimeResourceClaim[];
+      readonly resources: readonly import("@arckhe-hypit/runtime").RuntimeResourceClaim[];
       readonly run: () => Promise<ProducerHandlerResult>;
     }
   | {
       readonly command: FulfillNeedCommand;
       readonly endpointId: string;
-      readonly resources: readonly import("@hypit/runtime").RuntimeResourceClaim[];
+      readonly resources: readonly import("@arckhe-hypit/runtime").RuntimeResourceClaim[];
       readonly registration: EndpointRegistration;
     };
 
@@ -96,7 +96,7 @@ export class Executor {
   readonly operations: OperationStore | undefined;
   readonly credentials: CredentialStore | undefined;
   readonly validators: TypeValidatorRegistryLike;
-  readonly #actions: import("@hypit/runtime").RuntimeActionExecutor | undefined;
+  readonly #actions: import("@arckhe-hypit/runtime").RuntimeActionExecutor | undefined;
   readonly #credentialReads = new Map<string, Promise<CredentialValue | undefined>>();
 
   constructor(options: ExecutorOptions = {}) {
@@ -365,7 +365,7 @@ export class Executor {
         }
       },
       ...(context?.recordExecution === undefined ? {} : {
-        reportDiagnostic: (diagnostic: import("@hypit/runtime").ExecutionDiagnostic) =>
+        reportDiagnostic: (diagnostic: import("@arckhe-hypit/runtime").ExecutionDiagnostic) =>
           context.recordExecution!({ endpoint, kind: "diagnostic", ...diagnostic }),
       }),
     };
@@ -383,7 +383,7 @@ export class Executor {
     const command = operation.request;
     if (command === undefined) throw new Error(`Operation ${operation.id} has no stored request`);
     const endpoint = registration.endpoint;
-    const action: import("@hypit/endpoint").EndpointAction = operation.remoteEnded ? "collect"
+    const action: import("@arckhe-hypit/endpoint").EndpointAction = operation.remoteEnded ? "collect"
       : operation.handle !== undefined ? "poll" : "submit";
     if (action === "submit" && operation.submission !== "queued") {
       return await operations.update(operation.id, {
@@ -397,7 +397,7 @@ export class Executor {
         resources: this.#resourceStore(operation.build), operation: operation.id,
         credentials: await this.#endpointCredentials({ ...registration, credentials: operation.credentials ?? registration.credentials ?? {} }),
         ...this.#endpointObservers(operation.endpoint, runtimeContext),
-        checkpoint: async (checkpoint: import("@hypit/endpoint").EndpointCheckpoint) => {
+        checkpoint: async (checkpoint: import("@arckhe-hypit/endpoint").EndpointCheckpoint) => {
           await operations.update(operation.id, { status: "pending", ...checkpoint,
             submission: "accepted", acknowledgedAt: operation.acknowledgedAt ?? Date.now(), wakeAt: Date.now(), progress: { phase: checkpoint.remoteEnded ? "collecting" : "submitted" } });
           if (checkpoint.remoteEnded) await runtimeContext.releaseOperationCapacity?.();

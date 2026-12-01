@@ -1,4 +1,4 @@
-import { canonicalStringify } from "@hypit/hypit/protocol";
+import { canonicalStringify } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { ScriptSyntaxError } from "./error.js";
 import { narrativeValue } from "./narrative.js";

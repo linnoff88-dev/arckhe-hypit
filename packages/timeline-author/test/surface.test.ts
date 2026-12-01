@@ -1,16 +1,16 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { parseStructuredElement } from "@hypit/markup";
-import { temporalTypes } from "@hypit/temporal";
-import { timelineTypes } from "@hypit/timeline";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 import {
   decodeAbsoluteInstantSurface,
   decodeAbsoluteWindowSurface,
   decodeTimelineAuthorSurface,
   timelineAuthorMarkupSurfaces,
   timelineAuthorTypes,
-} from "@hypit/timeline-author";
+} from "@arckhe-hypit/timeline-author";
 
 const absoluteReferences = new Map([
   ["film.timeline", { path: "film.timeline", type: timelineTypes.timeline, ref: { kind: "record" as const, id: "film.timeline" } }],

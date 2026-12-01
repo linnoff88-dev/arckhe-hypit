@@ -1,5 +1,5 @@
-import { timelineSampleFrames, sealTimeline } from "@hypit/timeline";
-import { sealSynchronizedMedia } from "@hypit/media";
+import { timelineSampleFrames, sealTimeline } from "@arckhe-hypit/timeline";
+import { sealSynchronizedMedia } from "@arckhe-hypit/media";
 import {
   assertAlignedTranscriptEvidenceIdentity,
   assertSpeechEvidenceAudioIdentity,
@@ -7,7 +7,7 @@ import {
   sealSpeechEvidenceAudio,
   speechEvidenceSampleBoundary,
   speechEvidenceProducers,
-} from "@hypit/speech-evidence";
+} from "@arckhe-hypit/speech-evidence";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";

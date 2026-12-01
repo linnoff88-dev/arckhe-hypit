@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/runtime",
+  "name": "@arckhe-hypit/runtime",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,7 +8,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/kernel": "workspace:*",
-    "@hypit/protocol": "workspace:*"
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*"
   }
 }

@@ -1,4 +1,4 @@
-# `@hypit/result`
+# `@arckhe-hypit/result`
 
 Build Results retain accepted public Outputs and the attempt's final outcome. Execution state belongs
 to Runtime. A Result records which value satisfied each Output; a new Output record does not imply a

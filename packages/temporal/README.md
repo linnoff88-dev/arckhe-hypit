@@ -1,4 +1,4 @@
-# `@hypit/temporal`
+# `@arckhe-hypit/temporal`
 
 Common absolute-time protocol for video graphs.
 
@@ -25,9 +25,9 @@ the pure exact-projection helper. This total one-to-one operation keeps every lo
 projectable and publishes only resolved absolute values.
 
 Author syntax does not live in the main contract entry. The same owner exposes
-`@hypit/temporal/markup`: declaration packages use its construction helpers, while component
+`@arckhe-hypit/temporal/markup`: declaration packages use its construction helpers, while component
 surfaces use its reference-only Instant and Window resolvers.
-Domain packages such as `@hypit/narrative-temporal` project their own values into these
+Domain packages such as `@arckhe-hypit/narrative-temporal` project their own values into these
 common types. Visual, audio, caption, typography and project components receive only the completed
 Instant or Window plus the Timeline they already consume.
 

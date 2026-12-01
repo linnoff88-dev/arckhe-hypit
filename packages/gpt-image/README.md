@@ -1,4 +1,4 @@
-# `@hypit/gpt-image`
+# `@arckhe-hypit/gpt-image`
 
 Exact model/compute contracts for GPT Image 2 requests.
 
@@ -12,16 +12,16 @@ do not narrow this model-owned vocabulary or leak into author source.
 
 The one physical package exposes two independently importable logical modules:
 
-- `@hypit/gpt-image@1`: the raw exact model;
-- `@hypit/gpt-image/clean@1`: generation followed by an explicit shared image transform
+- `@arckhe-hypit/gpt-image@1`: the raw exact model;
+- `@arckhe-hypit/gpt-image/clean@1`: generation followed by an explicit shared image transform
   Program, exporting one cleaned image while retaining both operations in the graph.
 
 Both modules own an `Image` Markup Surface. They use the same author shape, so choosing the clean
 module changes the visible graph expansion rather than the document structure:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="gpt" from="@hypit/gpt-image/clean@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="gpt" from="@arckhe-hypit/gpt-image/clean@1"/>
 
 <text:Value id="prompt">
   A woman holding the product, editorial photography.
@@ -52,5 +52,5 @@ generic image-operations package owns the Program shape and operation semantics;
 the selected cleanup recipe.
 
 The Surface implementation belongs to this package. The public
-`@hypit/generation/model` helpers remain responsible only for the exact request and Fragment
+`@arckhe-hypit/generation/model` helpers remain responsible only for the exact request and Fragment
 shell; they own no author-Surface registry or model syntax.

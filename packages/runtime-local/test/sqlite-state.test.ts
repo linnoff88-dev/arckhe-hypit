@@ -3,14 +3,14 @@ import { mkdtemp, rm, stat } from "node:fs/promises";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import test from "node:test";
-import { BuildMachine, defineBuild } from "@hypit/kernel";
+import { BuildMachine, defineBuild } from "@arckhe-hypit/kernel";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
 
 import { createGreetingBuild } from "../../kernel/test/greeting-fixture.js";
 
 const resultLocation = {
   root: "/project",
-  path: ".hypit/results",
+  path: ".arckhe-hypit/results",
 } as const;
 
 test("local command progress is visible across connections and ends with the command", async () => {
@@ -174,7 +174,7 @@ test("Execution stores scheduling facts, one decision and independent operator a
   const directory = await mkdtemp(join(tmpdir(), "hypit-sqlite-result-location-"));
   try {
     const state = new SqliteRuntimeState(join(directory, "runtime.sqlite"));
-    const result = { root: "/projects/episode-12", path: ".hypit/results" } as const;
+    const result = { root: "/projects/episode-12", path: ".arckhe-hypit/results" } as const;
     const initial = createGreetingBuild();
     const buildDefinition = definition(initial);
     const request = { build: "queued-build", executionPackages: ["example.component@1"], result } as const;

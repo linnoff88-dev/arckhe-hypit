@@ -5,9 +5,9 @@ import { join } from "node:path";
 import test from "node:test";
 import { setTimeout as sleep } from "node:timers/promises";
 
-import { createRuntimeEndpointAdapterFacet, RuntimeAdapterRegistry } from "@hypit/runtime-local/extension";
-import type { ManagedProgram, ManagedProgramCommand } from "@hypit/runtime-local/extension";
-import type { CapabilityRef } from "@hypit/protocol";
+import { createRuntimeEndpointAdapterFacet, RuntimeAdapterRegistry } from "@arckhe-hypit/runtime-local/extension";
+import type { ManagedProgram, ManagedProgramCommand } from "@arckhe-hypit/runtime-local/extension";
+import type { CapabilityRef } from "@arckhe-hypit/protocol";
 
 import {
   bringManagedProgramsUp,
@@ -15,7 +15,7 @@ import {
   declaredManagedPrograms,
   reportManagedPrograms,
   takeManagedProgramsDown,
-} from "@hypit/runtime-local";
+} from "@arckhe-hypit/runtime-local";
 
 const requiredCapability = {
   module: { name: "example.capabilities", version: "1" },

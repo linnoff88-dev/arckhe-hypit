@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { createProducerPackageFacet } from "@hypit/producer";
+import { createProducerPackageFacet } from "@arckhe-hypit/producer";
 
 import { createGreetingBuild, producers } from "../../kernel/test/greeting-fixture.js";
 import { evaluatePlanNeeds, summarizeConstraints } from "../src/build-planning.js";

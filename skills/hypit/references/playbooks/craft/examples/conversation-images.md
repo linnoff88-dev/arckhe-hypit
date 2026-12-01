@@ -8,7 +8,7 @@ separately and imported as files.
 
 ## Shared capture language
 
-Use `phone-ugc-v1` from `@hypit/gpt-image-kits` for this photographic language. Its fixed paragraph is:
+Use `phone-ugc-v1` from `@arckhe-hypit/gpt-image-kits` for this photographic language. Its fixed paragraph is:
 
 ```text
 A photograph captured as a single frame from a video actually shot on an iPhone, with the texture of real iPhone footage. The image looks real, without an oily, overprocessed finish. The background is clearly visible, with no depth-of-field blur. Skin texture is natural and fine, and the lighting is natural. The image is coherent and free of visual artifacts.

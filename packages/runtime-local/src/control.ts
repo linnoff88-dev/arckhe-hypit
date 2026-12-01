@@ -6,12 +6,12 @@ import { buildExecutionActivity } from "./execution.js";
 import type {
   BuildSnapshot,
   OperationSnapshot,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { PendingBuildSubmission } from "./submission.js";
 import type { BuildCatalogEntry } from "./catalog.js";
 import type { BuildExecutionSnapshot } from "./execution.js";
 import type { BuildView } from "./host-api.js";
-import { buildIdCreatedAt } from "@hypit/hypit/protocol";
+import { buildIdCreatedAt } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 function buildView(input: {
   readonly build: string;
@@ -20,7 +20,7 @@ function buildView(input: {
   readonly submission?: PendingBuildSubmission;
   readonly execution?: BuildExecutionSnapshot;
   readonly operations: readonly OperationSnapshot[];
-  readonly commands: readonly import("@hypit/hypit/runtime").CommandExecutionReceipt[];
+  readonly commands: readonly import("@arckhe-hypit/arckhe-hypit/runtime").CommandExecutionReceipt[];
 }): BuildView | undefined {
   if (input.submission === undefined && input.execution === undefined) return undefined;
   const createdAt = buildIdCreatedAt(input.build);

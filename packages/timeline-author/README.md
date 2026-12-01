@@ -1,7 +1,7 @@
-# `@hypit/timeline-author`
+# `@arckhe-hypit/timeline-author`
 
 Construct one finite absolute Timeline from a small acyclic graph of named Instants and Windows.
-This package owns author syntax and lowering; [`@hypit/timeline`](../timeline/README.md) owns only the
+This package owns author syntax and lowering; [`@arckhe-hypit/timeline`](../timeline/README.md) owns only the
 completed value `{ id, frameRate, frameCount }`.
 
 The official video Distribution installs this package as an ordinary default npm dependency. Its
@@ -16,7 +16,7 @@ graph does only two jobs:
 2. publish deliberately named absolute Instants and Windows for other graph nodes to consume.
 
 ```svml
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 <time:Timeline id="program" clock={clock}

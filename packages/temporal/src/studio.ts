@@ -3,7 +3,7 @@ import type {
   StudioTemporalAuthority,
   StudioTemporalRelationCompanion,
   StudioTemporalRelationValue,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 /** Preserve the declared base while writing an exact frame offset. */
 export function formatTemporalPointEdit(reference: string, desired: number, base?: number): string {

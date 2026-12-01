@@ -1,17 +1,17 @@
-import { fileReferenceIdentity, locateRepositoryBuildResultOutput } from "@hypit/hypit/result/node";
+import { fileReferenceIdentity, locateRepositoryBuildResultOutput } from "@arckhe-hypit/arckhe-hypit/result/node";
 import { isAbsolute, relative, resolve, sep } from "node:path";
 
-import { buildIdCreatedAt } from "@hypit/hypit/protocol";
-import type { StoredValue, TypeRef } from "@hypit/hypit/protocol";
+import { buildIdCreatedAt } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   BuildResultFileRange,
   BuildResultManifest,
   BuildResultRepository,
   FinishedBuildResultManifest,
-} from "@hypit/hypit/result/node";
+} from "@arckhe-hypit/arckhe-hypit/result/node";
 
-import { resolveBuildResultValue } from "@hypit/hypit/cli";
-import type { CliBuildView as BuildView, CliDistribution, CliRuntimeHost, CliTransientExecution } from "@hypit/hypit/cli";
+import { resolveBuildResultValue } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CliBuildView as BuildView, CliDistribution, CliRuntimeHost, CliTransientExecution } from "@arckhe-hypit/arckhe-hypit/cli";
 
 import type { StudioArtifactView, StudioLibraryRequest, StudioLibraryView, StudioTaskView } from "./shared.js";
 import { mergeStudioArtifacts } from "./library-media.js";
@@ -28,14 +28,14 @@ export type StudioBuildLibrary = {
   readonly locateHistoricalOutput: (
     build: string,
     output: string,
-  ) => Promise<import("@hypit/hypit/result").RepositoryBuildResultOutputLocation | undefined>;
+  ) => Promise<import("@arckhe-hypit/arckhe-hypit/result").RepositoryBuildResultOutputLocation | undefined>;
   readonly resolveHistoricalOutput: (
     build: string,
     output: string,
   ) => Promise<{
     readonly type: TypeRef;
     readonly value: StoredValue;
-    readonly attachments?: readonly import("@hypit/hypit/workspace").BlobAttachment[];
+    readonly attachments?: readonly import("@arckhe-hypit/arckhe-hypit/workspace").BlobAttachment[];
   } | undefined>;
   readonly openArtifact: (
     build: string,

@@ -1,11 +1,11 @@
-import { assertEmptyElement as empty, localName, textAttribute as text, type StructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference, type MarkupAttributeValue } from "@hypit/hypit/markup";
-import { sameType, type CanonicalValue } from "@hypit/hypit/protocol";
-import { blobTypes } from "@hypit/hypit/blob";
-import { mediaTypes } from "@hypit/media";
-import { temporalTypes } from "@hypit/temporal";
-import { parseTemporalDuration } from "@hypit/temporal/markup";
-import { timelineTypes, type Clock } from "@hypit/timeline";
-import { recipeType, type Recipe } from "@hypit/hypit/recipe";
+import { assertEmptyElement as empty, localName, textAttribute as text, type StructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference, type MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType, type CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { parseTemporalDuration } from "@arckhe-hypit/temporal/markup";
+import { timelineTypes, type Clock } from "@arckhe-hypit/timeline";
+import { recipeType, type Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import {
   extractAudioFragment,

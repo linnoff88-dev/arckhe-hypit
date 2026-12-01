@@ -1,5 +1,5 @@
-import { mediaTypes } from "@hypit/media";
-import { blobTypes } from "@hypit/hypit/blob";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 import {
   executeExtractAudio,
   executeExtractFrame,
@@ -12,13 +12,13 @@ import {
   executeTransformMedia,
 } from "./execute.js";
 import type { MediaExecutionEnvironment, MediaOperationResult } from "./execute.js";
-import { mediaOperationsCapabilities } from "@hypit/media-operations";
-import { isStreamingResourceStore } from "@hypit/hypit/endpoint";
-import { speechEvidenceCapabilities, speechEvidenceTypes } from "@hypit/speech-evidence";
-import { defineEndpoint } from "@hypit/hypit/endpoint";
-import type { EndpointFulfillment, EndpointInvocationContext } from "@hypit/hypit/endpoint";
+import { mediaOperationsCapabilities } from "@arckhe-hypit/media-operations";
+import { isStreamingResourceStore } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { speechEvidenceCapabilities, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import { defineEndpoint } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { EndpointFulfillment, EndpointInvocationContext } from "@arckhe-hypit/arckhe-hypit/endpoint";
 
-export const localMediaProviderModuleRef = { name: "@hypit/media-local", version: "1" } as const;
+export const localMediaProviderModuleRef = { name: "@arckhe-hypit/media-local", version: "1" } as const;
 
 export type CreateLocalMediaProviderOptions = {
   readonly instance?: string;

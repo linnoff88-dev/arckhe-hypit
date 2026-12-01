@@ -1,11 +1,11 @@
-import { sealVisualTrack } from "@hypit/composition";
-import type { VisualElement } from "@hypit/composition";
-import { htmlVisual } from "@hypit/html-program";
-import type { FontStackRef } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import type { SpatialFrame } from "@hypit/spatial";
-import { assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import { sealVisualTrack } from "@arckhe-hypit/composition";
+import type { VisualElement } from "@arckhe-hypit/composition";
+import { htmlVisual } from "@arckhe-hypit/html-program";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 export type Message = { id: string; sender: string; text: string; side: "left" | "right"; at: TemporalInstant };
 export type ChatOptions = { id: string; title: string; entranceFrames: number };

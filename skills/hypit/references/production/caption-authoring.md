@@ -62,7 +62,7 @@ speech Tokens with spaces or guessing from a writing system. Suppress a separato
 a displayed Cue/line. Use the same authored boundaries in base glyphs, active layers and backgrounds.
 Separators are display content, not timed Tokens.
 
-Use `@hypit/caption` for content timing and Use coverage, and `@hypit/narrative` for
+Use `@arckhe-hypit/caption` for content timing and Use coverage, and `@arckhe-hypit/narrative` for
 Script document types. A family Track accepts `document`, resolved `timing`, `timeline` and ordered
 `Use` children:
 
@@ -130,7 +130,7 @@ and runs its own schedule and render operations. Register the new family's Produ
 The renderer owns typography, structural relationships, stacking and motion. Use the existing text
 shaping and Visual IR facilities with explicit font resources, including selected local font files,
 so the same faces reach the rendering machine.
-Read `@hypit/caption-fine`'s `surface.ts`, `schedule.ts` and `render.ts` as separate implementation
+Read `@arckhe-hypit/caption-fine`'s `surface.ts`, `schedule.ts` and `render.ts` as separate implementation
 examples. Reuse the common parts and replace the actual family behavior, including its parameter
 validation; renaming Fine while retaining its uniform-word assumption will not implement a structural
 keyword treatment.

@@ -1,5 +1,5 @@
-import { BuildMachine, reduce } from "@hypit/kernel";
-import type { BuildState, CommandResult } from "@hypit/protocol";
+import { BuildMachine, reduce } from "@arckhe-hypit/kernel";
+import type { BuildState, CommandResult } from "@arckhe-hypit/protocol";
 import { capacityUnits } from "./capacity.js";
 
 import type {

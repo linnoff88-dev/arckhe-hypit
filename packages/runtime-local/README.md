@@ -1,10 +1,10 @@
-# `@hypit/runtime-local`
+# `@arckhe-hypit/runtime-local`
 
 The default local Runtime for Hypit. It owns the Worker, scheduler and active SQLite execution
 worklist. Project-owned Build Results hold finished public Outputs.
 
-This package also exports `@hypit/runtime-local/cli`, the command contribution that owns
-`runtime`, `programs`, `paths` and the internal Worker entry. The generic `@hypit/cli` Host owns
+This package also exports `@arckhe-hypit/runtime-local/cli`, the command contribution that owns
+`runtime`, `programs`, `paths` and the internal Worker entry. The generic `@arckhe-hypit/cli` Host owns
 none of that local process vocabulary: it consumes a narrow `CliRuntimeHost` port for Build,
 Result, credential and transient-execution operations. The root Hypit application explicitly
 selects this contribution and keeps one `hypit` executable.
@@ -41,9 +41,9 @@ A Runtime Profile selects only the environmental parts that genuinely vary:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
-    "env": { "use": "@hypit/credential-store-env" }
+    "env": { "use": "@arckhe-hypit/credential-store-env" }
   },
   "endpoints": {},
   "bindings": {}
@@ -59,7 +59,7 @@ offer the same capability, `bindings` says which one serves it, keyed by the cap
 
 ```json
 "bindings": {
-  "@hypit/whisperx@1#whisperx-alignment": "whisperx.local"
+  "@arckhe-hypit/whisperx@1#whisperx-alignment": "whisperx.local"
 }
 ```
 
@@ -76,7 +76,7 @@ client supplies its temporary Resources and receives no Endpoint registry. Decla
 inside that one disposable session only. A Provider that needs durable or cross-Build quota admission must
 not opt that capability into transient execution.
 
-Build Results belong to the project at `.hypit/results`. Archiving or moving completed Results is a
+Build Results belong to the project at `.arckhe-hypit/results`. Archiving or moving completed Results is a
 post-Build project operation, not a Runtime repository choice.
 
 Submitting a Build stores it and returns. The Worker may advance unrelated Builds together; only the
@@ -113,7 +113,7 @@ serialized, while network actions and local work remain concurrent under their d
 HypiHub can be the explicitly selected gateway for users without their own service keys. A bound
 Provider's authentication, quota or transport error never changes that selection. Separate accounts use separate pools even when they implement the same model.
 
-The official video Distribution writes Results to the project's `.hypit/results` directory, with no
+The official video Distribution writes Results to the project's `.arckhe-hypit/results` directory, with no
 cloud account or service. The filesystem implementation belongs to this single-host Runtime rather
 than a public adapter registry.
 Runtime working Resources remain internal and Build-local; there is no ResourceStore selector. After

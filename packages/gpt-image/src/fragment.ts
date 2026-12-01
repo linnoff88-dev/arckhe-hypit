@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { generationProducers } from "@hypit/generation";
-import { imageTransformProducers, imageTransformTypes } from "@hypit/image-operations";
-import { exactModelMediaInputNames, exactModelTextInputName } from "@hypit/generation/model";
-import type { ExactModelMediaInput, ExactModelTextInput } from "@hypit/generation/model";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { generationProducers } from "@arckhe-hypit/generation";
+import { imageTransformProducers, imageTransformTypes } from "@arckhe-hypit/image-operations";
+import { exactModelMediaInputNames, exactModelTextInputName } from "@arckhe-hypit/generation/model";
+import type { ExactModelMediaInput, ExactModelTextInput } from "@arckhe-hypit/generation/model";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { gptImageEndpoints } from "./index.js";
 

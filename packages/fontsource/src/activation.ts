@@ -1,5 +1,5 @@
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { createStudioCompanionFacet } from "@hypit/studio-companion";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { createStudioCompanionFacet } from "@arckhe-hypit/studio-companion";
 import {
   decodeFontsourceFaceSurface,
   fontsourceManifest,

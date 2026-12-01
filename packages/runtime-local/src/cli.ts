@@ -1,9 +1,9 @@
 import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
-import { commandHint, hypitHostStateRoot, hypitProjectStateRoot, writeCliOutput } from "@hypit/hypit/cli";
-import type { CliApplicationContext, CliCommandModule, CliIo, CliMachineView, CliOutputOptions } from "@hypit/hypit/cli";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import { commandHint, hypitHostStateRoot, hypitProjectStateRoot, writeCliOutput } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CliApplicationContext, CliCommandModule, CliIo, CliMachineView, CliOutputOptions } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { LocalRuntimeHost } from "./host-api.js";
 import type { ManagedProgramProgress, ManagedProgramReport } from "./programs.js";
@@ -213,7 +213,7 @@ async function runLocal(argv: readonly string[], io: CliIo, context: CliApplicat
     const profileSource: "none" | "project" | "argument" = profile === undefined ? "none" : args.profile === undefined ? "project" : "argument";
     const machine = {
       format: "hypit.cli-paths@1", project: projectRoot, profileSource,
-      selectionFile: resolve(projectRoot, ".hypit/runtime"), projectState: hypitProjectStateRoot(projectRoot),
+      selectionFile: resolve(projectRoot, ".arckhe-hypit/runtime"), projectState: hypitProjectStateRoot(projectRoot),
       ...(profile === undefined ? {} : { profile }),
       ...(runtimePaths === undefined ? {} : { runtimeData: runtimePaths.runtimeDataRoot }),
       hostState: hypitHostStateRoot(),
@@ -362,7 +362,7 @@ function writeHelp(argv: readonly string[], io: CliIo): void {
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/runtime-local#cli",
+  id: "@arckhe-hypit/runtime-local#cli",
   commands: ["runtime", "programs", "paths", "_worker"],
   writeRootHelp,
   writeHelp,

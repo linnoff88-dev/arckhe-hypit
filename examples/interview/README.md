@@ -29,9 +29,9 @@ of this video's source, not an official Screen Overlay family or an ecosystem de
 ## Build a fresh result
 
 [reference.svs](reference.svs) owns this entry's Recipes. The Source imports
-`@hypit/gpt-image-kits/phone-ugc-v1` and `@hypit/seedance-kits/street-interview`.
+`@arckhe-hypit/gpt-image-kits/phone-ugc-v1` and `@arckhe-hypit/seedance-kits/street-interview`.
 Run `npm ci` in this directory to install the locked Hypit, font,
-[`@hypit/interview-emoji-reveal`](https://www.npmjs.com/package/@hypit/interview-emoji-reveal)
+[`@arckhe-hypit/interview-emoji-reveal`](https://www.npmjs.com/package/@arckhe-hypit/interview-emoji-reveal)
 and project-local Flash dependencies.
 
 ```bash
@@ -108,7 +108,7 @@ review tool can write that file, and a Run variant can select it explicitly:
 
 ```svml
 <value id="reviewed-manifest-alignment"
-  type="@hypit/narrative-temporal@1#NarrativeAlignment"
+  type="@arckhe-hypit/narrative-temporal@1#NarrativeAlignment"
   from="./reviewed/manifest-rule.alignment.json"/>
 <satisfy output="manifest-rule-semantic.alignment" candidate="reviewed-manifest-alignment"/>
 ```

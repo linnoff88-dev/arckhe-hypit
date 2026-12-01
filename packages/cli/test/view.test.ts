@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { BuildResultManifest, BuildResultRepository } from "@hypit/result";
+import type { BuildResultManifest, BuildResultRepository } from "@arckhe-hypit/result";
 import type { CliBuildView as BuildView } from "../src/runtime-port.js";
 import { buildResultView, buildStatusView } from "../src/view.js";
 

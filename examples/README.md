@@ -27,8 +27,8 @@ using it outside this repository.
 
 Football ranking and Street interview include npm lockfiles. In the selected project directory,
 run `npm ci`, then `npx hypit check reference.svrun`. Their dependencies install
-[`@hypit/ranking`](https://www.npmjs.com/package/@hypit/ranking) and
-[`@hypit/interview-emoji-reveal`](https://www.npmjs.com/package/@hypit/interview-emoji-reveal),
+[`@arckhe-hypit/ranking`](https://www.npmjs.com/package/@arckhe-hypit/ranking) and
+[`@arckhe-hypit/interview-emoji-reveal`](https://www.npmjs.com/package/@arckhe-hypit/interview-emoji-reveal),
 respectively. Interview's Flash component stays in its own `packages/flash` directory.
 The nested ranking variants each have their own manifest, lockfile and Run; follow their README
 from that directory. Installation and Source checks do not submit generation requests.

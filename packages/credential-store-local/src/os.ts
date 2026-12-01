@@ -1,15 +1,15 @@
 import { execFile } from "node:child_process";
 import { windowsCredential } from "./windows.js";
 
-import { verifyCredentialRef } from "@hypit/runtime-local/extension";
+import { verifyCredentialRef } from "@arckhe-hypit/runtime-local/extension";
 import type {
   CredentialRef,
   CredentialValue,
   WritableCredentialStore,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 export const osCredentialStoreModuleRef = {
-  name: "@hypit/credential-store-local",
+  name: "@arckhe-hypit/credential-store-local",
   version: "1",
 } as const;
 
@@ -86,7 +86,7 @@ function platformBackend(service: string) {
   // A Profile that selects this Store cannot be repaired by anything the user does here, and the
   // other Stores are the answer, so name them where the failure is read.
   throw new Error("System credential storage supports macOS and Windows only; select "
-    + "@hypit/credential-store-local with backend file, or @hypit/credential-store-env "
+    + "@arckhe-hypit/credential-store-local with backend file, or @arckhe-hypit/credential-store-env "
     + "for an externally supplied value");
 }
 

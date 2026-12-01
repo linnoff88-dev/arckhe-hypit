@@ -1,5 +1,5 @@
-import type { FontStackRef } from "@hypit/media";
-import type { Recipe } from "@hypit/hypit/recipe";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 /** The two values a Style decoder receives after author references are resolved. */
 export type ExampleStyleInput = {

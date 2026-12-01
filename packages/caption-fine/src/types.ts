@@ -1,5 +1,5 @@
-import type { CaptionTimingUnit } from "@hypit/caption";
-import type { FontArtifactRef } from "@hypit/media";
+import type { CaptionTimingUnit } from "@arckhe-hypit/caption";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
 
 export type FineCaptionGlyphPaint = {
   readonly fill: string;

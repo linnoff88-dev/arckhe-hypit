@@ -1,13 +1,13 @@
-import { sealTimeline, timelineDependency, timelineTypes, timelineComponent } from "@hypit/timeline";
+import { sealTimeline, timelineDependency, timelineTypes, timelineComponent } from "@arckhe-hypit/timeline";
 import { compositionComponent, videoContractManifests } from "../../../test/support/video-domain.js";
-import { blobTypes } from "@hypit/blob";
+import { blobTypes } from "@arckhe-hypit/blob";
 import {
   registerProducerFacets,
-} from "@hypit/producer";
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { mediaTypes, sealMuxedMedia, sealTimelineVisual, sealTimelineAudio } from "@hypit/media";
-import { compositionDependency, compositionTypes, sealComposition } from "@hypit/composition";
-import type { Composition } from "@hypit/composition";
+} from "@arckhe-hypit/producer";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { mediaTypes, sealMuxedMedia, sealTimelineVisual, sealTimelineAudio } from "@arckhe-hypit/media";
+import { compositionDependency, compositionTypes, sealComposition } from "@arckhe-hypit/composition";
+import type { Composition } from "@arckhe-hypit/composition";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -20,21 +20,21 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   ProducerRegistry,
   Executor,
   EndpointRegistry,
-} from "@hypit/executor";
+} from "@arckhe-hypit/executor";
 import {
   AuthorFrontendRegistry,
   bindAuthorFragment,
   elaborateGraphFragment,
   resolveCompiledSourceExport,
-} from "@hypit/author";
-import { compileSourceClosure } from "@hypit/compiler";
-import type { ResolvedSource } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/author";
+import { compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { ResolvedSource } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 import {
   compileHtmlProgram,
   htmlProgramComponent,
@@ -42,7 +42,7 @@ import {
   htmlProgramProducers,
   htmlProgramCapabilities,
   htmlRasterRequest,
-} from "@hypit/html-program";
+} from "@arckhe-hypit/html-program";
 import {
   decodeHtmlVideoSurface,
   htmlVideoFragment,
@@ -50,7 +50,7 @@ import {
   htmlVideoManifest,
   htmlVideoMarkupSurfaces,
   htmlVideoModuleRef,
-} from "@hypit/html-video";
+} from "@arckhe-hypit/html-video";
 import {
   compileAudioProgramPlan,
   decodeExtractFrameSurface,
@@ -61,22 +61,22 @@ import {
   mediaOperationsMarkupSurfaces,
   mediaOperationsModuleRef,
   mediaOperationsProducers,
-} from "@hypit/media-operations";
+} from "@arckhe-hypit/media-operations";
 import {
   admitRecord,
   createRecordAdmitter,
   TypeValidatorRegistry,
-} from "@hypit/admission";
+} from "@arckhe-hypit/admission";
 import type {
   CanonicalValue,
   ModuleManifest,
   StoredValue,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   createMarkupAuthorFrontend,
   MarkupSurfaceRegistry,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 const space = sealTimeline({ id: "test-space", frameCount: 60, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -319,7 +319,7 @@ function source(text: string): ResolvedSource {
   return resolveSelfDescribedTextSource({
     id: "/project/main.svml",
     name: "main.svml",
-    text: `<?svml using="@hypit/markup@1"?>\n${text}`,
+    text: `<?svml using="@arckhe-hypit/markup@1"?>\n${text}`,
   });
 }
 
@@ -355,16 +355,16 @@ test(`the ${selectedRange ? "selected" : "full"} rendered video remains an ordin
   frontends.register(createMarkupAuthorFrontend({
     registry: surfaces,
     resolveModule(request) {
-      if (request.from.startsWith("@hypit/html-video")) return htmlVideoModuleRef;
-      if (request.from.startsWith("@hypit/media-operations")) return mediaOperationsModuleRef;
+      if (request.from.startsWith("@arckhe-hypit/html-video")) return htmlVideoModuleRef;
+      if (request.from.startsWith("@arckhe-hypit/media-operations")) return mediaOperationsModuleRef;
       return fixtureModule;
     },
   }));
   const compiled = await compileSourceClosure({
     entry: source(`<svml>
       <import as="fixture" from="example.composition-fixture@1"/>
-      <import as="html" from="@hypit/html-video@1"/>
-      <import as="media" from="@hypit/media-operations@1"/>
+      <import as="html" from="@arckhe-hypit/html-video@1"/>
+      <import as="media" from="@arckhe-hypit/media-operations@1"/>
       <fixture:Composition/>
       <html:Video id="final" composition={composition} timeline={semantic} ${selectedRange ? 'start-frame="15" end-frame-exclusive="45"' : ""}/>
       <media:ExtractFrame id="poster" source={final.video} video="primary-moving" at="last"/>

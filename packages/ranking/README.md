@@ -1,9 +1,9 @@
-# `@hypit/ranking`
+# `@arckhe-hypit/ranking`
 
 Optional component, not installed with Hypit. Install in the video project:
 
 ```bash
-npm install @hypit/ranking
+npm install @arckhe-hypit/ranking
 ```
 
 The Track Surface accepts one completed Timeline plus absolute Windows and Instants. Those values
@@ -27,7 +27,7 @@ where the selected schedule requires succession. Ending a reveal does not remove
 This excerpt assumes the Script, Timeline, Canvas, Frame and Style have been declared:
 
 ```svml
-<import as="ranking" from="@hypit/ranking@1"/>
+<import as="ranking" from="@arckhe-hypit/ranking@1"/>
 
 <ranking:Column id="priorities" timeline={speech.timeline} within={vertical.bounds}
   frame={layout.ranking} during={ranking} style={ranking-style}>
@@ -45,7 +45,7 @@ Each board publishes `.schedule`, `.program` and `.visual`. Optional normalized 
 The event plan drives the audio from the same appearance and movement timing
 as the visual animation. Include the wanted visual and audio
 outputs as peers in Film. Labels can be literal or graph Text; Styles are typed SVS Recipes with
-exact fonts. Use `hypit vocabulary @hypit/ranking --tag Column` (or another declared tag) for its
+exact fonts. Use `hypit vocabulary @arckhe-hypit/ranking --tag Column` (or another declared tag) for its
 attributes, children, outputs and configured example.
 
 ## Read it as a temporal component example
@@ -56,19 +56,19 @@ installed tarball contains a second editable source tree:
 
 | File | What to learn from it |
 | --- | --- |
-| [surface.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/surface.ts) | `rankingSurface` resolves the board's already declared Window and item Window or Instant references, together with its content, layout and Style inputs. |
-| [fragment.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/fragment.ts) | `createRankingFragment` receives Timeline and wires typed content, time, layout and Style inputs into finite operations. |
-| [schedule.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/schedule.ts) | Compute reveal, activation and settled spans from the projected times. |
-| [component.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/component.ts) and [render.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/render.ts) | Build the ranking program and produce picture and optional sound from that schedule. |
-| [manifest.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/manifest.ts) and [activation.ts](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/activation.ts) | Publish Types, Producers, Surface vocabulary and package contributions. |
-| [Ranking Companion](https://github.com/hypit-ai/hypit/blob/main/packages/ranking/src/studio.ts) | Read the same program, present persistent rows and activation lanes, and connect edits to actual Source inputs. |
+| [surface.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/surface.ts) | `rankingSurface` resolves the board's already declared Window and item Window or Instant references, together with its content, layout and Style inputs. |
+| [fragment.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/fragment.ts) | `createRankingFragment` receives Timeline and wires typed content, time, layout and Style inputs into finite operations. |
+| [schedule.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/schedule.ts) | Compute reveal, activation and settled spans from the projected times. |
+| [component.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/component.ts) and [render.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/render.ts) | Build the ranking program and produce picture and optional sound from that schedule. |
+| [manifest.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/manifest.ts) and [activation.ts](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/activation.ts) | Publish Types, Producers, Surface vocabulary and package contributions. |
+| [Ranking Companion](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/ranking/src/studio.ts) | Read the same program, present persistent rows and activation lanes, and connect edits to actual Source inputs. |
 
 A project component can use these relationships with its own behavior. External TypeScript uses
-`@hypit/hypit/author`, `@hypit/hypit/producer`, `@hypit/hypit/admission`,
-`@hypit/hypit/markup`, `@hypit/temporal/markup` and the appropriate domain APIs. Copy the relevant idea into
+`@arckhe-hypit/arckhe-hypit/author`, `@arckhe-hypit/arckhe-hypit/producer`, `@arckhe-hypit/arckhe-hypit/admission`,
+`@arckhe-hypit/arckhe-hypit/markup`, `@arckhe-hypit/temporal/markup` and the appropriate domain APIs. Copy the relevant idea into
 the project's own package, with its own Module identity, instead of editing the installed Ranking.
 
 The Companion uses published values and temporal lineage, so a visible row and its reveal handle can
 represent different spans. Moving the authored semantic boundary changes the shared event and its
-consumers; editing a Style changes its appearance. [Studio Companion](https://github.com/hypit-ai/hypit/blob/main/packages/studio-companion/README.md)
+consumers; editing a Style changes its appearance. [Studio Companion](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/studio-companion/README.md)
 contains a minimal project Companion and the exact presentation/editing interface.

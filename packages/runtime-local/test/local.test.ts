@@ -1,5 +1,5 @@
 import { fileExecutionLogs } from "../src/log.js";
-import { readExecutionLog } from "@hypit/runtime";
+import { readExecutionLog } from "@arckhe-hypit/runtime";
 import assert from "node:assert/strict";
 import {
   mkdir,
@@ -18,24 +18,24 @@ import { pathToFileURL } from "node:url";
 import test from "node:test";
 
 import { FileResourceStore } from "../src/resource-store.js";
-import { FileBuildResultRepository } from "@hypit/result/node";
-import type { BuildResultRepository } from "@hypit/result";
-import { EnvironmentCredentialStore } from "@hypit/credential-store-env";
-import { defineEndpoint } from "@hypit/endpoint";
-import type { AsyncEndpoint, EndpointInstance } from "@hypit/endpoint";
-import { createProducerPackageFacet } from "@hypit/producer";
-import type { ProducerPackage } from "@hypit/producer";
-import { createAdmissionPackageFacet } from "@hypit/admission";
-import type { AdmissionPackage } from "@hypit/admission";
-import { createLocalRuntime } from "@hypit/runtime-local";
-import { resolveProjectRoot } from "@hypit/project";
-import { NodeFilesystemWorkspace } from "@hypit/workspace/node";
-import { defineBuild } from "@hypit/kernel";
-import { loadNodePackageSelection } from "@hypit/loader/node";
-import { credentialRef } from "@hypit/runtime";
-import { buildExecutionActivity } from "@hypit/runtime-local";
-import type { BuildCompletion } from "@hypit/runtime-local";
-import type { CredentialValue, WritableCredentialStore } from "@hypit/runtime";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
+import type { BuildResultRepository } from "@arckhe-hypit/result";
+import { EnvironmentCredentialStore } from "@arckhe-hypit/credential-store-env";
+import { defineEndpoint } from "@arckhe-hypit/endpoint";
+import type { AsyncEndpoint, EndpointInstance } from "@arckhe-hypit/endpoint";
+import { createProducerPackageFacet } from "@arckhe-hypit/producer";
+import type { ProducerPackage } from "@arckhe-hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/admission";
+import type { AdmissionPackage } from "@arckhe-hypit/admission";
+import { createLocalRuntime } from "@arckhe-hypit/runtime-local";
+import { resolveProjectRoot } from "@arckhe-hypit/project";
+import { NodeFilesystemWorkspace } from "@arckhe-hypit/workspace/node";
+import { defineBuild } from "@arckhe-hypit/kernel";
+import { loadNodePackageSelection } from "@arckhe-hypit/loader/node";
+import { credentialRef } from "@arckhe-hypit/runtime";
+import { buildExecutionActivity } from "@arckhe-hypit/runtime-local";
+import type { BuildCompletion } from "@arckhe-hypit/runtime-local";
+import type { CredentialValue, WritableCredentialStore } from "@arckhe-hypit/runtime";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
 
 import {
@@ -76,7 +76,7 @@ function projectRuntimeFixture(directory: string) {
     clearBuildResources: async (build: string) => {
       await rm(join(work, build), { recursive: true, force: true });
     },
-    openBuildResultRepository: async (location: import("@hypit/runtime-local").BuildResultRepositoryLocation) =>
+    openBuildResultRepository: async (location: import("@arckhe-hypit/runtime-local").BuildResultRepositoryLocation) =>
       ({ repository: new FileBuildResultRepository(join(location.root, location.path)) }),
     credentialStore: new EnvironmentCredentialStore(),
     close: () => state.close(),
@@ -153,7 +153,7 @@ test("a forward-only Build completes with no Core records or Producer work", asy
         status: "complete",
         records: [{ id: "record:document", type: types.document, value: { kind: "inline", value: { text: "ready" } } }],
         plan: { outputBindings: [{ output: "document", record: "record:document", type: types.document }] },
-      } as unknown as import("@hypit/protocol").BuildState,
+      } as unknown as import("@arckhe-hypit/protocol").BuildState,
       resources: { async open() { throw new Error("fixture has no files"); } },
     });
     await prior.finish({ outcome: "complete" });
@@ -216,7 +216,7 @@ async function finishClaimedBuild(
 // An embedding test supplies implementations explicitly and advances their owned turns.
 // Production process lifecycle is exercised through superviseBuilds in the process tests.
 async function runFixture(runtime: Awaited<ReturnType<typeof createLocalRuntime>>,
-  store: import("@hypit/runtime-local").BuildExecutionStore,
+  store: import("@arckhe-hypit/runtime-local").BuildExecutionStore,
   options: {idlePollMs:number,signal:AbortSignal}): Promise<void> {
   const active = new Map<string,Promise<void>>();
   let failure: unknown;
@@ -629,7 +629,7 @@ test("an interrupted Result write finishes explicitly without rerunning the Buil
   };
   const fixture = projectRuntimeFixture(directory);
   const openRepository = async (
-    location: import("@hypit/runtime-local").BuildResultRepositoryLocation,
+    location: import("@arckhe-hypit/runtime-local").BuildResultRepositoryLocation,
   ) => {
     const base = new FileBuildResultRepository(join(location.root, location.path));
     const repository: BuildResultRepository = {
@@ -1217,7 +1217,7 @@ for (const cancellation of ["accepted", "unsupported", "failed-build", "host-fai
       if (cancellation === "failed-build" || cancellation === "host-failure") {
         if (cancellation === "failed-build") {
           const snapshot = (await fixture.buildStore.read(first))!;
-          const { BuildMachine } = await import("@hypit/kernel");
+          const { BuildMachine } = await import("@arckhe-hypit/kernel");
           const machine = new BuildMachine(snapshot.definition, snapshot.facts);
           const operation = (await fixture.operationStore.list({ build: first }))[0]!;
           const fact = machine.evaluate({ kind: "command-failed", command: operation.command, code: "EXAMPLE_FAILURE", message: "a sibling failed" });
@@ -1372,7 +1372,7 @@ test("local call logs survive cleanup and remain attributed across concurrent su
     const seen = new Set<string>();
     for (const id of ids) {
       assert.equal(await runtime.inspect(id), undefined);
-      assert.equal(await stat(join(directory, ".hypit/work", id)).then(() => true, () => false), false);
+      assert.equal(await stat(join(directory, ".arckhe-hypit/work", id)).then(() => true, () => false), false);
       const manifest = (await repository.read(id))!;
       assert.ok(manifest.executionLog);
       const log = await readExecutionLog((await repository.openFile(id, manifest.executionLog))!, 50);

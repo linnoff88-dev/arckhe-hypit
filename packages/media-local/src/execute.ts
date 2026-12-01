@@ -4,11 +4,11 @@ import { createReadStream } from "node:fs";
 import { mkdtemp, open, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { verifyMediaFrameRange, mediaFrameRangeSamples, mediaTypes, sealMediaInspection, sealMuxedMedia, sealSynchronizedMedia, sealTimelineAudio, verifyMediaInspection, verifyMediaStreamSelection, verifyTimelineVisual, verifySynchronizedMedia, verifyTimelineAudio } from "@hypit/media";
-import type { MediaAudioStream, MediaInspection, MediaRational, MediaStream, MediaStreamSelection, MediaTimestamp, MediaVideoStream, MuxedMedia, TimelineVisual, SynchronizedMedia, TimelineAudio } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import { assertSpeechEvidenceAudioIdentity, sealSpeechEvidenceAudio, speechEvidenceSampleBoundary } from "@hypit/speech-evidence";
-import type { ProjectSpeechEvidenceAudioNeed, SpeechEvidenceAudio } from "@hypit/speech-evidence";
+import { verifyMediaFrameRange, mediaFrameRangeSamples, mediaTypes, sealMediaInspection, sealMuxedMedia, sealSynchronizedMedia, sealTimelineAudio, verifyMediaInspection, verifyMediaStreamSelection, verifyTimelineVisual, verifySynchronizedMedia, verifyTimelineAudio } from "@arckhe-hypit/media";
+import type { MediaAudioStream, MediaInspection, MediaRational, MediaStream, MediaStreamSelection, MediaTimestamp, MediaVideoStream, MuxedMedia, TimelineVisual, SynchronizedMedia, TimelineAudio } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertSpeechEvidenceAudioIdentity, sealSpeechEvidenceAudio, speechEvidenceSampleBoundary } from "@arckhe-hypit/speech-evidence";
+import type { ProjectSpeechEvidenceAudioNeed, SpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
 import {
   verifyAudioExtractionRequest,
   verifyAudioProgramPlan,
@@ -23,12 +23,12 @@ import {
   type RenderStillVideoNeed,
   type TransformMediaNeed,
   verifyStillVideoRequest,
-} from "@hypit/media-operations";
-import type { AudioProgramClip, AudioProgramPlan, MediaTransformOperation } from "@hypit/media-operations";
+} from "@arckhe-hypit/media-operations";
+import type { AudioProgramClip, AudioProgramPlan, MediaTransformOperation } from "@arckhe-hypit/media-operations";
 import {
   canonicalize,
-  } from "@hypit/hypit/protocol";
-import type { BlobRef, CanonicalValue, StoredValue } from "@hypit/hypit/protocol";
+  } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CanonicalValue, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { runBoundedMediaProcess } from "./process.js";
 import { parseMediaInspection } from "./probe.js";

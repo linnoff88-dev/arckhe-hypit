@@ -1,6 +1,6 @@
-import type { Narrative, NarrativeSegmentRef } from "@hypit/narrative";
-import { assertLocalTemporalDomain } from "@hypit/temporal";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import type { Narrative, NarrativeSegmentRef } from "@arckhe-hypit/narrative";
+import { assertLocalTemporalDomain } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import { sealNarrativeAlignment } from "./identity.js";
 import type { NarrativeAlignment } from "./types.js";

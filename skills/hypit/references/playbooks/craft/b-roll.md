@@ -35,7 +35,7 @@ the argument's beats without assigning a cut to every spoken noun. When the refe
 picture-to-claim correspondence matters, preserve that closer relationship instead.
 
 A generated multi-scene clip needs direction for scene order and meaningful actions. The
-`@hypit/seedance-kits/broll` Kit's `story` Text can express that relationship for Seedance; its
+`@arckhe-hypit/seedance-kits/broll` Kit's `story` Text can express that relationship for Seedance; its
 package README owns the tested wording and edit choices. A direct image, an existing video or
 independently arranged media may serve the same visual purpose without that Kit.
 

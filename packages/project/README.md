@@ -1,4 +1,4 @@
-# `@hypit/project`
+# `@arckhe-hypit/project`
 
 Shared project and Runtime selection for Node entrypoints: CLI, Studio and creation tools.
 This package resolves locations and reads or explicitly changes the project's Runtime pointer.
@@ -9,7 +9,7 @@ It does not load Providers, install programs, inspect credentials or select serv
    cwd into a Project. `findProjectRoot()` exposes the same discovery without requiring a Project.
    Source and Run filenames do not choose the Project. After selection it returns the real filesystem
    path; symlinks do not redirect the preceding parent-project search.
-2. `findRuntimeProfile(projectRoot)` reads only that project's `.hypit/runtime` file and resolves its
+2. `findRuntimeProfile(projectRoot)` reads only that project's `.arckhe-hypit/runtime` file and resolves its
    path relative to the project. An entrypoint's explicit `--runtime` overrides this read for that invocation.
 3. The selected Runtime implementation interprets the Profile, including `dataRoot`, Credentials,
    Providers and capability bindings. This package does not interpret its contents.

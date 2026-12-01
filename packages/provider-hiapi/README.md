@@ -1,9 +1,9 @@
-# `@hypit/provider-hiapi`
+# `@arckhe-hypit/provider-hiapi`
 
 Optional Provider, not installed with Hypit. Install in the video project:
 
 ```bash
-npm install @hypit/provider-hiapi
+npm install @arckhe-hypit/provider-hiapi
 ```
 
 Hypit Runtime Provider for a [HiAPI](https://www.hiapi.ai) account. Every capability submits one
@@ -14,17 +14,17 @@ the original task.
 
 | Capability | HiAPI model |
 | --- | --- |
-| `@hypit/seedance@1#seedance-2` | `seedance-2.0` |
-| `@hypit/seedance@1#seedance-2-fast` | `seedance-2.0-fast` |
-| `@hypit/seedance@1#seedance-2-mini` | `seedance-2.0-mini` |
-| `@hypit/seedance@1#seedance-2.5` | `seedance-2.5/reference-to-video` with a reference video, `seedance-2.5/image-to-video` with frames, reference images or reference audio, otherwise `seedance-2.5/text-to-video` |
-| `@hypit/seedream@1#seedream-5-lite` | `seedream-5.0-lite/image-to-image` with references, otherwise `seedream-5.0-lite/text-to-image` |
-| `@hypit/minimax-h3@1#minimax-h3` | `minimax-h3` |
-| `@hypit/gpt-image@1#gpt-image-2` | `gpt-image-2/image-to-image` with references, otherwise `gpt-image-2/text-to-image` |
-| `@hypit/nano-banana@1#nano-banana-2` | `Nano-Banana-2` |
-| `@hypit/nano-banana@1#nano-banana-pro` | `Nano-Banana-Pro` |
-| `@hypit/grok-imagine@1#grok-imagine-video` | `grok-imagine/image-to-video` with images, otherwise `grok-imagine/text-to-video` |
-| `@hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `grok-imagine-1.5/image-to-video` |
+| `@arckhe-hypit/seedance@1#seedance-2` | `seedance-2.0` |
+| `@arckhe-hypit/seedance@1#seedance-2-fast` | `seedance-2.0-fast` |
+| `@arckhe-hypit/seedance@1#seedance-2-mini` | `seedance-2.0-mini` |
+| `@arckhe-hypit/seedance@1#seedance-2.5` | `seedance-2.5/reference-to-video` with a reference video, `seedance-2.5/image-to-video` with frames, reference images or reference audio, otherwise `seedance-2.5/text-to-video` |
+| `@arckhe-hypit/seedream@1#seedream-5-lite` | `seedream-5.0-lite/image-to-image` with references, otherwise `seedream-5.0-lite/text-to-image` |
+| `@arckhe-hypit/minimax-h3@1#minimax-h3` | `minimax-h3` |
+| `@arckhe-hypit/gpt-image@1#gpt-image-2` | `gpt-image-2/image-to-image` with references, otherwise `gpt-image-2/text-to-image` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-2` | `Nano-Banana-2` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-pro` | `Nano-Banana-Pro` |
+| `@arckhe-hypit/grok-imagine@1#grok-imagine-video` | `grok-imagine/image-to-video` with images, otherwise `grok-imagine/text-to-video` |
+| `@arckhe-hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `grok-imagine-1.5/image-to-video` |
 
 HiAPI's model index at `https://www.hiapi.ai/docs/models.json` lists further models and routes;
 this Provider maps only the models the Distribution already describes, on each model's standard
@@ -59,15 +59,15 @@ Runtime Profile example:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "local": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "hiapi.default": {
-      "use": "@hypit/provider-hiapi",
+      "use": "@arckhe-hypit/provider-hiapi",
       "pool": "hiapi.default",
       "config": {
         "apiKey": { "store": "local", "key": "hiapi.api-key" },

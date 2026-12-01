@@ -11,8 +11,8 @@ import {
   runtimeConfigPositiveInteger,
   runtimeConfigString,
   RuntimeAdapterRegistry,
-} from "@hypit/runtime-local/extension";
-import type { RuntimeAdapterFactoryContext } from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
+import type { RuntimeAdapterFactoryContext } from "@arckhe-hypit/runtime-local/extension";
 
 const context = { hostStateRoot: "/host", dataRoot: "/tmp", instance: "one", config: {} };
 const endpointInstance = (instance: string) => ({

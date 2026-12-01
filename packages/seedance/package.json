@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/seedance",
+  "name": "@arckhe-hypit/seedance",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,15 +15,15 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/protocol": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0"
   }
 }

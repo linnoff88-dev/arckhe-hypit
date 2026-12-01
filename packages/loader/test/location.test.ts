@@ -11,7 +11,7 @@ import {
   resolveNodePackageResource,
   resolveNodePackageResourceSpecifier,
   resolveNodePackageSource,
-} from "@hypit/loader/node";
+} from "@arckhe-hypit/loader/node";
 
 async function installedPackage(
   owner: string,
@@ -78,7 +78,7 @@ test("package Source resolution reads one public export without activating packa
       hypit: { activation: "./activation-that-must-not-run.mjs" },
     }, {
       "activation-that-must-not-run.mjs": "throw new Error('activation ran');\n",
-      "kits/phone-ugc-v1.svs": "<?svml using=\"@hypit/recipe@1\"?>\n<sheet version=\"1\"/>\n",
+      "kits/phone-ugc-v1.svs": "<?svml using=\"@arckhe-hypit/recipe@1\"?>\n<sheet version=\"1\"/>\n",
     });
     const options = { from: join(project, "main.svml") } as const;
     assert.deepEqual(resolveNodePackageSource("@acme/image-kits/phone-ugc-v1", options), {

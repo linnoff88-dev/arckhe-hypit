@@ -1,4 +1,4 @@
-import type { CanonicalValue, TypeRef } from "@hypit/protocol";
+import type { CanonicalValue, TypeRef } from "@arckhe-hypit/protocol";
 import type {
   RunBuildRecord,
   RunCandidateDeclaration,
@@ -9,15 +9,15 @@ import type {
   RunProvidedValue,
   RunSatisfaction,
   RunTarget,
-} from "@hypit/run";
+} from "@arckhe-hypit/run";
 import {
   parseStructuredElement,
   skipTextTrivia,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 import type {
   MarkupSource,
   StructuredElement,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 export class RunSyntaxError extends Error {
   readonly code: string;

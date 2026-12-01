@@ -1,7 +1,7 @@
 import { resolve } from "node:path";
 
-import { readExecutionLog } from "@hypit/runtime";
-import type { BuildResultManifest, BuildResultRepository } from "@hypit/result";
+import { readExecutionLog } from "@arckhe-hypit/runtime";
+import type { BuildResultManifest, BuildResultRepository } from "@arckhe-hypit/result";
 
 import type { CliCommand, ExecutionCommand } from "../command.js";
 import { commandHint } from "../command-hint.js";
@@ -55,7 +55,7 @@ export async function runExecutionCommand(input: {
   if (args.command === "logs") {
     const opened = await openProjectResults();
     let source: "runtime" | "result" | "unavailable" = "unavailable";
-    let view: import("@hypit/runtime").ExecutionLogView | undefined;
+    let view: import("@arckhe-hypit/runtime").ExecutionLogView | undefined;
     let finished = false;
     try {
       const result = await opened.repository.read(args.build);

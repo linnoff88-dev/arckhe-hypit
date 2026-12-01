@@ -2,20 +2,20 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { createResolvedClosure } from "@hypit/kernel";
-import { canonicalize } from "@hypit/protocol";
-import type { BlobRef } from "@hypit/protocol";
-import { TypeValidatorRegistry, validateValue } from "@hypit/admission";
-import { blobManifest } from "@hypit/blob";
-import type { FontArtifactRef } from "@hypit/media";
-import { mediaManifest } from "@hypit/media";
-import { narrativeManifest } from "@hypit/narrative";
-import { timelARCKHÉnifest, sealTimeline } from "@hypit/timeline";
-import { speechEvidenceManifest } from "@hypit/speech-evidence";
-import { spatialManifest } from "@hypit/spatial";
-import { recipeManifest } from "@hypit/recipe";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/protocol";
+import { TypeValidatorRegistry, validateValue } from "@arckhe-hypit/admission";
+import { blobManifest } from "@arckhe-hypit/blob";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { mediaManifest } from "@arckhe-hypit/media";
+import { narrativeManifest } from "@arckhe-hypit/narrative";
+import { timelARCKHÉnifest, sealTimeline } from "@arckhe-hypit/timeline";
+import { speechEvidenceManifest } from "@arckhe-hypit/speech-evidence";
+import { spatialManifest } from "@arckhe-hypit/spatial";
+import { recipeManifest } from "@arckhe-hypit/recipe";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 
 import {
   assertCompositionIdentity,

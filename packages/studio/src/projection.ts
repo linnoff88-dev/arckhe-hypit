@@ -1,12 +1,12 @@
-import type { BlobAttachment } from "@hypit/hypit/workspace";
-import type { BlobRef, ResourceId, StoredValue } from "@hypit/hypit/protocol";
-import { sameType } from "@hypit/hypit/protocol";
-import type { Composition } from "@hypit/composition";
-import { compositionTypes } from "@hypit/composition";
-import { timelineTypes, assertTimelineIdentity } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import type { StudioObservedValue, StudioResolvedTrack, StudioTemporalBinding } from "@hypit/studio-companion";
-import type { CliTransientExecution as RuntimeHostTransientExecution } from "@hypit/hypit/cli";
+import type { BlobAttachment } from "@arckhe-hypit/arckhe-hypit/workspace";
+import type { BlobRef, ResourceId, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Composition } from "@arckhe-hypit/composition";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { timelineTypes, assertTimelineIdentity } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { StudioObservedValue, StudioResolvedTrack, StudioTemporalBinding } from "@arckhe-hypit/studio-companion";
+import type { CliTransientExecution as RuntimeHostTransientExecution } from "@arckhe-hypit/arckhe-hypit/cli";
 
 import type { CompiledSource, ServedFile } from "./compile.js";
 import type { StudioDomain } from "./domain.js";
@@ -18,7 +18,7 @@ import { executedTemporalBindings } from "./temporal-graph.js";
 import type { StudioCompanionRegistry } from "./studio-registry.js";
 import { resolveStudioDeclarations } from "./temporal-declarations.js";
 
-function playable(type: import("@hypit/hypit/protocol").TypeRef): boolean {
+function playable(type: import("@arckhe-hypit/arckhe-hypit/protocol").TypeRef): boolean {
   return sameType(type, compositionTypes.visualTrack) || sameType(type, compositionTypes.audioTrack);
 }
 

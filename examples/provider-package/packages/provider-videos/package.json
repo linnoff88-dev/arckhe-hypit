@@ -16,13 +16,13 @@
     "build": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/runtime-local": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*",
     "typescript": "5.9.3",
-    "@hypit/executor": "workspace:*",
-    "@hypit/seedance": "workspace:*"
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/seedance": "workspace:*"
   },
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0"
   }
 }

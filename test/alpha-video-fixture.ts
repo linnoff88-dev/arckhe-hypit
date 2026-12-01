@@ -6,10 +6,10 @@ import { MemoryResourceStore } from "../packages/executor/src/index.js";
 export { MemoryResourceStore };
 import { executeInspectMedia, executeNormalizeMedia } from "../packages/media-local/src/execute.js";
 import type { MediaExecutionEnvironment } from "../packages/media-local/src/execute.js";
-import { verifyMediaInspection, verifySynchronizedMedia } from "@hypit/media";
-import { selectMediaStreams } from "@hypit/media-operations";
-import { canonicalize } from "@hypit/protocol";
-import type { BlobRef } from "@hypit/protocol";
+import { verifyMediaInspection, verifySynchronizedMedia } from "@arckhe-hypit/media";
+import { selectMediaStreams } from "@arckhe-hypit/media-operations";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/protocol";
 
 export const hasMediaBinaries = spawnSync("ffmpeg", ["-version"], {
   stdio: "ignore", windowsHide: true,

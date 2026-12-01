@@ -3,7 +3,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { runVersionCli } from "@hypit/cli";
+import { runVersionCli } from "@arckhe-hypit/cli";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
@@ -23,14 +23,14 @@ test("the launched Distribution ignores inherited installation and launcher hint
 test("version reads its Distribution without a project, Runtime or registry request", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-version-"));
   try {
-    await writeFile(join(root, "package.json"), JSON.stringify({ name: "@hypit/hypit", version: "0.1.8" }));
+    await writeFile(join(root, "package.json"), JSON.stringify({ name: "@arckhe-hypit/hypit", version: "0.1.8" }));
     let output = "";
     await runVersionCli(["version", "--json"], { write: (s) => { output += s; } }, {
       packageRoot: root, launcher: join(root, "bin", "hypit.mjs"),
       fetch: async () => { throw new Error("No network expected"); },
     });
     assert.deepEqual(JSON.parse(output), {
-      format: "hypit.cli-version@1", package: "@hypit/hypit", version: "0.1.8",
+      format: "hypit.cli-version@1", package: "@arckhe-hypit/hypit", version: "0.1.8",
       distribution: root, launcher: join(root, "bin", "hypit.mjs"),
     });
   } finally { await rm(root, { recursive: true, force: true }); }
@@ -39,16 +39,16 @@ test("version reads its Distribution without a project, Runtime or registry requ
 test("version check reports the selected registry's evidence, including newer local checkouts", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-version-"));
   try {
-    await writeFile(join(root, "package.json"), JSON.stringify({ name: "@hypit/hypit", version: "0.1.9" }));
+    await writeFile(join(root, "package.json"), JSON.stringify({ name: "@arckhe-hypit/hypit", version: "0.1.9" }));
     let output = "";
     let calls = 0;
     await runVersionCli(["version", "--check", "--registry", "https://mirror.example/npm", "--json"], {
       write: (s) => { output += s; },
     }, { packageRoot: root, fetch: async (url, init) => {
       calls++;
-      assert.equal(String(url), "https://mirror.example/npm/%40hypit%2Fhypit/latest");
+      assert.equal(String(url), "https://mirror.example/npm/%40hypit%2Farckhe-hypit/latest");
       assert.equal(init?.method, undefined);
-      return Response.json({ name: "@hypit/hypit", version: "0.1.8" });
+      return Response.json({ name: "@arckhe-hypit/hypit", version: "0.1.8" });
     } });
     assert.equal(calls, 1);
     assert.deepEqual(JSON.parse(output).latest, {
@@ -61,7 +61,7 @@ for (const mode of ["offline", "body-timeout", "wrong-package"] as const) {
   test(`version ${mode} retains local facts and marks latest as unknown`, async () => {
     const root = await mkdtemp(join(tmpdir(), "hypit-version-"));
     try {
-      await writeFile(join(root, "package.json"), JSON.stringify({ name: "@hypit/hypit", version: "0.1.8" }));
+      await writeFile(join(root, "package.json"), JSON.stringify({ name: "@arckhe-hypit/hypit", version: "0.1.8" }));
       let output = "";
       let exitCode = 0;
       await runVersionCli(["version", "--check", "--json"], {

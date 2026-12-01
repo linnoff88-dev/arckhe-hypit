@@ -21,9 +21,9 @@ test("an explicitly selected file Store supports CLI login, repair and logout wi
   await run("runtime", "init", "--project", root);
   const profilePath = join(root, "hypit.runtime.json");
   const profile = JSON.parse(await readFile(profilePath, "utf8"));
-  assert.equal(profile.credentials.local.use, "@hypit/credential-store-local", "initialization preserves the existing starter choice");
+  assert.equal(profile.credentials.local.use, "@arckhe-hypit/credential-store-local", "initialization preserves the existing starter choice");
   const directory = join(root, "chosen-credentials");
-  profile.credentials = { local: { use: "@hypit/credential-store-local", config: { backend: "file", path: directory } } };
+  profile.credentials = { local: { use: "@arckhe-hypit/credential-store-local", config: { backend: "file", path: directory } } };
   profile.endpoints = { "hypihub.default": { ...profile.endpoints["hypihub.default"], config: {
     ...profile.endpoints["hypihub.default"].config,
     apiKey: { store: "local", key: "test.oauth" },

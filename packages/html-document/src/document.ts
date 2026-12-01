@@ -1,12 +1,12 @@
 import { parseHTML } from "linkedom";
-import type { Composition } from "@hypit/composition";
-import { assertHtmlProgram, compileHtmlProgram, materializeHtmlProgram } from "@hypit/html-program";
-import type { HtmlProgram, ResourceUrlResolver } from "@hypit/html-program";
-import { compileAudioProgramPlan, verifyAudioProgramPlan } from "@hypit/media-operations";
-import type { AudioProgramPlan } from "@hypit/media-operations";
-import type { Timeline } from "@hypit/timeline";
-import type { BlobRef } from "@hypit/hypit/protocol";
-import { injectRuntimeShim } from "@hypit/html-program/playback";
+import type { Composition } from "@arckhe-hypit/composition";
+import { assertHtmlProgram, compileHtmlProgram, materializeHtmlProgram } from "@arckhe-hypit/html-program";
+import type { HtmlProgram, ResourceUrlResolver } from "@arckhe-hypit/html-program";
+import { compileAudioProgramPlan, verifyAudioProgramPlan } from "@arckhe-hypit/media-operations";
+import type { AudioProgramPlan } from "@arckhe-hypit/media-operations";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { injectRuntimeShim } from "@arckhe-hypit/html-program/playback";
 
 export type HtmlDocument = {
   readonly format: "hypit.html-document@1";

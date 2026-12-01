@@ -1,5 +1,5 @@
-import { compositionTypes } from "@hypit/composition";
-import type { StudioTrackCompanion, StudioTrackCompanionContext } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioTrackCompanion, StudioTrackCompanionContext } from "@arckhe-hypit/studio-companion";
 import {
   artifactPreview,
   authoredItemTitle,
@@ -8,7 +8,7 @@ import {
   requiredSurfaceValue,
   temporalLineageFor,
   temporalDomainSource,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 import { audioClipDefaults } from "./surface.js";
 import { audioTrackModuleRef, audioTrackTypes } from "./manifest.js";
 import type { AudioTrackProgram } from "./types.js";

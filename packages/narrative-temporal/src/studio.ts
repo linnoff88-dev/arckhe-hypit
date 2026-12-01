@@ -3,7 +3,7 @@ import type {
   StudioTemporalDeclarationCompanion,
   StudioTemporalDeclarationDraft,
   StudioTemporalRelationCompanion,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 import { narrativeTemporalModuleRef, narrativeTemporalProducers } from "./manifest.js";
 

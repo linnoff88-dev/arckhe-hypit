@@ -1,7 +1,7 @@
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
-import type { ManagedProgram, ManagedProgramState } from "@hypit/runtime-local/extension";
+import type { ManagedProgram, ManagedProgramState } from "@arckhe-hypit/runtime-local/extension";
 import { browserCacheDirectory, browserDownloadBaseUrl, browserDownloadUrl, browserExecutablePath, configuredBrowserPath, requireBrowserExecutable, selectedBrowserVersion } from "./browser.js";
 import type { BrowserOptions } from "./browser.js";
 import { runProcess } from "./process.js";

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { EndpointCredential } from "@hypit/endpoint";
-import { decodeOAuth2Credential, encodeOAuth2Credential } from "@hypit/runtime";
+import type { EndpointCredential } from "@arckhe-hypit/endpoint";
+import { decodeOAuth2Credential, encodeOAuth2Credential } from "@arckhe-hypit/runtime";
 
 import { createHypiHubAuth } from "../src/oauth.js";
 

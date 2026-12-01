@@ -1,13 +1,13 @@
-import type { PlannedBuild } from "@hypit/hypit/compiler";
-import { RunCompiler } from "@hypit/hypit/compiler";
-import type { Candidate, OperationNode, Satisfaction, BuildTarget } from "@hypit/hypit/protocol";
-import type { BlobAttachment } from "@hypit/hypit/workspace";
+import type { PlannedBuild } from "@arckhe-hypit/arckhe-hypit/compiler";
+import { RunCompiler } from "@arckhe-hypit/arckhe-hypit/compiler";
+import type { Candidate, OperationNode, Satisfaction, BuildTarget } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobAttachment } from "@arckhe-hypit/arckhe-hypit/workspace";
 import {
   installRunFragmentFacets,
   runFrontendsFromFacets,
   RunFragmentRegistry,
   RunFrontendRegistry,
-} from "@hypit/hypit/run";
+} from "@arckhe-hypit/arckhe-hypit/run";
 
 import type { StudioBuildLibrary } from "./build-library.js";
 import { observedCompiledSource } from "./compile.js";

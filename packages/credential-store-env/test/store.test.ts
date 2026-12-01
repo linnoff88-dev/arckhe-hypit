@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { EnvironmentCredentialStore } from "@hypit/credential-store-env";
-import { credentialRef } from "@hypit/runtime";
+import { EnvironmentCredentialStore } from "@arckhe-hypit/credential-store-env";
+import { credentialRef } from "@arckhe-hypit/runtime";
 
 test("environment credentials resolve only the explicitly requested key", async () => {
   const store = new EnvironmentCredentialStore({

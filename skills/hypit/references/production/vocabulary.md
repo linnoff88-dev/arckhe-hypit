@@ -18,8 +18,8 @@ Query the likely package owners:
 
 ```bash
 hypit vocabulary
-hypit vocabulary @hypit/caption-fine
-hypit vocabulary @hypit/media-operations --tag StillVideo
+hypit vocabulary @arckhe-hypit/caption-fine
+hypit vocabulary @arckhe-hypit/media-operations --tag StillVideo
 hypit vocabulary --visual text
 ```
 
@@ -79,15 +79,15 @@ Keep the boundary useful:
 - Runtime Profiles own external execution and credentials;
 - Provider packages implement media tools and external services.
 
-Read the installed `@hypit/hypit/producer`, `admission`, `author` and `markup` READMEs for the public package boundaries and a relevant component
+Read the installed `@arckhe-hypit/arckhe-hypit/producer`, `admission`, `author` and `markup` READMEs for the public package boundaries and a relevant component
 for an implementation example. Give the new package its own Module identity and use the project
-owner's scope; `@hypit/*` is the Hypit project's publishing namespace, not a scope for project packages.
+owner's scope; `@arckhe-hypit/*` is the Hypit project's publishing namespace, not a scope for project packages.
 
-TypeScript imports use public SDK paths such as `@hypit/hypit/author`, `@hypit/hypit/producer`,
-`@hypit/hypit/admission`, `@hypit/hypit/markup`, `@hypit/composition`,
-`@hypit/hypit/text` or `@hypit/caption`; Studio Companions use the independent
-`@hypit/studio-companion` package. Source imports instead name logical Modules,
-such as `@hypit/caption@1`. Declare the domain packages you import as ordinary dependencies;
+TypeScript imports use public SDK paths such as `@arckhe-hypit/arckhe-hypit/author`, `@arckhe-hypit/arckhe-hypit/producer`,
+`@arckhe-hypit/arckhe-hypit/admission`, `@arckhe-hypit/arckhe-hypit/markup`, `@arckhe-hypit/composition`,
+`@arckhe-hypit/arckhe-hypit/text` or `@arckhe-hypit/caption`; Studio Companions use the independent
+`@arckhe-hypit/studio-companion` package. Source imports instead name logical Modules,
+such as `@arckhe-hypit/caption@1`. Declare the domain packages you import as ordinary dependencies;
 declare compatibility with the Hypit and Companion host APIs through peer dependencies. When learning
 from language-internal source, translate its private workspace imports to public Hypit SDK paths.
 
@@ -113,7 +113,7 @@ The project's package manager installs and versions components. Hypit loads only
 by Source or Run imports and their declared dependencies. Project packages resolve from the project;
 embedded Core comes from the selected Distribution, while its product-selected default packages are
 ordinary dependencies installed with it. Independently published project packages—including
-`@hypit/*` packages—follow ordinary project-first package resolution.
+`@arckhe-hypit/*` packages—follow ordinary project-first package resolution.
 Hypit does not scan the dependency tree for possible components.
 
 Keep a new component project-local while it serves this work. If its owner later wants to use it

@@ -1,9 +1,9 @@
-import { compositionTypes } from "@hypit/composition";
+import { compositionTypes } from "@arckhe-hypit/composition";
 import {
   createStudioCompanionFacet,
   textLayer,
   temporalLineageFor,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 import { module, defaults } from "./definition.js";
 
 const section = (id, label) => ({ id, label });

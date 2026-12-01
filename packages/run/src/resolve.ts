@@ -2,15 +2,15 @@ import {
   elaborateGraphFragment,
   exportRunFragment,
   resolveCompiledSourceExport,
-} from "@hypit/author";
-import { canonicalize, sameType } from "@hypit/protocol";
+} from "@arckhe-hypit/author";
+import { canonicalize, sameType } from "@arckhe-hypit/protocol";
 import type {
   Candidate,
   GraphValueRef,
   ModuleRef,
   OperationNode,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   createProvidedCandidate,
 } from "./candidate.js";

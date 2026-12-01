@@ -48,7 +48,7 @@ my-video/
   packages/                 project-local Author packages when the work introduces them
   output/                   explicit exports for people and other tools
   hypit.runtime.json        execution environment
-  .hypit/                   generated local Runtime and Result data
+  .arckhe-hypit/                   generated local Runtime and Result data
 ```
 
 This layout is only a human-facing recommendation, never a required project schema. A small project
@@ -57,7 +57,7 @@ them differently. Hypit uses only the paths written in Source imports, `<author 
 arguments and `get --to`; it does not require these names or recognize `authors/`, `recipes/`,
 `runs/`, `assets/` or `output/` specially. Each Run selects one Author entry, while that Author
 Source closure may explicitly import multiple Author or Recipe Sources. The managed Result repository
-remains separate under `.hypit/results` by default.
+remains separate under `.arckhe-hypit/results` by default.
 
 Run Source and Runtime Profile do not silently rewrite the video. Creative model choices remain in
 the Author Source or in packages that it explicitly imports.
@@ -67,13 +67,13 @@ the Author Source or in packages that it explicitly imports.
 Every `.svrun` file begins with its processing instruction:
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 ```
 
 ### Minimal Run Source
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 
 <svrun version="1">
   <author source="./main.svml"/>
@@ -117,7 +117,7 @@ As soon as a generated image or take is accepted, reuse it explicitly in the nex
 `build-record` and `satisfy`, then inspect the plan before starting paid downstream work.
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 
 <svrun version="1">
   <author source="./main.svml"/>
@@ -214,7 +214,7 @@ A local file is the simplest zero-input Candidate. The Run Source names the byte
 to one current Logical Output:
 
 ```svml
-<file id="approved-opening" type="@hypit/blob@1#Blob" from="./approved-opening.mp4" media-type="video/mp4"/>
+<file id="approved-opening" type="@arckhe-hypit/blob@1#Blob" from="./approved-opening.mp4" media-type="video/mp4"/>
 <satisfy output="opening-shot.video" candidate="approved-opening"/>
 ```
 
@@ -238,10 +238,10 @@ hypit paths
 `runtime init` writes the video Distribution's starter `hypit.runtime.json` and selects it. It refuses
 to overwrite an existing file, installs nothing, contacts no service and starts no Worker. For an
 existing intentional Profile, use `hypit runtime use <profile>`; that command writes only
-`.hypit/runtime`. See [Runtime](../guide/runtime.md) for the Profile schema and boundaries.
+`.arckhe-hypit/runtime`. See [Runtime](../guide/runtime.md) for the Profile schema and boundaries.
 The CLI resolves the project first: `--project` is an explicit boundary; otherwise it searches upward
 for a `package.json` whose `hypit.project` field is `true`. A component package or arbitrary current
-directory never silently becomes a project. It then reads only that project's `.hypit/runtime`. It never discovers
+directory never silently becomes a project. It then reads only that project's `.arckhe-hypit/runtime`. It never discovers
 a Profile from a conventional filename or inherits another project's selection from a parent directory.
 
 ## Configure selected credentials
@@ -340,11 +340,11 @@ and never widens Source access; `--asset-root` only grants read access to additi
 An external project should normally commit this `.gitignore`:
 
 ```text
-.hypit/
+.arckhe-hypit/
 output/
 ```
 
-The authoritative result of every Build lives in `.hypit/results/<UTC-date>/<build-id>/`:
+The authoritative result of every Build lives in `.arckhe-hypit/results/<UTC-date>/<build-id>/`:
 `result.json` records the name, status, Target and public Outputs, media in `files/`, structured
 values in `values/`.
 

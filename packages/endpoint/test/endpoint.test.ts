@@ -4,21 +4,21 @@ import test from "node:test";
 import {
   defineEndpoint,
   wakeAfter,
-} from "@hypit/endpoint";
+} from "@arckhe-hypit/endpoint";
 import {
   EndpointTransportError,
   endpointTransportError,
   retryAfterMs,
   withRequestDeadline,
-} from "@hypit/endpoint/http";
+} from "@arckhe-hypit/endpoint/http";
 import type {
   EndpointRegistrar,
   EndpointRegistrationOptions,
   ImmediateEndpointHandler,
   AsyncEndpoint,
-} from "@hypit/endpoint";
-import type { CapabilityRef, TypeRef } from "@hypit/protocol";
-import { credentialRef } from "@hypit/runtime";
+} from "@arckhe-hypit/endpoint";
+import type { CapabilityRef, TypeRef } from "@arckhe-hypit/protocol";
+import { credentialRef } from "@arckhe-hypit/runtime";
 
 import { capabilities, types } from "../../kernel/test/greeting-fixture.js";
 

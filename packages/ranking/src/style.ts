@@ -1,13 +1,13 @@
 import {
   assertFontArtifactRef,
   assertFontStackRef,
-} from "@hypit/media";
+} from "@arckhe-hypit/media";
 import type {
   FontArtifactRef,
   FontStackRef,
-} from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { Recipe } from "@hypit/hypit/recipe";
+} from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import {
   assertColumnStyle,

@@ -1,4 +1,4 @@
-import type { StudioParameterCompanion } from "@hypit/studio-companion";
+import type { StudioParameterCompanion } from "@arckhe-hypit/studio-companion";
 import { fontsourceModuleRef } from "./manifest.js";
 
 export const fontsourceStudioParameterCompanions: readonly StudioParameterCompanion[] = [{

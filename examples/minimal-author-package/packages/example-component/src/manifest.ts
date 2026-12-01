@@ -1,12 +1,12 @@
 import { readFile } from "node:fs/promises";
-import { compositionTypes } from "@hypit/composition";
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
-import { timelineTypes } from "@hypit/timeline";
-import { temporalTypes } from "@hypit/temporal";
-import { mediaTypes } from "@hypit/media";
-import { recipeType } from "@hypit/hypit/recipe";
-import { blobTypes } from "@hypit/hypit/blob";
-import { spatialTypes } from "@hypit/spatial";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",

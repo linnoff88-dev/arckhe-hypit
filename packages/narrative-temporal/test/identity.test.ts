@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { assertNarrativeAlignmentIdentity } from "@hypit/narrative-temporal";
+import { assertNarrativeAlignmentIdentity } from "@arckhe-hypit/narrative-temporal";
 
 const domain = { id: "speech-domain", frameRate: { numerator: 30, denominator: 1 }, frameCount: 30 };
 

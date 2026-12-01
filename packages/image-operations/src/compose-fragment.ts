@@ -1,7 +1,7 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import { spatialTypes } from "@hypit/spatial";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 import { imageComposeProducers, imageComposeTypes } from "./refs.js";
 

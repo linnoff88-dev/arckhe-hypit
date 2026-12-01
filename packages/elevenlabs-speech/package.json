@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/elevenlabs-speech",
+  "name": "@arckhe-hypit/elevenlabs-speech",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,17 +15,17 @@
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/generation": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/markup": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/generation": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*"
   },
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0"
   }
 }

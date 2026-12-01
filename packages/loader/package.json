@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/loader",
+  "name": "@arckhe-hypit/loader",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -10,8 +10,8 @@
     "./node/module-scope": "./src/node/module-scope.ts"
   },
   "dependencies": {
-    "@hypit/facet": "workspace:*",
-    "@hypit/protocol": "workspace:*",
+    "@arckhe-hypit/facet": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
     "cjs-module-lexer": "2.2.1",
     "typescript": "5.9.3"
   }

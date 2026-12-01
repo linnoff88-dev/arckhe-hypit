@@ -1,6 +1,6 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CanonicalValue } from "@hypit/hypit/protocol";
-import type { VisualProgramElement } from "@hypit/composition";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { VisualProgramElement } from "@arckhe-hypit/composition";
 
 export const HTML_VISUAL_FORMAT = "hypit.html-visual@1" as const;
 

@@ -46,9 +46,9 @@ test("download resolves its locked runtime from an installed package outside the
   const host = join(modules, "hypit");
   await mkdir(host, { recursive: true });
   await writeFile(join(host, "package.json"), JSON.stringify({
-    name: "@hypit/hypit", type: "module", exports: { "./cli": "./cli.mjs" },
+    name: "@arckhe-hypit/hypit", type: "module", exports: { "./cli": "./cli.mjs" },
   }));
-  await writeFile(join(host, "cli.mjs"), `export { hypitHostStateRoot } from ${JSON.stringify(import.meta.resolve("@hypit/hypit/cli"))};`);
+  await writeFile(join(host, "cli.mjs"), `export { hypitHostStateRoot } from ${JSON.stringify(import.meta.resolve("@arckhe-hypit/arckhe-hypit/cli"))};`);
   const sourceRuntime = fileURLToPath(new URL("../runtime", import.meta.url));
   for (const name of ["pyproject.toml", "uv.lock"]) await cp(join(sourceRuntime, name), join(installed, "runtime", name));
   let calls = 0;

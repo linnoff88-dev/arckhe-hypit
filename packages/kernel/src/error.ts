@@ -1,4 +1,4 @@
-import { SvmlError } from "@hypit/protocol";
+import { SvmlError } from "@arckhe-hypit/protocol";
 
 export function invariant(
   condition: unknown,

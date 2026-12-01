@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { tokenizeSvml } from "../src/ui/syntax.js";
-import { parseScript } from "@hypit/script";
+import { parseScript } from "@arckhe-hypit/script";
 
 test("Studio distinguishes Segments and Role Cues by context across writing systems", () => {
   const body = '<one><host>Hello. <진행자>안녕하세요. <主持人>你好。</one><pause/><two>Goodbye.</two>';

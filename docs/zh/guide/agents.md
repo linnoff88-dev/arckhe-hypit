@@ -15,7 +15,7 @@ Claude Code 和 Codex 是常用入口。在 Agent 中打开视频项目，通过
 npx skills add hypit-ai/hypit -g
 ```
 
-随后 Agent 可以找到或安装 `@hypit/hypit` 可执行程序。把参考视频或创作要求交给它，说明想要的结果。
+随后 Agent 可以找到或安装 `@arckhe-hypit/hypit` 可执行程序。把参考视频或创作要求交给它，说明想要的结果。
 [快速开始](../quickstart.md) 介绍实际制作过程。这里列出的是使用方式；合作关系在下方单独标明。
 
 终端、桌面应用或浏览器都可以是入口。真正影响制作的是背后的工作环境：能否访问项目文件、
@@ -32,7 +32,7 @@ npx skills add hypit-ai/hypit -g
 介绍了如何管理 Coding Agent，并将其连接到共享工作区。
 
 在你通过它运行的 Agent 工作环境中使用 Hypit。Hypit Skill 的维护源是仓库的
-[`skills/hypit/`](https://github.com/hypit-ai/hypit/tree/main/skills/hypit) 目录；安装时包含引用页与支持文件。
+[`skills/arckhe-hypit/`](https://github.com/hypit-ai/arckhe-hypit/tree/main/skills/hypit) 目录；安装时包含引用页与支持文件。
 具体入口和安装选项遵循 OpenAgents 当前提供的方法，制作仍使用同一套 Hypit 工具与项目文件。
 Skill 由所选安装渠道更新，可执行程序通过自己的包安装更新；模型服务账户另外选择。
 

@@ -9,9 +9,9 @@
  */
 import type {
   MarkupSurfaceRegistryLike, RegisteredSurface, StructuredElement, StructuredSurfaceInput, SurfaceDecodeOutput,
-} from "@hypit/hypit/markup";
-import type { ModuleRef } from "@hypit/hypit/protocol";
-import type { StudioObservedValue, StudioPlacement, StudioTemporalDomainSourceMap } from "@hypit/studio-companion";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import type { ModuleRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StudioObservedValue, StudioPlacement, StudioTemporalDomainSourceMap } from "@arckhe-hypit/studio-companion";
 
 import type { Range } from "./shared.js";
 import type { StudioCompanionRegistry } from "./studio-registry.js";

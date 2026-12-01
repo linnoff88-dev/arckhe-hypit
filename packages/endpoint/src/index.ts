@@ -6,8 +6,8 @@ import type {
   Need,
   StoredValue,
   TypeRef,
-} from "@hypit/protocol";
-import { canonicalize } from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/protocol";
 import type {
   ResourceStore,
   CredentialAcquisition,
@@ -18,17 +18,17 @@ import type {
   OperationProgress,
   CapacityResourceClaim,
   OperationReceipt,
-} from "@hypit/runtime";
-import { capacityUnits, verifyCredentialRef } from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
+import { capacityUnits, verifyCredentialRef } from "@arckhe-hypit/runtime";
 
-export { canonicalize } from "@hypit/protocol";
-export type { BlobRef, CanonicalValue, CapabilityRef, ModuleRef, ResourceId, StoredValue, TypeRef } from "@hypit/protocol";
+export { canonicalize } from "@arckhe-hypit/protocol";
+export type { BlobRef, CanonicalValue, CapabilityRef, ModuleRef, ResourceId, StoredValue, TypeRef } from "@arckhe-hypit/protocol";
 export {
   credentialRef,
   decodeOAuth2Credential,
   encodeOAuth2Credential,
   isStreamingResourceStore,
-} from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
 export type {
   CapacityResourceClaim,
   CredentialAcquisition,
@@ -40,7 +40,7 @@ export type {
   OperationReceipt,
   ResourceIOOptions,
   ResourceStore,
-} from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
 
 export type Awaitable<T> = T | Promise<T>;
 
@@ -107,7 +107,7 @@ export type EndpointInvocationContext = {
   /** Only slots explicitly declared by this configured Endpoint instance are present. */
   readonly credentials: Readonly<Record<string, EndpointCredential>>;
   /** Explicit non-secret diagnostic output. The Provider owns its content, never its storage. */
-  readonly reportDiagnostic?: (diagnostic: import("@hypit/runtime").ExecutionDiagnostic) => Promise<void>;
+  readonly reportDiagnostic?: (diagnostic: import("@arckhe-hypit/runtime").ExecutionDiagnostic) => Promise<void>;
   /** Report non-secret activity while an immediate call or asynchronous action is still running. */
   readonly reportProgress?: (progress: OperationProgress) => Promise<void>;
 };

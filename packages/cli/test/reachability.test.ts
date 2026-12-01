@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { BuildState, CompiledGraph } from "@hypit/protocol";
+import type { BuildState, CompiledGraph } from "@arckhe-hypit/protocol";
 
 import { unreachedGenerations } from "../src/reachability.js";
 
-const producer = { module: { name: "@hypit/nano-banana", version: "1" }, name: "request-nano-banana-2" };
+const producer = { module: { name: "@arckhe-hypit/nano-banana", version: "1" }, name: "request-nano-banana-2" };
 
 const graph = {
   format: "hypit.graph@1",
@@ -44,7 +44,7 @@ test("a generation this Run will not perform is named, and reuse is not mistaken
   const found = unreachedGenerations(graph, state, { "output:orphan": "paper.image" });
   assert.deepEqual(found.map((item) => item.name), ["paper.image"],
     "the planned generation is performed, and the satisfied one is deliberately reused");
-  assert.equal(found[0]!.producer, "@hypit/nano-banana@1/request-nano-banana-2");
+  assert.equal(found[0]!.producer, "@arckhe-hypit/nano-banana@1/request-nano-banana-2");
 });
 
 test("a computed value nothing builds is not reported, because leaving one costs nothing", () => {

@@ -1,4 +1,4 @@
-# `@hypit/credential-store-env`
+# `@arckhe-hypit/credential-store-env`
 
 Read-only `CredentialStore` backed by explicitly named environment variables.
 

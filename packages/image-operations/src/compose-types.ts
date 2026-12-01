@@ -1,5 +1,5 @@
-import type { BlobRef } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 export type ImageComposeOptions = {
   readonly background: string;

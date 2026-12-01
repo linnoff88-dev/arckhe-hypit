@@ -1,25 +1,25 @@
-import type { Timeline } from "@hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   assertVisualTrackIdentity,
   sealVisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   VisualAnimation,
   VisualElement,
   VisualSourceTimeMap,
   VisualStyleDeclaration,
   VisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import {
   lowerVisualClipElements,
   resolveMediaLayerPrograms,
   resolveVisualSourceTime,
-} from "@hypit/visual-track";
+} from "@arckhe-hypit/visual-track";
 import type {
   VisualClipProgram,
   MediaSampleLayer,
-} from "@hypit/visual-track";
-import type { SpatialFrame } from "@hypit/spatial";
+} from "@arckhe-hypit/visual-track";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 import {
   assertDepthStackProgramIdentity,

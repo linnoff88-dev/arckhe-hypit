@@ -1,6 +1,6 @@
-import { installDistributionPackageResolution } from "@hypit/hypit/loader/node";
-import type { LoadedPackage } from "@hypit/hypit/loader";
-import { studioContributionFromPackage } from "@hypit/studio-companion";
+import { installDistributionPackageResolution } from "@arckhe-hypit/arckhe-hypit/loader/node";
+import type { LoadedPackage } from "@arckhe-hypit/arckhe-hypit/loader";
+import { studioContributionFromPackage } from "@arckhe-hypit/studio-companion";
 
 import { fallbackStudioTrackCompanions } from "./fallback-companions.js";
 import { StudioCompanionRegistry } from "./studio-registry.js";

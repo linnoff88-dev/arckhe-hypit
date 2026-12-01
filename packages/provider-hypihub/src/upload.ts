@@ -1,5 +1,5 @@
-import { EndpointServiceError } from "@hypit/hypit/endpoint";
-import { EndpointResponseError, withRequestDeadline } from "@hypit/hypit/endpoint/http";
+import { EndpointServiceError } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointResponseError, withRequestDeadline } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 import { createHash } from "node:crypto";
 
 import type { HypiHubAuth } from "./oauth.js";

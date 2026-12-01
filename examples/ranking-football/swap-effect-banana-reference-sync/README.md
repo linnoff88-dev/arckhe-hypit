@@ -3,7 +3,7 @@
 An independent reference-synchronized effect variant. Its SVML/SVS/SVRun files describe the
 composition and its explicitly reused performances.
 
-Run `npm ci` here to install the locked Hypit, `@hypit/ranking` and font dependencies.
+Run `npm ci` here to install the locked Hypit, `@arckhe-hypit/ranking` and font dependencies.
 
 From this directory, download the two existing performances before using `build.svrun`:
 

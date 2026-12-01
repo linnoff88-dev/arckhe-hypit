@@ -1,13 +1,13 @@
-import { sealTimeline, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { videoContractManifests } from "../../../test/support/video-domain.js";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import { timelineFixture } from "../../../test/timeline-fixture.js";
 
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import type { VisualElement, VisualSourceTimeMap } from "@hypit/composition";
-import { createResolvedClosure } from "@hypit/kernel";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import type { VisualElement, VisualSourceTimeMap } from "@arckhe-hypit/composition";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
 import {
   decodeDepthStackLabelSurface,
   decodeDepthStackSurface,
@@ -27,31 +27,31 @@ import {
   sealDepthStackCardSpec,
   sealDepthStackHeader,
   sealDepthStackSpec,
-} from "@hypit/depth-stack";
+} from "@arckhe-hypit/depth-stack";
 import type {
   DepthStackCardLabel,
   DepthStackProgram,
   DepthStackSpec,
-} from "@hypit/depth-stack";
-import type { FontArtifactRef } from "@hypit/media";
-import { mediaTypes } from "@hypit/media";
-import { mediaOperationsManifest } from "@hypit/media-operations";
-import type { MediaLayerSet } from "@hypit/visual-track";
-import type { ModuleManifest } from "@hypit/protocol";
-import { temporalTypes } from "@hypit/temporal";
-import type { TemporalInstant } from "@hypit/temporal";
-import { canvasFrame, sealCanvas, sealSpatialFrame, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/recipe";
-import { sealText, textManifest, textTypes } from "@hypit/text";
-import type { Recipe } from "@hypit/recipe";
+} from "@arckhe-hypit/depth-stack";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { mediaOperationsManifest } from "@arckhe-hypit/media-operations";
+import type { MediaLayerSet } from "@arckhe-hypit/visual-track";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalInstant } from "@arckhe-hypit/temporal";
+import { canvasFrame, sealCanvas, sealSpatialFrame, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/recipe";
+import { sealText, textManifest, textTypes } from "@arckhe-hypit/text";
+import type { Recipe } from "@arckhe-hypit/recipe";
 import type {
   StructuredElement,
   StructuredNode,
   SurfaceResolvedReference,
   MarkupAttributeValue,
-} from "@hypit/markup";
-import { blobTypes } from "@hypit/blob";
-import { visualTrackManifest, visualTrackTypes } from "@hypit/visual-track";
+} from "@arckhe-hypit/markup";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { visualTrackManifest, visualTrackTypes } from "@arckhe-hypit/visual-track";
 
 const space = sealTimeline({ id: "test-space", frameCount: 60, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -445,7 +445,7 @@ test("the author Surface keeps every source, trigger, terminal, Frame and option
   assert.ok(fragment.operations.some((operation) => operation.producer.name === "append-depth-stack-card"));
   assert.ok(fragment.operations.some((operation) => operation.producer.name === "finalize-depth-stack"));
   assert.equal(result.fragments.some((candidate) => candidate.operations.some((operation) =>
-    operation.producer.module.name === "@hypit/narrative-temporal")), false);
+    operation.producer.module.name === "@arckhe-hypit/narrative-temporal")), false);
   assert.ok(fragment.inputs.some((input) => input.name === "frame"));
   assert.equal(fragment.inputs.some((input) => input.name === "within"), false);
   assert.ok(fragment.inputs.some((input) => input.name === "terminal"));
@@ -472,7 +472,7 @@ test("Label Surface compiles explicit exact-font text rather than media metadata
   assert.equal(result.components[0]?.outputs.label, "proof-label");
   assert.equal(result.fragments[0]?.operations[0]?.producer.name, depthStackProducers.bindLabelText.name);
   assert.ok(result.records.some((record) => record.type.name === depthStackTypes.cardLabelStyle.name));
-  assert.ok(result.records.some((record) => record.type.module.name === "@hypit/text" && record.type.name === "Text"));
+  assert.ok(result.records.some((record) => record.type.module.name === "@arckhe-hypit/text" && record.type.name === "Text"));
 });
 
 test("Label Surface accepts ordinary graph Text without copying it during author compilation", async () => {
@@ -519,7 +519,7 @@ test("another Deck family can coexist by contributing only the existing VisualTr
     depthStackManifest,
     other,
   ]);
-  assert.ok(closure.modules.some((module) => module.manifest.name === "@hypit/depth-stack"));
+  assert.ok(closure.modules.some((module) => module.manifest.name === "@arckhe-hypit/depth-stack"));
   assert.ok(closure.modules.some((module) => module.manifest.name === "example.carousel"));
   assert.deepEqual(other.producers[0]?.outputs[0]?.type, compositionTypes.visualTrack);
 });

@@ -1,4 +1,4 @@
-# `@hypit/admission`
+# `@arckhe-hypit/admission`
 
 Host side semantic validation for package owned types.
 

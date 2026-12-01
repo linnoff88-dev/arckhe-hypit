@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { StudioPlacement } from "@hypit/studio-companion";
+import type { StudioPlacement } from "@arckhe-hypit/studio-companion";
 
 import { timelineAuthorModuleRef } from "../src/manifest.js";
 import { timelineAuthorStudioTemporalDeclarations } from "../src/studio.js";

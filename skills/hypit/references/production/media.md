@@ -35,7 +35,7 @@ the local domain with an equal-length Timeline Window. Neither operation changes
 File declarations publish a **Blob**, a reference to the file's bytes, under their own id:
 
 ```svml
-<import as="asset" from="@hypit/media@1"/>
+<import as="asset" from="@arckhe-hypit/media@1"/>
 
 <asset:Image id="product" src="./assets/product.png"/>
 <asset:Video id="performance" src="./assets/performance.mp4"/>
@@ -84,7 +84,7 @@ so their lengths and later playback can be combined precisely.
 The following excerpt prepares a performance and an independent soundtrack:
 
 ```svml
-<import as="mediaop" from="@hypit/media-operations@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 <mediaop:Normalize id="performance-media" source={performance} clock={clock}
@@ -102,7 +102,7 @@ across media that will join one program.
 
 `primary-moving` excludes attached cover art. The default audio selection uses the default or
 unambiguous audio stream; select an explicit stream when the container has several intended choices.
-`hypit vocabulary @hypit/media-operations --tag Normalize` gives the supported selectors.
+`hypit vocabulary @arckhe-hypit/media-operations --tag Normalize` gives the supported selectors.
 
 Normalization inspects the bytes and produces `{performance-media.media}`: a SynchronizedMedia value
 with an exact local frame count, optional picture and optional audio on the chosen Clock. Audio is
@@ -116,7 +116,7 @@ picture changes, sound events or another consumer needs their actual positions, 
 them on the accepted media's local domain:
 
 ```svml
-<import as="whisperx" from="@hypit/whisperx@1"/>
+<import as="whisperx" from="@arckhe-hypit/whisperx@1"/>
 
 <whisperx:Alignment id="opening-semantic" narrative={story}
   segment={story.segment.opening} media={performance-media.media}
@@ -158,7 +158,7 @@ A still B-roll Clip already occupies an authored Window. To make one or several 
 time-bearing clip, use StillVideo:
 
 ```svml
-<import as="mediaop" from="@hypit/media-operations@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
 
 <mediaop:StillVideo id="opening-still" source={product} duration="6s" clock={clock}/>
 <mediaop:Normalize id="opening-media" source={opening-still.video}
@@ -190,7 +190,7 @@ feed a compatible model reference port.
 
 Use graph operations for repeatable preparation belonging to the production. `hypit media` commands
 are useful for inspection and deliberately exported evidence. Image geometry changes and compositing
-have one installed vocabulary in `@hypit/image-operations`; select
+have one installed vocabulary in `@arckhe-hypit/image-operations`; select
 the operation that matches the asset's intended use.
 
 ## Keep original and processed material explicit
@@ -205,7 +205,7 @@ input. If a picture-only transformation preserves the same frame correspondence,
 preparation component may reuse the accepted local domain and alignment while publishing a new
 visual source. This is an authored relation, never automatic variant inheritance.
 
-For a moving portrait, the installed `@hypit/volcengine-matting` package exposes `Portrait` with
+For a moving portrait, the installed `@arckhe-hypit/volcengine-matting` package exposes `Portrait` with
 `source={performance.video}` and publishes `cutout.video`; query its vocabulary and README for
 transparent formats and current Provider support. Existing transparent material can enter Normalize
 directly. Removing a still reference's background does not establish transparency in generated video.

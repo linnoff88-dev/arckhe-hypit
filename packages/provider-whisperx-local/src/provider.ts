@@ -1,22 +1,22 @@
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { sealAlignedTranscriptEvidence, speechEvidenceTypes } from "@hypit/speech-evidence";
-import type { AlignedTranscriptEvidence } from "@hypit/speech-evidence";
-import type { EndpointInvocationContext, EndpointFulfillment } from "@hypit/hypit/endpoint";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import { defineEndpoint } from "@hypit/hypit/endpoint";
+import { sealAlignedTranscriptEvidence, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import type { AlignedTranscriptEvidence } from "@arckhe-hypit/speech-evidence";
+import type { EndpointInvocationContext, EndpointFulfillment } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { defineEndpoint } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import {
   assertWhisperXEvidenceWav,
   interpretWhisperXTranscript,
   verifyWhisperXAlignmentRequest,
   whisperXCapabilities,
-} from "@hypit/whisperx";
-import type { WhisperXTranscriptResponse } from "@hypit/whisperx";
+} from "@arckhe-hypit/whisperx";
+import type { WhisperXTranscriptResponse } from "@arckhe-hypit/whisperx";
 
 export const localWhisperXProviderModuleRef = {
-  name: "@hypit/provider-whisperx-local",
+  name: "@arckhe-hypit/provider-whisperx-local",
   version: "1",
 } as const;
 export const localWhisperXDefaults = {

@@ -1,11 +1,11 @@
-import type { Timeline } from "@hypit/timeline";
-import type { CaptionDocument, CaptionProgram, CaptionTiming } from "@hypit/caption";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { RegionEvidence } from "@hypit/region-evidence";
-import type { SpatialFrame } from "@hypit/spatial";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { CaptionDocument, CaptionProgram, CaptionTiming } from "@arckhe-hypit/caption";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { RegionEvidence } from "@arckhe-hypit/region-evidence";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 import { captionFineProducers } from "./manifest.js";
 import { renderFineCaption } from "./render.js";

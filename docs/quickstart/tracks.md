@@ -19,15 +19,15 @@ authored Cues + CaptionTiming + Uses → family presentation schedule → Visual
 ```
 
 ```svml
-<import as="caption" from="@hypit/caption@1"/>
-<import as="caption-fine" from="@hypit/caption-fine@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="fonts" from="@hypit/fontsource@1"/>
+<import as="caption" from="@arckhe-hypit/caption@1"/>
+<import as="caption-fine" from="@arckhe-hypit/caption-fine@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
 ```
 
-`@hypit/caption` owns the common CaptionDocument contract, including ordered Words, correspondence
+`@arckhe-hypit/caption` owns the common CaptionDocument contract, including ordered Words, correspondence
 Units and authored Cues, plus complete-unit Selection/Role queries, Style assignment and the flat
-timing join. `@hypit/caption-fine` is one Style family: it presents those Cues and owns their
+timing join. `@arckhe-hypit/caption-fine` is one Style family: it presents those Cues and owns their
 geometry, glyph/Cue/Pill Paint and layered local motion.
 
 ### caption-fine:Style
@@ -152,9 +152,9 @@ place an image, generated video, prepared timed medium or compositable Surface a
 absolute window.
 
 ```svml
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
-<import as="wording" from="@hypit/text@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
+<import as="wording" from="@arckhe-hypit/text@1"/>
 <time:Clock id="clock" frame-rate="30"/>
 ```
 
@@ -228,15 +228,15 @@ Audio Track; connecting synchronized media here never selects its audio member.
 
 ## Audio tracks
 
-`@hypit/audio-track` places explicitly prepared audio on the same Timeline as the visual
+`@arckhe-hypit/audio-track` places explicitly prepared audio on the same Timeline as the visual
 Tracks. A `Clip` consumes `SynchronizedMedia`; normalize a declared or generated audio Blob first,
 then choose its exact program Window and source-time relation:
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 <media:Audio id="music" src="./assets/music.wav"/>
@@ -270,8 +270,8 @@ Clips in one Track and multiple peer Audio Tracks remain independent inputs to F
 Static or timed text displayed on screen — titles, callouts, lower thirds.
 
 ```svml
-<import as="text" from="@hypit/text-fine@1"/>
-<import as="wording" from="@hypit/text@1"/>
+<import as="text" from="@arckhe-hypit/text-fine@1"/>
+<import as="wording" from="@arckhe-hypit/text@1"/>
 ```
 
 ### text:Flow, text:Point and text:Path
@@ -361,11 +361,11 @@ part of the default Hypit installation. Add the selected published version to th
 | `ranking:TopThree` | `ranking:TopThreeItem` | `ranking:TopThreeStyle` |
 
 ```bash
-npm install @hypit/ranking
+npm install @arckhe-hypit/ranking
 ```
 
 ```svml
-<import as="ranking" from="@hypit/ranking@1"/>
+<import as="ranking" from="@arckhe-hypit/ranking@1"/>
 ```
 
 ### The style tag
@@ -425,11 +425,11 @@ on an Instant. Where a Visual Clip places one shot in one Frame, a deck keeps a 
 same Frame and moves the whole stack.
 
 ```bash
-npm install @hypit/depth-stack
+npm install @arckhe-hypit/depth-stack
 ```
 
 ```svml
-<import as="deck" from="@hypit/depth-stack@1"/>
+<import as="deck" from="@arckhe-hypit/depth-stack@1"/>
 ```
 
 ### deck:DepthStack
@@ -471,11 +471,11 @@ Social-style comment cards placed in a Frame: an avatar, an author, the comment 
 optional metadata line.
 
 ```bash
-npm install @hypit/comment-sticker
+npm install @arckhe-hypit/comment-sticker
 ```
 
 ```svml
-<import as="comment" from="@hypit/comment-sticker@1"/>
+<import as="comment" from="@arckhe-hypit/comment-sticker@1"/>
 ```
 
 `comment:Style` is empty and takes `id`, `recipe` and `font`, all required. The recipe carries the
@@ -506,16 +506,16 @@ image, and there is no `z`: stacking order comes from the recipe's `stack-order`
 All four track families together in one source file:
 
 ```svml
-<import as="caption" from="@hypit/caption@1"/>
-<import as="caption-fine" from="@hypit/caption-fine@1"/>
-<import as="fonts" from="@hypit/fontsource@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="text" from="@hypit/text-fine@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
-<import as="space" from="@hypit/spatial@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="caption" from="@arckhe-hypit/caption@1"/>
+<import as="caption-fine" from="@arckhe-hypit/caption-fine@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="text" from="@arckhe-hypit/text-fine@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
+<import as="space" from="@arckhe-hypit/spatial@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 

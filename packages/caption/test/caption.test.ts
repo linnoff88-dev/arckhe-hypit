@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { assertCaptionDocumentIdentity, captionUnitsForRole } from "@hypit/caption";
-import type { CaptionDocument } from "@hypit/caption";
+import { assertCaptionDocumentIdentity, captionUnitsForRole } from "@arckhe-hypit/caption";
+import type { CaptionDocument } from "@arckhe-hypit/caption";
 
 const document: CaptionDocument = {
   id: "captions",

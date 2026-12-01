@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/whisperx",
+  "name": "@arckhe-hypit/whisperx",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -16,29 +16,29 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "dependencies": {
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/media-local": "workspace:^0.2.0",
-    "@hypit/narrative": "workspace:^0.1.0",
-    "@hypit/narrative-speech-alignment": "workspace:^0.2.0",
-    "@hypit/narrative-temporal": "workspace:^0.1.0",
-    "@hypit/speech-evidence": "workspace:^0.1.0",
-    "@hypit/temporal": "workspace:^0.1.0"
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/media-local": "workspace:^0.2.0",
+    "@arckhe-hypit/narrative": "workspace:^0.1.0",
+    "@arckhe-hypit/narrative-speech-alignment": "workspace:^0.2.0",
+    "@arckhe-hypit/narrative-temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/speech-evidence": "workspace:^0.1.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/narrative": "workspace:*",
-    "@hypit/narrative-temporal": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/speech-evidence": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/temporal": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/narrative": "workspace:*",
+    "@arckhe-hypit/narrative-temporal": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/speech-evidence": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
     "typescript": "5.9.3",
-    "@hypit/timeline": "workspace:*"
+    "@arckhe-hypit/timeline": "workspace:*"
   }
 }

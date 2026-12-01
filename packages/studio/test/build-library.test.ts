@@ -5,11 +5,11 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import test from "node:test";
 
-import { buildResultDirectory, FileBuildResultRepository } from "@hypit/result/node";
-import type { BuildResultRepository } from "@hypit/result/node";
-import type { CliBuildView as BuildView } from "@hypit/cli";
-import { buildIdCreatedAt } from "@hypit/protocol";
-import { createVideoDistribution } from "@hypit/video";
+import { buildResultDirectory, FileBuildResultRepository } from "@arckhe-hypit/result/node";
+import type { BuildResultRepository } from "@arckhe-hypit/result/node";
+import type { CliBuildView as BuildView } from "@arckhe-hypit/cli";
+import { buildIdCreatedAt } from "@arckhe-hypit/protocol";
+import { createVideoDistribution } from "@arckhe-hypit/video";
 
 import { openStudioBuildLibrary, readStudioLibrary } from "../src/build-library.js";
 
@@ -200,7 +200,7 @@ test("media listing includes active files, follows file references and leaves Co
   const owner = "bld_20260902T130000010Z_0000000001";
   const active = "bld_20260902T130000011Z_0000000001";
   const image = { type: mediaTypeRef, value: { kind: "build-file" as const, path: "files/portrait.png", mediaType: "image/png", size: 100 } };
-  const manifests: import("@hypit/result").BuildResultManifest[] = [{
+  const manifests: import("@arckhe-hypit/result").BuildResultManifest[] = [{
     format: "hypit.build-result@1", id: owner, source: { id: "/project/main.svml" },
     run: { id: "/project/earlier.svrun" }, targets: ["portrait.image"], outcome: "failed", finishedAt: 300,
     failure: "Rendering failed", highlightedOutputs: ["portrait.image"],
@@ -227,7 +227,7 @@ test("media listing includes active files, follows file references and leaves Co
     async removeIncomplete() { throw new Error("read-only"); },
     async updatePresentation() { throw new Error("read-only"); },
     async read(build) { return manifests.find((item) => item.id === build); },
-    async browse() { return { results: [manifests[0] as import("@hypit/result").FinishedBuildResultManifest] }; },
+    async browse() { return { results: [manifests[0] as import("@arckhe-hypit/result").FinishedBuildResultManifest] }; },
     async describeOutput(_build, output) {
       described.push(output);
       if (output === "reused.take") return { kind: "composite", type: mediaTypeRef };
@@ -290,7 +290,7 @@ test("Studio groups repeated external file references and retains both Build use
       await writer.sync({ state: { status: "complete", records: [{ id: "image", type,
         value: { kind: "blob", resource: "res_image", size: 2, mediaType: "image/png" } }],
         plan: { outputBindings: [{ output: "portrait", record: "image", type }] },
-      } as unknown as import("@hypit/protocol").BuildState,
+      } as unknown as import("@arckhe-hypit/protocol").BuildState,
       resources: { async open() { throw new Error("No bytes should be copied"); } } });
       await writer.finish({ outcome: "complete" });
     }

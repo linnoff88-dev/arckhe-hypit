@@ -10,9 +10,9 @@ import {
   imageOperationsManifest,
   imageTransformTypes,
   sealImageTransformProgram,
-} from "@hypit/image-operations";
-import { blobTypes } from "@hypit/blob";
-import type { CanonicalValue, TypedRecord } from "@hypit/protocol";
+} from "@arckhe-hypit/image-operations";
+import { blobTypes } from "@arckhe-hypit/blob";
+import type { CanonicalValue, TypedRecord } from "@arckhe-hypit/protocol";
 
 const denoiseProgram = sealImageTransformProgram({
   operations: [{

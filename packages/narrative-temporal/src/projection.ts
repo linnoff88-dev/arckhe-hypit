@@ -1,8 +1,8 @@
-import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import { projectDomainFrame } from "@hypit/temporal";
-import type { LocalTemporalDomain, TemporalInstant, TemporalWindow } from "@hypit/temporal";
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import { projectDomainFrame } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain, TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { assertNarrativeAlignmentIdentity } from "./identity.js";
 import type { NarrativeAlignment, NarrativeInstantSpec, NarrativeProjection, ProjectedNarrativeAlignment } from "./types.js";

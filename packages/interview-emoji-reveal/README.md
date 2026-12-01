@@ -3,7 +3,7 @@
 Install in the video project alongside Hypit:
 
 ```bash
-npm install @hypit/interview-emoji-reveal
+npm install @arckhe-hypit/interview-emoji-reveal
 ```
 
 The EmojiReveal Surface accepts one completed Timeline, an absolute outer Window and absolute reveal

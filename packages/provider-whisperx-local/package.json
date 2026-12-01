@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/provider-whisperx-local",
+  "name": "@arckhe-hypit/provider-whisperx-local",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -16,20 +16,20 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/runtime-local": "workspace:^0.1.1",
-    "@hypit/whisperx": "workspace:^0.2.0"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/runtime-local": "workspace:^0.1.1",
+    "@arckhe-hypit/whisperx": "workspace:^0.2.0"
   },
   "devDependencies": {
-    "@hypit/endpoint": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/runtime-local": "workspace:*",
-    "@hypit/speech-evidence": "workspace:*",
-    "@hypit/whisperx": "workspace:*",
-    "@hypit/executor": "workspace:*"
+    "@arckhe-hypit/endpoint": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*",
+    "@arckhe-hypit/speech-evidence": "workspace:*",
+    "@arckhe-hypit/whisperx": "workspace:*",
+    "@arckhe-hypit/executor": "workspace:*"
   },
   "dependencies": {
-    "@hypit/speech-evidence": "workspace:^0.1.0"
+    "@arckhe-hypit/speech-evidence": "workspace:^0.1.0"
   }
 }

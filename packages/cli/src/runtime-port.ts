@@ -1,6 +1,6 @@
-import type { BlobAttachment } from "@hypit/workspace";
-import type { BuildResultForward } from "@hypit/result";
-import type { ExecutorOptions, ExecutorRunResult, ProducerRegistry } from "@hypit/executor";
+import type { BlobAttachment } from "@arckhe-hypit/workspace";
+import type { BuildResultForward } from "@arckhe-hypit/result";
+import type { ExecutorOptions, ExecutorRunResult, ProducerRegistry } from "@arckhe-hypit/executor";
 import type {
   BuildDefinition,
   BuildState,
@@ -9,14 +9,14 @@ import type {
   LogicalOutputRef,
   Need,
   StoredValue,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   CapacityReservation,
   CredentialAcquisition,
   CredentialRef,
   OperationSnapshot,
   ResourceStore,
-} from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
 
 export type CliResultRepositoryLocation = { readonly root: string; readonly path: string };
 
@@ -54,7 +54,7 @@ export type CliBuildView = {
   readonly outstandingCommands: number;
   readonly operations: readonly {
     readonly id?: string;
-    readonly receipt?: import("@hypit/runtime").OperationReceipt;
+    readonly receipt?: import("@arckhe-hypit/runtime").OperationReceipt;
     readonly wakeAt?: number;
     readonly endpoint: string;
     readonly status: OperationSnapshot["status"];
@@ -91,7 +91,7 @@ export type CliCredentialStatus = {
 };
 
 export type CliRuntimeControl = {
-  logs?(build: string, lines: number): Promise<import("@hypit/runtime").ExecutionLogView | undefined>;
+  logs?(build: string, lines: number): Promise<import("@arckhe-hypit/runtime").ExecutionLogView | undefined>;
   inspect(build: string): Promise<CliBuildView | undefined>;
   activity(): Promise<{ readonly builds: readonly CliBuildView[]; readonly capacity: readonly CapacityReservation[] }>;
   cancel(build: string, reason?: string): Promise<CliBuildView | undefined>;
@@ -127,7 +127,7 @@ export type CliRuntime = CliRuntimeControl & CliCredentialControl & CliResultCon
       readonly repository: CliResultRepositoryLocation;
       readonly title?: string;
       readonly forwards?: readonly BuildResultForward[];
-      readonly resourceReferences?: Readonly<Record<string, import("@hypit/result").BuildResultFileRef>>;
+      readonly resourceReferences?: Readonly<Record<string, import("@arckhe-hypit/result").BuildResultFileRef>>;
     };
   }, options?: {
     readonly follow?: boolean;
@@ -169,14 +169,14 @@ export type CliCapabilityPricing = CliCapabilityProvider & {
 export type CliProviderQuery = {
   readonly request: string;
   readonly capability: CapabilityRef;
-  readonly returns: import("@hypit/protocol").TypeRef;
+  readonly returns: import("@arckhe-hypit/protocol").TypeRef;
   readonly constraints: CanonicalValue;
   readonly pendingInputs?: readonly { readonly input: string; readonly role?: string }[];
 };
 
 export type CliInvocationObservation = {
-  readonly reportProgress?: (progress: import("@hypit/runtime").OperationProgress) => Promise<void>;
-  readonly reportDiagnostic?: (diagnostic: import("@hypit/runtime").ExecutionDiagnostic) => Promise<void>;
+  readonly reportProgress?: (progress: import("@arckhe-hypit/runtime").OperationProgress) => Promise<void>;
+  readonly reportDiagnostic?: (diagnostic: import("@arckhe-hypit/runtime").ExecutionDiagnostic) => Promise<void>;
 };
 
 /** Runtime services consumed by the generic long-compilation command engine. */

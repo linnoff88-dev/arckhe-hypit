@@ -1,26 +1,26 @@
-import { fileReferenceIdentity, locateRepositoryBuildResultOutput, ownedFileReference } from "@hypit/result/node";
+import { fileReferenceIdentity, locateRepositoryBuildResultOutput, ownedFileReference } from "@arckhe-hypit/result/node";
 import { randomUUID } from "node:crypto";
 import type {
   BuildResultRepository,
   BuildResultFileRef,
   BuildResultValuePath,
   RepositoryBuildResultOutput,
-} from "@hypit/result/node";
-import { RunCompiler } from "@hypit/compiler";
+} from "@arckhe-hypit/result/node";
+import { RunCompiler } from "@arckhe-hypit/compiler";
 import type {
   CompiledRun,
   Compiler,
-} from "@hypit/compiler";
-import type { PackageContribution } from "@hypit/loader";
-import type { BlobAttachment, WorkspaceSession } from "@hypit/workspace";
-import type { BlobRef, CanonicalValue, StoredValue } from "@hypit/protocol";
+} from "@arckhe-hypit/compiler";
+import type { PackageContribution } from "@arckhe-hypit/loader";
+import type { BlobAttachment, WorkspaceSession } from "@arckhe-hypit/workspace";
+import type { BlobRef, CanonicalValue, StoredValue } from "@arckhe-hypit/protocol";
 import {
   installRunFragmentFacets,
   runFrontendsFromFacets,
   RunFragmentRegistry,
   RunFrontendRegistry,
-} from "@hypit/run";
-import type { RunFrontend } from "@hypit/run";
+} from "@arckhe-hypit/run";
+import type { RunFrontend } from "@arckhe-hypit/run";
 
 export type LoadedRunFile = CompiledRun & {
   readonly path: string;

@@ -70,7 +70,7 @@ test("the Profile runtime init writes authenticates on Linux, without editing it
     });
     await run("runtime", "init");
     const starter = JSON.parse(await readFile(join(project, "hypit.runtime.json"), "utf8"));
-    assert.deepEqual(starter.credentials, { local: { use: "@hypit/credential-store-local" } },
+    assert.deepEqual(starter.credentials, { local: { use: "@arckhe-hypit/credential-store-local" } },
       "a starter that selects a Store Linux cannot open fails every command that follows");
 
     // Everything below resolves the Profile the starter just wrote and selected, with no flags.

@@ -44,7 +44,7 @@ my-video/
   packages/                 作品需要时创建的项目本地 Author 包
   output/                   显式导出给人或其他工具的副本
   hypit.runtime.json        执行环境
-  .hypit/                   自动产生的本地 Runtime 与 Result 数据
+  .arckhe-hypit/                   自动产生的本地 Runtime 与 Result 数据
 ```
 
 这只是方便人整理内容的推荐，绝不是强制的项目格式。小项目可以把多份 `.svml`、`.svs` 和
@@ -52,7 +52,7 @@ my-video/
 `<author source="…">`、CLI 参数和 `get --to` 中明确写出的路径，不要求这些名字，也不会特殊识别
 `authors/`、`recipes/`、`runs/`、`assets/` 或 `output/`。每份 Run 选择一份 Author 入口，而这份
 Author Source 的闭包可以显式导入多份 Author 或 Recipe Source。受管理的 Result 仓库与它们分开，
-零配置时仍位于 `.hypit/results`。
+零配置时仍位于 `.arckhe-hypit/results`。
 
 Run Source 与 Runtime Profile 不会悄悄改写视频。创作性的模型选择仍然留在 Author Source，或它显式导入的包里。
 
@@ -61,13 +61,13 @@ Run Source 与 Runtime Profile 不会悄悄改写视频。创作性的模型选�
 每个 `.svrun` 文件都以其处理指令开头：
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 ```
 
 ### 最简 Run Source
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 
 <svrun version="1">
   <author source="./main.svml"/>
@@ -103,7 +103,7 @@ Hypit 没有隐式缓存。复用结果是显式的运行图编写：把某个�
 生成图片或视频一完成，就能在下一份 `.svrun` 中用 `build-record` 与 `satisfy` 显式复用，并在启动付费下游工作前检查 plan。
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 
 <svrun version="1">
   <author source="./main.svml"/>
@@ -179,7 +179,7 @@ Core 不再给 Candidate 标注 `exact` 或 `substitute`。选择 Candidate 本�
 本地文件就是最简单的零输入 Candidate：
 
 ```svml
-<file id="approved-opening" type="@hypit/blob@1#Blob" from="./approved-opening.mp4" media-type="video/mp4"/>
+<file id="approved-opening" type="@arckhe-hypit/blob@1#Blob" from="./approved-opening.mp4" media-type="video/mp4"/>
 <satisfy output="opening-shot.video" candidate="approved-opening"/>
 ```
 
@@ -198,14 +198,14 @@ hypit paths
 
 `runtime init` 会写入视频 Distribution 提供的起始 `hypit.runtime.json` 并完成选择。它不覆盖
 已有文件，不安装任何东西、不连接服务，也不启动 Worker。项目已有明确 Profile 时，使用
-`hypit runtime use <profile>`；该命令只写入 `.hypit/runtime`。
+`hypit runtime use <profile>`；该命令只写入 `.arckhe-hypit/runtime`。
 
-`runtime use` 只写入 `.hypit/runtime`，不会启动 Worker、创建 Runtime 数据或修改已安装
+`runtime use` 只写入 `.arckhe-hypit/runtime`，不会启动 Worker、创建 Runtime 数据或修改已安装
 包。Profile 结构和完整边界见 [Runtime](../guide/runtime.md)。
 CLI 必须先确定项目：显式 `--project` 直接给出边界；否则向上寻找
 `package.json` 中明确声明 `"hypit": { "project": true }` 的目录。组件包与任意当前目录不会
 静默成为项目。随后只读取这个项目自己的
-`.hypit/runtime`。它不会按约定文件名猜 Profile，也不会从父目录继承另一个项目的选择。
+`.arckhe-hypit/runtime`。它不会按约定文件名猜 Profile，也不会从父目录继承另一个项目的选择。
 ## 配置所选凭据
 
 `check` 与 `plan` 不会请求在线 Provider。没有所选 Runtime 的 `plan` 只看图，不需要部署
@@ -284,11 +284,11 @@ Runtime 选择都无权改变这条源码边界。`--package-root` 只定位已�
 外部项目通常应提交如下 `.gitignore`：
 
 ```text
-.hypit/
+.arckhe-hypit/
 output/
 ```
 
-每次 Build 的权威结果位于 `.hypit/results/<UTC-date>/<build-id>/`：`result.json` 记录名字、状态、Target
+每次 Build 的权威结果位于 `.arckhe-hypit/results/<UTC-date>/<build-id>/`：`result.json` 记录名字、状态、Target
 和公开 Output，媒体在 `files/`，结构化值在 `values/`。
 
 这个项目本地目录就是 Result 仓库；需要长期归档或迁移时，在 Build 完成后显式处理这些文件。

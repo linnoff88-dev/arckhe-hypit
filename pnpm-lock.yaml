@@ -8,28 +8,28 @@ importers:
 
   .:
     dependencies:
-      '@hypit/browser-capture':
+      '@arckhe-hypit/browser-capture':
         specifier: workspace:^0.2.0
         version: link:packages/browser-capture
-      '@hypit/media-local':
+      '@arckhe-hypit/media-local':
         specifier: workspace:^0.2.0
         version: link:packages/media-local
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:^0.1.1
         version: link:packages/runtime-local
-      '@hypit/speech-estimate':
+      '@arckhe-hypit/speech-estimate':
         specifier: workspace:^0.1.1
         version: link:packages/speech-estimate
-      '@hypit/studio':
+      '@arckhe-hypit/studio':
         specifier: workspace:^0.2.0
         version: link:packages/studio
-      '@hypit/video':
+      '@arckhe-hypit/video':
         specifier: workspace:^0.2.0
         version: link:packages/video
-      '@hypit/whisperx':
+      '@arckhe-hypit/whisperx':
         specifier: workspace:^0.2.0
         version: link:packages/whisperx
-      '@hypit/yt-dlp':
+      '@arckhe-hypit/yt-dlp':
         specifier: workspace:^0.2.0
         version: link:packages/yt-dlp
       '@types/node':
@@ -63,205 +63,205 @@ importers:
       '@fontsource/archivo-black':
         specifier: 5.3.0
         version: 5.3.0
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:packages/admission
-      '@hypit/audio-track':
+      '@arckhe-hypit/audio-track':
         specifier: workspace:*
         version: link:packages/audio-track
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:packages/author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:packages/blob
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:*
         version: link:packages/caption
-      '@hypit/caption-fine':
+      '@arckhe-hypit/caption-fine':
         specifier: workspace:*
         version: link:packages/caption-fine
-      '@hypit/comment-sticker':
+      '@arckhe-hypit/comment-sticker':
         specifier: workspace:*
         version: link:packages/comment-sticker
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:*
         version: link:packages/composition
-      '@hypit/credential-store-env':
+      '@arckhe-hypit/credential-store-env':
         specifier: workspace:*
         version: link:packages/credential-store-env
-      '@hypit/credential-store-local':
+      '@arckhe-hypit/credential-store-local':
         specifier: workspace:*
         version: link:packages/credential-store-local
-      '@hypit/depth-stack':
+      '@arckhe-hypit/depth-stack':
         specifier: workspace:*
         version: link:packages/depth-stack
-      '@hypit/elevenlabs-speech':
+      '@arckhe-hypit/elevenlabs-speech':
         specifier: workspace:*
         version: link:packages/elevenlabs-speech
-      '@hypit/film':
+      '@arckhe-hypit/film':
         specifier: workspace:*
         version: link:packages/film
-      '@hypit/fishaudio-speech':
+      '@arckhe-hypit/fishaudio-speech':
         specifier: workspace:*
         version: link:packages/fishaudio-speech
-      '@hypit/fontsource':
+      '@arckhe-hypit/fontsource':
         specifier: workspace:*
         version: link:packages/fontsource
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:*
         version: link:packages/generation
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:packages/gpt-image
-      '@hypit/gpt-image-kits':
+      '@arckhe-hypit/gpt-image-kits':
         specifier: workspace:*
         version: link:packages/gpt-image-kits
-      '@hypit/grok-imagine':
+      '@arckhe-hypit/grok-imagine':
         specifier: workspace:*
         version: link:packages/grok-imagine
-      '@hypit/html-document':
+      '@arckhe-hypit/html-document':
         specifier: workspace:*
         version: link:packages/html-document
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:*
         version: link:packages/html-program
-      '@hypit/html-video':
+      '@arckhe-hypit/html-video':
         specifier: workspace:*
         version: link:packages/html-video
-      '@hypit/image-operations':
+      '@arckhe-hypit/image-operations':
         specifier: workspace:*
         version: link:packages/image-operations
-      '@hypit/interview-emoji-reveal':
+      '@arckhe-hypit/interview-emoji-reveal':
         specifier: workspace:*
         version: link:packages/interview-emoji-reveal
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:packages/markup
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:*
         version: link:packages/media
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:*
         version: link:packages/media-operations
-      '@hypit/mimo-speech':
+      '@arckhe-hypit/mimo-speech':
         specifier: workspace:*
         version: link:packages/mimo-speech
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:packages/minimax-h3
-      '@hypit/nano-banana':
+      '@arckhe-hypit/nano-banana':
         specifier: workspace:*
         version: link:packages/nano-banana
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:packages/narrative
-      '@hypit/narrative-caption':
+      '@arckhe-hypit/narrative-caption':
         specifier: workspace:*
         version: link:packages/narrative-caption
-      '@hypit/narrative-speech-alignment':
+      '@arckhe-hypit/narrative-speech-alignment':
         specifier: workspace:*
         version: link:packages/narrative-speech-alignment
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:*
         version: link:packages/narrative-temporal
-      '@hypit/pixverse':
+      '@arckhe-hypit/pixverse':
         specifier: workspace:*
         version: link:packages/pixverse
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:packages/producer
-      '@hypit/project':
+      '@arckhe-hypit/project':
         specifier: workspace:*
         version: link:packages/project
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:packages/protocol
-      '@hypit/provider-beatapi':
+      '@arckhe-hypit/provider-beatapi':
         specifier: workspace:*
         version: link:packages/provider-beatapi
-      '@hypit/provider-hiapi':
+      '@arckhe-hypit/provider-hiapi':
         specifier: workspace:*
         version: link:packages/provider-hiapi
-      '@hypit/provider-html-local':
+      '@arckhe-hypit/provider-html-local':
         specifier: workspace:*
         version: link:packages/provider-html-local
-      '@hypit/provider-hypihub':
+      '@arckhe-hypit/provider-hypihub':
         specifier: workspace:*
         version: link:packages/provider-hypihub
-      '@hypit/provider-image-opencv-local':
+      '@arckhe-hypit/provider-image-opencv-local':
         specifier: workspace:*
         version: link:packages/provider-image-opencv-local
-      '@hypit/provider-monid':
+      '@arckhe-hypit/provider-monid':
         specifier: workspace:*
         version: link:packages/provider-monid
-      '@hypit/provider-pollo':
+      '@arckhe-hypit/provider-pollo':
         specifier: workspace:*
         version: link:packages/provider-pollo
-      '@hypit/provider-tokendance':
+      '@arckhe-hypit/provider-tokendance':
         specifier: workspace:*
         version: link:packages/provider-tokendance
-      '@hypit/provider-whisperx-local':
+      '@arckhe-hypit/provider-whisperx-local':
         specifier: workspace:*
         version: link:packages/provider-whisperx-local
-      '@hypit/ranking':
+      '@arckhe-hypit/ranking':
         specifier: workspace:*
         version: link:packages/ranking
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:packages/recipe
-      '@hypit/region-evidence':
+      '@arckhe-hypit/region-evidence':
         specifier: workspace:*
         version: link:packages/region-evidence
-      '@hypit/result':
+      '@arckhe-hypit/result':
         specifier: workspace:*
         version: link:packages/result
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:packages/run
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:packages/script
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:packages/seedance
-      '@hypit/seedance-kits':
+      '@arckhe-hypit/seedance-kits':
         specifier: workspace:*
         version: link:packages/seedance-kits
-      '@hypit/seedream':
+      '@arckhe-hypit/seedream':
         specifier: workspace:*
         version: link:packages/seedream
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:packages/spatial
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:*
         version: link:packages/speech-evidence
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:packages/studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:*
         version: link:packages/temporal
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:packages/text
-      '@hypit/text-fine':
+      '@arckhe-hypit/text-fine':
         specifier: workspace:*
         version: link:packages/text-fine
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:*
         version: link:packages/timeline
-      '@hypit/timeline-author':
+      '@arckhe-hypit/timeline-author':
         specifier: workspace:*
         version: link:packages/timeline-author
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:*
         version: link:packages/visual-track
-      '@hypit/volcengine-matting':
+      '@arckhe-hypit/volcengine-matting':
         specifier: workspace:*
         version: link:packages/volcengine-matting
-      '@hypit/wan':
+      '@arckhe-hypit/wan':
         specifier: workspace:*
         version: link:packages/wan
       linkedom:
@@ -279,28 +279,28 @@ importers:
 
   examples/complex-explainer/packages/launch-scenes:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../../../../packages/studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
 
@@ -309,43 +309,43 @@ importers:
       '@explainer/visual-language':
         specifier: file:../visual-language
         version: link:../visual-language
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../../../../packages/studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:*
         version: link:../../../../packages/visual-track
 
   examples/complex-explainer/packages/single-line-captions:
     dependencies:
-      '@hypit/caption-fine':
+      '@arckhe-hypit/caption-fine':
         specifier: workspace:*
         version: link:../../../../packages/caption-fine
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../../../../packages/studio-companion
 
@@ -356,69 +356,69 @@ importers:
       '@explainer/visual-language':
         specifier: file:../visual-language
         version: link:../visual-language
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../../../../packages/studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
 
   examples/interview/packages/flash:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: ^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: ^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: ^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: ^0.1.0
         version: link:../../../../packages/timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: ^0.3.1
         version: link:../../../..
 
   examples/minimal-author-package/packages/example-component:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
       '@types/node':
@@ -430,20 +430,20 @@ importers:
 
   examples/provider-package/packages/provider-images:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/generation
     devDependencies:
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../../../../packages/executor
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:../../../../packages/gpt-image
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../../../../packages/runtime-local
       typescript:
@@ -452,20 +452,20 @@ importers:
 
   examples/provider-package/packages/provider-videos:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/generation
     devDependencies:
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../../../../packages/executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../../../../packages/runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../../../../packages/seedance
       typescript:
@@ -474,26 +474,26 @@ importers:
 
   examples/semantic-composition/packages/chat-scene:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/html-program
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
       '@types/node':
@@ -505,26 +505,26 @@ importers:
 
   examples/semantic-composition/packages/responsive-explainer:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/html-program
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../../../../packages/timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../../../..
       '@types/node':
@@ -536,13 +536,13 @@ importers:
 
   packages/admission:
     dependencies:
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
@@ -554,68 +554,68 @@ importers:
 
   packages/audio-track:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:*
         version: link:../media-operations
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:*
         version: link:../narrative-temporal
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:../spatial
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:*
         version: link:../speech-evidence
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
       typescript:
@@ -624,38 +624,38 @@ importers:
 
   packages/author:
     dependencies:
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
     devDependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:*
         version: link:../composition
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:*
         version: link:../narrative-temporal
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:../spatial
 
   packages/blob:
     dependencies:
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/browser-capture:
     dependencies:
-      '@hypit/media-local':
+      '@arckhe-hypit/media-local':
         specifier: workspace:^0.2.0
         version: link:../media-local
       '@puppeteer/browsers':
@@ -668,84 +668,84 @@ importers:
         specifier: 0.35.4
         version: 0.35.4(@types/node@24.10.1)
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
 
   packages/caption:
     dependencies:
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/caption-fine:
     dependencies:
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:^0.1.0
         version: link:../caption
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/region-evidence':
+      '@arckhe-hypit/region-evidence':
         specifier: workspace:^0.1.0
         version: link:../region-evidence
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/browser-capture':
+      '@arckhe-hypit/browser-capture':
         specifier: workspace:*
         version: link:../browser-capture
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
       sharp:
@@ -754,96 +754,96 @@ importers:
 
   packages/cli:
     dependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/loader':
+      '@arckhe-hypit/loader':
         specifier: workspace:*
         version: link:../loader
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/project':
+      '@arckhe-hypit/project':
         specifier: workspace:*
         version: link:../project
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/result':
+      '@arckhe-hypit/result':
         specifier: workspace:*
         version: link:../result
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:../run
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
-      '@hypit/workspace':
+      '@arckhe-hypit/workspace':
         specifier: workspace:*
         version: link:../workspace
       typescript:
         specifier: 5.9.3
         version: 5.9.3
     devDependencies:
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/comment-sticker:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:*
         version: link:../html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
       typescript:
@@ -852,151 +852,151 @@ importers:
 
   packages/compiler:
     dependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:../run
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
-      '@hypit/workspace':
+      '@arckhe-hypit/workspace':
         specifier: workspace:*
         version: link:../workspace
     devDependencies:
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
 
   packages/composition:
     dependencies:
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:../spatial
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:*
         version: link:../speech-evidence
 
   packages/credential-store-env:
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/credential-store-local:
     devDependencies:
-      '@hypit/atomic-file':
+      '@arckhe-hypit/atomic-file':
         specifier: workspace:*
         version: link:../atomic-file
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/depth-stack:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:^0.2.0
         version: link:../visual-track
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:*
         version: link:../media-operations
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
       typescript:
@@ -1005,53 +1005,53 @@ importers:
 
   packages/elevenlabs-speech:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/endpoint:
     dependencies:
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
 
   packages/executor:
     dependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
 
@@ -1059,237 +1059,237 @@ importers:
 
   packages/film:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:*
         version: link:../html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:*
         version: link:../media
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
-      '@hypit/text-fine':
+      '@arckhe-hypit/text-fine':
         specifier: workspace:*
         version: link:../text-fine
 
   packages/fishaudio-speech:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/fontsource:
     dependencies:
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
 
   packages/generation:
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/gpt-image:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
-      '@hypit/image-operations':
+      '@arckhe-hypit/image-operations':
         specifier: workspace:^0.2.0
         version: link:../image-operations
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:*
         version: link:../media
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:../run
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:*
         version: link:../temporal
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:*
         version: link:../timeline
 
   packages/gpt-image-kits:
     devDependencies:
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/grok-imagine:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/html-document:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:^0.3.1
         version: link:../..
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:^0.2.0
         version: link:../media-operations
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
       linkedom:
@@ -1298,56 +1298,56 @@ importers:
 
   packages/html-program:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:*
         version: link:../caption
-      '@hypit/depth-stack':
+      '@arckhe-hypit/depth-stack':
         specifier: workspace:*
         version: link:../depth-stack
-      '@hypit/fontsource':
+      '@arckhe-hypit/fontsource':
         specifier: workspace:*
         version: link:../fontsource
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/ranking':
+      '@arckhe-hypit/ranking':
         specifier: workspace:*
         version: link:../ranking
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:*
         version: link:../spatial
-      '@hypit/text-fine':
+      '@arckhe-hypit/text-fine':
         specifier: workspace:*
         version: link:../text-fine
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:*
         version: link:../visual-track
       linkedom:
@@ -1356,103 +1356,103 @@ importers:
 
   packages/html-video:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:^0.2.0
         version: link:../media-operations
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
 
   packages/image-operations:
     dependencies:
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/interview-emoji-reveal:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
       typescript:
@@ -1461,16 +1461,16 @@ importers:
 
   packages/kernel:
     dependencies:
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/loader:
     dependencies:
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
       cjs-module-lexer:
@@ -1482,327 +1482,327 @@ importers:
 
   packages/markup:
     dependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:../run
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
     devDependencies:
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
 
   packages/media:
     dependencies:
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/media-local:
     dependencies:
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:^0.2.0
         version: link:../media-operations
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
       sharp:
         specifier: 0.35.4
         version: 0.35.4(@types/node@24.10.1)
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/media-operations:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/run':
+      '@arckhe-hypit/run':
         specifier: workspace:*
         version: link:../run
 
   packages/mimo-speech:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/minimax-h3:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/nano-banana:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/narrative:
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/narrative-caption:
     dependencies:
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:^0.1.0
         version: link:../caption
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:^0.1.0
         version: link:../narrative-temporal
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/narrative-speech-alignment:
     dependencies:
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:^0.1.0
         version: link:../narrative-temporal
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
 
   packages/narrative-temporal:
     dependencies:
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:^0.1.1
         version: link:../studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/pixverse:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/producer:
     dependencies:
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
@@ -1812,87 +1812,87 @@ importers:
 
   packages/provider-beatapi:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:../gpt-image
-      '@hypit/grok-imagine':
+      '@arckhe-hypit/grok-imagine':
         specifier: workspace:*
         version: link:../grok-imagine
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:../minimax-h3
-      '@hypit/nano-banana':
+      '@arckhe-hypit/nano-banana':
         specifier: workspace:*
         version: link:../nano-banana
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
 
   packages/provider-hiapi:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:../gpt-image
-      '@hypit/grok-imagine':
+      '@arckhe-hypit/grok-imagine':
         specifier: workspace:*
         version: link:../grok-imagine
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:../minimax-h3
-      '@hypit/nano-banana':
+      '@arckhe-hypit/nano-banana':
         specifier: workspace:*
         version: link:../nano-banana
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
-      '@hypit/seedream':
+      '@arckhe-hypit/seedream':
         specifier: workspace:*
         version: link:../seedream
 
   packages/provider-html-local:
     dependencies:
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
       '@puppeteer/browsers':
@@ -1908,37 +1908,37 @@ importers:
       '@fontsource-variable/inter':
         specifier: 5.3.0
         version: 5.3.0
-      '@hypit/caption-fine':
+      '@arckhe-hypit/caption-fine':
         specifier: workspace:*
         version: link:../caption-fine
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:*
         version: link:../composition
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:*
         version: link:../timeline
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:*
         version: link:../visual-track
       sharp:
@@ -1947,53 +1947,53 @@ importers:
 
   packages/provider-hypihub:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
     devDependencies:
-      '@hypit/elevenlabs-speech':
+      '@arckhe-hypit/elevenlabs-speech':
         specifier: workspace:*
         version: link:../elevenlabs-speech
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/fishaudio-speech':
+      '@arckhe-hypit/fishaudio-speech':
         specifier: workspace:*
         version: link:../fishaudio-speech
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:../gpt-image
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/mimo-speech':
+      '@arckhe-hypit/mimo-speech':
         specifier: workspace:*
         version: link:../mimo-speech
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
-      '@hypit/volcengine-matting':
+      '@arckhe-hypit/volcengine-matting':
         specifier: workspace:*
         version: link:../volcengine-matting
-      '@hypit/whisperx':
+      '@arckhe-hypit/whisperx':
         specifier: workspace:*
         version: link:../whisperx
       typescript:
@@ -2002,183 +2002,183 @@ importers:
 
   packages/provider-image-opencv-local:
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/image-operations':
+      '@arckhe-hypit/image-operations':
         specifier: workspace:*
         version: link:../image-operations
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/provider-monid:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:../minimax-h3
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
-      '@hypit/wan':
+      '@arckhe-hypit/wan':
         specifier: workspace:*
         version: link:../wan
 
   packages/provider-pollo:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:*
         version: link:../gpt-image
-      '@hypit/grok-imagine':
+      '@arckhe-hypit/grok-imagine':
         specifier: workspace:*
         version: link:../grok-imagine
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:../minimax-h3
-      '@hypit/nano-banana':
+      '@arckhe-hypit/nano-banana':
         specifier: workspace:*
         version: link:../nano-banana
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
 
   packages/provider-tokendance:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:*
         version: link:../minimax-h3
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:*
         version: link:../seedance
-      '@hypit/seedream':
+      '@arckhe-hypit/seedream':
         specifier: workspace:*
         version: link:../seedream
 
   packages/provider-whisperx-local:
     dependencies:
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
     devDependencies:
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:*
         version: link:../runtime-local
-      '@hypit/whisperx':
+      '@arckhe-hypit/whisperx':
         specifier: workspace:*
         version: link:../whisperx
 
   packages/ranking:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
       typescript:
@@ -2187,87 +2187,87 @@ importers:
 
   packages/recipe:
     dependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
     devDependencies:
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
 
   packages/region-evidence:
     dependencies:
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
 
   packages/result:
     dependencies:
-      '@hypit/atomic-file':
+      '@arckhe-hypit/atomic-file':
         specifier: workspace:*
         version: link:../atomic-file
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/run:
     dependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/facet':
+      '@arckhe-hypit/facet':
         specifier: workspace:*
         version: link:../facet
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
 
   packages/runtime:
     dependencies:
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
@@ -2277,96 +2277,96 @@ importers:
         specifier: 3.2.1
         version: 3.2.1
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/credential-store-env':
+      '@arckhe-hypit/credential-store-env':
         specifier: workspace:*
         version: link:../credential-store-env
-      '@hypit/endpoint':
+      '@arckhe-hypit/endpoint':
         specifier: workspace:*
         version: link:../endpoint
-      '@hypit/executor':
+      '@arckhe-hypit/executor':
         specifier: workspace:*
         version: link:../executor
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/loader':
+      '@arckhe-hypit/loader':
         specifier: workspace:*
         version: link:../loader
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/project':
+      '@arckhe-hypit/project':
         specifier: workspace:*
         version: link:../project
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/result':
+      '@arckhe-hypit/result':
         specifier: workspace:*
         version: link:../result
-      '@hypit/runtime':
+      '@arckhe-hypit/runtime':
         specifier: workspace:*
         version: link:../runtime
-      '@hypit/workspace':
+      '@arckhe-hypit/workspace':
         specifier: workspace:*
         version: link:../workspace
 
   packages/script:
     dependencies:
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:^0.1.0
         version: link:../caption
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/narrative-caption':
+      '@arckhe-hypit/narrative-caption':
         specifier: workspace:^0.1.0
         version: link:../narrative-caption
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:^0.1.0
         version: link:../narrative-temporal
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/speech-estimate':
+      '@arckhe-hypit/speech-estimate':
         specifier: workspace:*
         version: link:../speech-estimate
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/seedance:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
       typescript:
@@ -2375,68 +2375,68 @@ importers:
 
   packages/seedance-kits:
     devDependencies:
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/seedream:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/source:
     dependencies:
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/spatial:
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
 
@@ -2446,99 +2446,99 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/speech-evidence:
     dependencies:
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:*
         version: link:../timeline
 
   packages/studio:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/media-local':
+      '@arckhe-hypit/media-local':
         specifier: workspace:^0.2.0
         version: link:../media-local
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:^0.2.0
         version: link:../media-operations
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:^0.1.1
         version: link:../studio-companion
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
       vite:
         specifier: 8.2.2
         version: 8.2.2(@types/node@24.10.1)(esbuild@0.27.7)(tsx@4.21.0)
     devDependencies:
-      '@hypit/audio-track':
+      '@arckhe-hypit/audio-track':
         specifier: workspace:*
         version: link:../audio-track
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:*
         version: link:../caption
-      '@hypit/cli':
+      '@arckhe-hypit/cli':
         specifier: workspace:*
         version: link:../cli
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/result':
+      '@arckhe-hypit/result':
         specifier: workspace:*
         version: link:../result
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
-      '@hypit/video':
+      '@arckhe-hypit/video':
         specifier: workspace:*
         version: link:../video
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:*
         version: link:../visual-track
       sharp:
@@ -2547,369 +2547,369 @@ importers:
 
   packages/studio-companion:
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
 
   packages/temporal:
     dependencies:
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:^0.1.1
         version: link:../studio-companion
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/text:
     dependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
 
   packages/text-fine:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/compiler':
+      '@arckhe-hypit/compiler':
         specifier: workspace:*
         version: link:../compiler
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:*
         version: link:../html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/timeline:
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/timeline-author:
     dependencies:
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/admission':
+      '@arckhe-hypit/admission':
         specifier: workspace:*
         version: link:../admission
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/kernel':
+      '@arckhe-hypit/kernel':
         specifier: workspace:*
         version: link:../kernel
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:*
         version: link:../script
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/video:
     dependencies:
-      '@hypit/audio-track':
+      '@arckhe-hypit/audio-track':
         specifier: workspace:^0.2.0
         version: link:../audio-track
-      '@hypit/caption':
+      '@arckhe-hypit/caption':
         specifier: workspace:^0.1.0
         version: link:../caption
-      '@hypit/caption-fine':
+      '@arckhe-hypit/caption-fine':
         specifier: workspace:^0.2.0
         version: link:../caption-fine
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/credential-store-env':
+      '@arckhe-hypit/credential-store-env':
         specifier: workspace:^0.1.1
         version: link:../credential-store-env
-      '@hypit/credential-store-local':
+      '@arckhe-hypit/credential-store-local':
         specifier: workspace:^0.1.1
         version: link:../credential-store-local
-      '@hypit/elevenlabs-speech':
+      '@arckhe-hypit/elevenlabs-speech':
         specifier: workspace:^0.2.0
         version: link:../elevenlabs-speech
-      '@hypit/film':
+      '@arckhe-hypit/film':
         specifier: workspace:^0.2.0
         version: link:../film
-      '@hypit/fishaudio-speech':
+      '@arckhe-hypit/fishaudio-speech':
         specifier: workspace:^0.2.0
         version: link:../fishaudio-speech
-      '@hypit/fontsource':
+      '@arckhe-hypit/fontsource':
         specifier: workspace:^0.2.0
         version: link:../fontsource
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
-      '@hypit/gpt-image':
+      '@arckhe-hypit/gpt-image':
         specifier: workspace:^0.2.0
         version: link:../gpt-image
-      '@hypit/gpt-image-kits':
+      '@arckhe-hypit/gpt-image-kits':
         specifier: workspace:^0.1.1
         version: link:../gpt-image-kits
-      '@hypit/grok-imagine':
+      '@arckhe-hypit/grok-imagine':
         specifier: workspace:^0.2.0
         version: link:../grok-imagine
-      '@hypit/html-document':
+      '@arckhe-hypit/html-document':
         specifier: workspace:^0.1.0
         version: link:../html-document
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:^0.1.0
         version: link:../html-program
-      '@hypit/html-video':
+      '@arckhe-hypit/html-video':
         specifier: workspace:^0.2.0
         version: link:../html-video
-      '@hypit/image-operations':
+      '@arckhe-hypit/image-operations':
         specifier: workspace:^0.2.0
         version: link:../image-operations
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/media-operations':
+      '@arckhe-hypit/media-operations':
         specifier: workspace:^0.2.0
         version: link:../media-operations
-      '@hypit/mimo-speech':
+      '@arckhe-hypit/mimo-speech':
         specifier: workspace:^0.2.0
         version: link:../mimo-speech
-      '@hypit/minimax-h3':
+      '@arckhe-hypit/minimax-h3':
         specifier: workspace:^0.2.0
         version: link:../minimax-h3
-      '@hypit/nano-banana':
+      '@arckhe-hypit/nano-banana':
         specifier: workspace:^0.2.0
         version: link:../nano-banana
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/narrative-caption':
+      '@arckhe-hypit/narrative-caption':
         specifier: workspace:^0.1.0
         version: link:../narrative-caption
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:^0.1.0
         version: link:../narrative-temporal
-      '@hypit/pixverse':
+      '@arckhe-hypit/pixverse':
         specifier: workspace:^0.2.0
         version: link:../pixverse
-      '@hypit/provider-html-local':
+      '@arckhe-hypit/provider-html-local':
         specifier: workspace:^0.2.0
         version: link:../provider-html-local
-      '@hypit/provider-hypihub':
+      '@arckhe-hypit/provider-hypihub':
         specifier: workspace:^0.2.0
         version: link:../provider-hypihub
-      '@hypit/provider-image-opencv-local':
+      '@arckhe-hypit/provider-image-opencv-local':
         specifier: workspace:^0.2.0
         version: link:../provider-image-opencv-local
-      '@hypit/provider-whisperx-local':
+      '@arckhe-hypit/provider-whisperx-local':
         specifier: workspace:^0.2.0
         version: link:../provider-whisperx-local
-      '@hypit/region-evidence':
+      '@arckhe-hypit/region-evidence':
         specifier: workspace:^0.1.0
         version: link:../region-evidence
-      '@hypit/runtime-local':
+      '@arckhe-hypit/runtime-local':
         specifier: workspace:^0.1.1
         version: link:../runtime-local
-      '@hypit/script':
+      '@arckhe-hypit/script':
         specifier: workspace:^0.2.0
         version: link:../script
-      '@hypit/seedance':
+      '@arckhe-hypit/seedance':
         specifier: workspace:^0.2.0
         version: link:../seedance
-      '@hypit/seedance-kits':
+      '@arckhe-hypit/seedance-kits':
         specifier: workspace:^0.1.1
         version: link:../seedance-kits
-      '@hypit/seedream':
+      '@arckhe-hypit/seedream':
         specifier: workspace:^0.2.0
         version: link:../seedream
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/text-fine':
+      '@arckhe-hypit/text-fine':
         specifier: workspace:^0.2.0
         version: link:../text-fine
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
-      '@hypit/timeline-author':
+      '@arckhe-hypit/timeline-author':
         specifier: workspace:^0.2.0
         version: link:../timeline-author
-      '@hypit/visual-track':
+      '@arckhe-hypit/visual-track':
         specifier: workspace:^0.2.0
         version: link:../visual-track
-      '@hypit/volcengine-matting':
+      '@arckhe-hypit/volcengine-matting':
         specifier: workspace:^0.2.0
         version: link:../volcengine-matting
-      '@hypit/wan':
+      '@arckhe-hypit/wan':
         specifier: workspace:^0.2.0
         version: link:../wan
     devDependencies:
-      '@hypit/cli':
+      '@arckhe-hypit/cli':
         specifier: workspace:*
         version: link:../cli
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/loader':
+      '@arckhe-hypit/loader':
         specifier: workspace:*
         version: link:../loader
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
 
   packages/visual-track:
     dependencies:
-      '@hypit/composition':
+      '@arckhe-hypit/composition':
         specifier: workspace:^0.1.0
         version: link:../composition
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/spatial':
+      '@arckhe-hypit/spatial':
         specifier: workspace:^0.1.0
         version: link:../spatial
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:^0.1.0
         version: link:../timeline
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/html-program':
+      '@arckhe-hypit/html-program':
         specifier: workspace:*
         version: link:../html-program
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:*
         version: link:../narrative
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/recipe':
+      '@arckhe-hypit/recipe':
         specifier: workspace:*
         version: link:../recipe
-      '@hypit/studio-companion':
+      '@arckhe-hypit/studio-companion':
         specifier: workspace:*
         version: link:../studio-companion
       typescript:
@@ -2918,85 +2918,85 @@ importers:
 
   packages/volcengine-matting:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
 
   packages/wan:
     dependencies:
-      '@hypit/generation':
+      '@arckhe-hypit/generation':
         specifier: workspace:^0.1.0
         version: link:../generation
     devDependencies:
-      '@hypit/blob':
+      '@arckhe-hypit/blob':
         specifier: workspace:*
         version: link:../blob
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/text':
+      '@arckhe-hypit/text':
         specifier: workspace:*
         version: link:../text
 
   packages/whisperx:
     dependencies:
-      '@hypit/media':
+      '@arckhe-hypit/media':
         specifier: workspace:^0.1.0
         version: link:../media
-      '@hypit/media-local':
+      '@arckhe-hypit/media-local':
         specifier: workspace:^0.2.0
         version: link:../media-local
-      '@hypit/narrative':
+      '@arckhe-hypit/narrative':
         specifier: workspace:^0.1.0
         version: link:../narrative
-      '@hypit/narrative-speech-alignment':
+      '@arckhe-hypit/narrative-speech-alignment':
         specifier: workspace:^0.2.0
         version: link:../narrative-speech-alignment
-      '@hypit/narrative-temporal':
+      '@arckhe-hypit/narrative-temporal':
         specifier: workspace:^0.1.0
         version: link:../narrative-temporal
-      '@hypit/speech-evidence':
+      '@arckhe-hypit/speech-evidence':
         specifier: workspace:^0.1.0
         version: link:../speech-evidence
-      '@hypit/temporal':
+      '@arckhe-hypit/temporal':
         specifier: workspace:^0.1.0
         version: link:../temporal
     devDependencies:
-      '@hypit/author':
+      '@arckhe-hypit/author':
         specifier: workspace:*
         version: link:../author
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
-      '@hypit/markup':
+      '@arckhe-hypit/markup':
         specifier: workspace:*
         version: link:../markup
-      '@hypit/producer':
+      '@arckhe-hypit/producer':
         specifier: workspace:*
         version: link:../producer
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/timeline':
+      '@arckhe-hypit/timeline':
         specifier: workspace:*
         version: link:../timeline
       typescript:
@@ -3005,20 +3005,20 @@ importers:
 
   packages/workspace:
     dependencies:
-      '@hypit/protocol':
+      '@arckhe-hypit/protocol':
         specifier: workspace:*
         version: link:../protocol
-      '@hypit/source':
+      '@arckhe-hypit/source':
         specifier: workspace:*
         version: link:../source
 
   packages/yt-dlp:
     dependencies:
-      '@hypit/media-local':
+      '@arckhe-hypit/media-local':
         specifier: workspace:^0.2.0
         version: link:../media-local
     devDependencies:
-      '@hypit/hypit':
+      '@arckhe-hypit/hypit':
         specifier: workspace:*
         version: link:../..
 

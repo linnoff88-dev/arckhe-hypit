@@ -1,12 +1,12 @@
-import type { Timeline } from "@hypit/timeline";
-import type { ProducerPackage, ProducerHandlerContext } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { SynchronizedMedia } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, StoredValue } from "@hypit/hypit/protocol";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { Text } from "@hypit/hypit/text";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { ProducerPackage, ProducerHandlerContext } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { SynchronizedMedia } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { rankingProducers, rankingTypes } from "./manifest.js";
 import { appendColumnItem, appendColumnWindow, appendRankingItemSpec, appendRankingSound, appendTierBoardItem, appendTierBoardWindow, appendTopThreeItem, appendTriggeredRankingCandidate, assertColumnProgram, assertRankingSchedule, assertRankingSoundEventPlan, assertTierBoardProgram, assertTopThreeProgram, buildColumnProgram, buildColumnSchedule, buildColumnSoundEvents, buildTriggeredRankingSchedule, buildTierBoardProgram, buildTierBoardSchedule, buildTierBoardSoundEvents, buildTopThreeProgram, buildTopThreeSoundEvents, createColumnItemSet, createColumnWindowSet, createRankingItemSpecSet, createRankingSoundSet, createTierBoardItemSet, createTierBoardWindowSet, createTopThreeItemSet, createTriggeredRankingCandidateSet, materializeRankingTextItem } from "./schedule.js";

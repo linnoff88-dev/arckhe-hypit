@@ -1,4 +1,4 @@
-# `@hypit/grok-imagine`
+# `@arckhe-hypit/grok-imagine`
 
 Exact author/compute contracts and package-owned author Surfaces for Grok Imagine video generation.
 

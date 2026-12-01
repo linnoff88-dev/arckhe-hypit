@@ -1,4 +1,4 @@
-import type { BuildResultManifest } from "@hypit/result";
+import type { BuildResultManifest } from "@arckhe-hypit/result";
 
 import type { CliBuildSubmission, CliBuildView, CliRuntimeControl } from "./runtime-port.js";
 import { commandHint } from "./command-hint.js";

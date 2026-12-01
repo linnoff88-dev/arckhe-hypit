@@ -1,9 +1,9 @@
-# `@hypit/comment-sticker`
+# `@arckhe-hypit/comment-sticker`
 
 Install in the video project alongside Hypit:
 
 ```bash
-npm install @hypit/comment-sticker
+npm install @arckhe-hypit/comment-sticker
 ```
 
 The Track Surface accepts `timeline={program.timeline}`. Each Sticker consumes an already declared
@@ -19,7 +19,7 @@ The author surface keeps the three independent concerns visible:
 - a named absolute Window owns when an item exists.
 
 ```xml
-<import as="copy" from="@hypit/text@1"/>
+<import as="copy" from="@arckhe-hypit/text@1"/>
 
 <copy:Value id="comment-copy">This part finally made the idea click.</copy:Value>
 <copy:Value id="comment-author">@viewer</copy:Value>

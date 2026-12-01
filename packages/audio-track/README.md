@@ -1,4 +1,4 @@
-# `@hypit/audio-track`
+# `@arckhe-hypit/audio-track`
 
 Audio Track is the plain sound-placement package:
 
@@ -52,13 +52,13 @@ level automation—gain envelopes and audibility regions—and publish a normal 
 the base package and Core do not acquire a catalogue of sound roles or effects.
 
 Using synchronized media here does not make its picture visible. Author picture independently with
-[`@hypit/visual-track`](../visual-track/README.md).
+[`@arckhe-hypit/visual-track`](../visual-track/README.md).
 
 ## Distribution and Studio
 
 Audio Track is an independently versioned official Author Package. The official Hypit video
 Distribution installs it by an ordinary npm dependency, while Source selects it explicitly with
-`<import from="@hypit/audio-track@1" .../>`. The package owns its Clip/Track authoring model, runtime
+`<import from="@arckhe-hypit/audio-track@1" .../>`. The package owns its Clip/Track authoring model, runtime
 facet and specialized Studio companion in one activation and one release lifecycle.
 
 The terminal `Composition.AudioTrack` ABI remains owned by Composition rather than this package.

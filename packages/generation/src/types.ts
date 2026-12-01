@@ -1,4 +1,4 @@
-import type { BlobRef } from "@hypit/hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export type GeneratedImageSet = {
   readonly images: readonly BlobRef[];

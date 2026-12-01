@@ -1,5 +1,5 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 
 import { imageTransformProducers, imageTransformTypes } from "./manifest.js";
 

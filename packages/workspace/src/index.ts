@@ -3,8 +3,8 @@ import type {
   SourceAssetResolver,
   SourceResolver,
   ResolvedSource,
-} from "@hypit/source";
-import type { BlobRef } from "@hypit/protocol";
+} from "@arckhe-hypit/source";
+import type { BlobRef } from "@arckhe-hypit/protocol";
 
 /** Repeatably openable transfer bytes admitted by the selected Workspace. */
 export type BlobAttachment = {

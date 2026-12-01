@@ -1,4 +1,4 @@
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { sealContentFit } from "./geometry.js";
 import type { ContentFit } from "./types.js";

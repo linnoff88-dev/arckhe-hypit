@@ -1,8 +1,8 @@
 # Hypit ê¢â¬â fork ARCKHê
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -226,11 +226,11 @@ commands and the repository layout.
 <table>
   <tr>
     <td>Bug reports</td>
-    <td><a href="https://github.com/hypit-ai/hypit/issues/new?template=bug_report.yml">Open an issue</a></td>
+    <td><a href="https://github.com/hypit-ai/arckhe-hypit/issues/new?template=bug_report.yml">Open an issue</a></td>
   </tr>
   <tr>
     <td>Feature requests</td>
-    <td><a href="https://github.com/hypit-ai/hypit/issues/new?template=feature_request.yml">Open an issue</a></td>
+    <td><a href="https://github.com/hypit-ai/arckhe-hypit/issues/new?template=feature_request.yml">Open an issue</a></td>
   </tr>
   <tr>
     <td>Questions</td>
@@ -333,7 +333,7 @@ commands and the repository layout.
 
 ## Contributors
 
-<a href="https://github.com/hypit-ai/hypit/graphs/contributors">
+<a href="https://github.com/hypit-ai/arckhe-hypit/graphs/contributors">
   <img alt="Contributors" src="https://contrib.rocks/image?repo=hypit-ai/hypit">
 </a>
 
@@ -346,6 +346,6 @@ Partnership Community: [LINUX DO](https://linux.do/)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

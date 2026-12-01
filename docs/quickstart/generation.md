@@ -9,11 +9,11 @@ that flow into the timing and track stages downstream.
 Every component shown here must be imported by its package specifier before use:
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 ```
 
 ## media:Image
@@ -75,7 +75,7 @@ A reusable literal `Text` value. It is model-neutral and can feed Seedance, GPT 
 declared text port.
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
 
 <text:Value id="alice-direction">
   Locked medium close-up. Alice speaks directly to camera in a quiet daylight studio.
@@ -186,7 +186,7 @@ without changing the author graph.
 
 ## Seedance semantic Kits
 
-`@hypit/seedance-kits` contains seven data-only Text Templates. A Kit is not a model wrapper: use
+`@arckhe-hypit/seedance-kits` contains seven data-only Text Templates. A Kit is not a model wrapper: use
 generic `text:Render` to produce the prompt, then connect that Text and the real media references to
 the low-level Seedance Surface.
 
@@ -196,16 +196,16 @@ import. A production can instead author and import its own project Kit when the 
 not fit the work.
 
 Read the
-[`@hypit/seedance-kits` guide](https://github.com/hypit-ai/hypit/blob/main/packages/seedance-kits/README.md)
-and the [selected Kit source](https://github.com/hypit-ai/hypit/tree/main/packages/seedance-kits/kits)
+[`@arckhe-hypit/seedance-kits` guide](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/seedance-kits/README.md)
+and the [selected Kit source](https://github.com/hypit-ai/arckhe-hypit/tree/main/packages/seedance-kits/kits)
 before choosing one. A Kit is useful when its shot assumptions and wording serve the intended
 performance. You can also write prompt Text directly or author a project Kit. Choose the prompt
 language for the selected model, keeping dialogue in the language it should be spoken.
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="broll-kit" source="@hypit/seedance-kits/broll"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="broll-kit" source="@arckhe-hypit/seedance-kits/broll"/>
 
 <text:Value id="product-story">
   Show the product opening, the primary feature activating, and the finished result in one readable sequence.
@@ -253,9 +253,9 @@ Select framing, pacing, performance, reaction and gesture through an SVS Recipe.
 camera changes and performance in its authored action, in the exact order they should happen:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="interview-kit" source="@hypit/seedance-kits/street-interview"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="interview-kit" source="@arckhe-hypit/seedance-kits/street-interview"/>
 
 <text:Value id="interview-action">
   Begin with the shared view from @image3 while A asks the question.
@@ -291,9 +291,9 @@ Template, the project's Recipe and the per-take dialogue/action are assembled by
 module. The result enters Seedance through the same explicit `prompt` edge as any other generation.
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 
 <text:Value id="hook-action">
   Begin with urgent direct eye contact, then let the final admission land more quietly.
@@ -325,11 +325,11 @@ A two-take setup with estimated durations written as literals, explicit Text ass
 generation:
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
 <import as="recipes" source="./recipes.svs"/>
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 
 <media:Image id="presenter-clean" src="./assets/presenter-clean.png"/>
 <media:Image id="presenter-alt" src="./assets/presenter-alt.png"/>

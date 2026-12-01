@@ -1,6 +1,6 @@
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import type { ModuleManifest, ValueSchema } from "@hypit/hypit/protocol";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import type { ModuleManifest, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { imageComposeMarkupSurface } from "./compose-declaration.js";
 import { imageTransformOperationSchema } from "./operation-schema.js";

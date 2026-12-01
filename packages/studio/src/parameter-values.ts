@@ -1,6 +1,6 @@
-import type { CanonicalValue, ValueSchema } from "@hypit/hypit/protocol";
-import { formatRecipeValue } from "@hypit/hypit/recipe";
-import type { StudioInspectorField, StudioParameterControl, StudioParameterOption, StudioNumberPresentation } from "@hypit/studio-companion";
+import type { CanonicalValue, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { formatRecipeValue } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { StudioInspectorField, StudioParameterControl, StudioParameterOption, StudioNumberPresentation } from "@arckhe-hypit/studio-companion";
 
 export const parameterOption = (option: StudioParameterOption): Exclude<StudioParameterOption, string> =>
   typeof option === "string" ? { value: option, label: option } : option;

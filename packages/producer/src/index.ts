@@ -7,8 +7,8 @@ import type {
   StoredValue,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
-import type { Facet } from "@hypit/facet";
+} from "@arckhe-hypit/protocol";
+import type { Facet } from "@arckhe-hypit/facet";
 
 export type Awaitable<T> = T | Promise<T>;
 

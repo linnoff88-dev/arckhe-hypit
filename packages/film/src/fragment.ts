@@ -1,9 +1,9 @@
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import { compositionTypes } from "@hypit/composition";
-import type { Track } from "@hypit/composition";
-import { spatialTypes } from "@hypit/spatial";
-import { timelineTypes } from "@hypit/timeline";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { Track } from "@arckhe-hypit/composition";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import { filmProducers, filmTypes } from "./manifest.js";
 import type { FilmAssemblyFragmentOptions, FilmTrackInput } from "./types.js";

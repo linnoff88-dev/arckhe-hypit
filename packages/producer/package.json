@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/producer",
+  "name": "@arckhe-hypit/producer",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,7 +8,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/facet": "workspace:*",
-    "@hypit/protocol": "workspace:*"
+    "@arckhe-hypit/facet": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*"
   }
 }

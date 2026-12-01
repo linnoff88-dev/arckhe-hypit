@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { StudioPlacement } from "@hypit/studio-companion";
+import type { StudioPlacement } from "@arckhe-hypit/studio-companion";
 
 import { narrativeTemporalModuleRef } from "../src/manifest.js";
 import { narrativeStudioTemporalDeclarations } from "../src/studio.js";

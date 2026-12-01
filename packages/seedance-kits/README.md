@@ -1,4 +1,4 @@
-# `@hypit/seedance-kits`
+# `@arckhe-hypit/seedance-kits`
 
 Data-only authoring Kits for recurring Seedance semantics. They are `TextTemplate` source modules,
 not model wrappers, Providers or new execution nodes.
@@ -11,18 +11,18 @@ The official Hypit Distribution currently obtains this data package as a default
 is not copied into the root tarball and does not share the root package's release cadence.
 
 Import a selected public Source from the installed package, for example
-`@hypit/seedance-kits/speaker`. The package manager or active Distribution owns the installed
+`@arckhe-hypit/seedance-kits/speaker`. The package manager or active Distribution owns the installed
 version; Source Closure reads that Source and its relative dependencies without copying it into the
 video project or reaching through a physical `../../packages/...` path.
 
 Each Kit is rendered by the domain-neutral `text:Render` Surface. Its Text output then feeds one of
-the three low-level `@hypit/seedance` invocation modes. Reference media and duration remain
+the three low-level `@arckhe-hypit/seedance` invocation modes. Reference media and duration remain
 ordinary explicit graph edges:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="seedance" from="@hypit/seedance@1"/>
-<import as="broll-kit" source="@hypit/seedance-kits/broll"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="seedance" from="@arckhe-hypit/seedance@1"/>
+<import as="broll-kit" source="@arckhe-hypit/seedance-kits/broll"/>
 
 <text:Render id="broll-prompt" template={broll-kit.broll-v1} recipe={recipes.broll}>
   <text:Set name="story" text={copy.broll}/>
@@ -39,7 +39,7 @@ Speaker uses the same graph vocabulary. The Kit assumes `@image1` is the visible
 `@audio1` is the voice-timbre reference; it owns no media counting or generation wrapper:
 
 ```svml
-<import as="speaker-kit" source="@hypit/seedance-kits/speaker"/>
+<import as="speaker-kit" source="@arckhe-hypit/seedance-kits/speaker"/>
 
 <text:Render id="hook-prompt"
   template={speaker-kit.speaker-v1}
@@ -58,7 +58,7 @@ Speaker uses the same graph vocabulary. The Kit assumes `@image1` is the visible
 
 ## Choose a template
 
-Each import below has the prefix `@hypit/seedance-kits/`. The selected Source exports the listed
+Each import below has the prefix `@arckhe-hypit/seedance-kits/`. The selected Source exports the listed
 template id. Its linked `.svs` file owns the exact fixed wording, default choices and allowed values.
 
 | Import suffix / template | Intended relationship and media references | Text slots |
@@ -71,7 +71,7 @@ template id. Its linked `.svs` file owns the exact fixed wording, default choice
 | `motion-reference` / [`motion-reference-v1`](kits/motion-reference-v1.svs) | Image 1 supplies the subject; video 1 supplies body motion, gestures and pose dynamics. | Optional `direction` |
 | `camera-reference` / [`camera-reference-v1`](kits/camera-reference-v1.svs) | Image 1 supplies the subject; video 1 supplies camera framing, lens, movement and photographic rhythm. | Optional `direction` |
 
-For example, `source="@hypit/seedance-kits/call"` imported as `kit` exposes `kit.call-v1`.
+For example, `source="@arckhe-hypit/seedance-kits/call"` imported as `kit` exposes `kit.call-v1`.
 Text slots use `text:Set`; scalar Recipe choices use the selected template's named axes. Reading the
 template reveals what each choice actually asks the generator to do. Rendering the Text Output as a
 Run Target lets an author inspect the assembled prompt without generating media.
@@ -163,7 +163,7 @@ continuous shot for the whole montage” ask for different results.
 
 Every Seedance image/video Reference requires `person-reference="true|false"`: true if the supplied
 material contains a person, false otherwise. Audio must omit it. The
-[Seedance author package](https://www.npmjs.com/package/@hypit/seedance#visual-reference-metadata) explains `person-reference`
+[Seedance author package](https://www.npmjs.com/package/@arckhe-hypit/seedance#visual-reference-metadata) explains `person-reference`
 and its frame variants. The Kit supplies direction; the actual reference edges supply media and
 metadata. For movement-led work, a reference video can carry the motion while the text explains what
 to preserve and change.

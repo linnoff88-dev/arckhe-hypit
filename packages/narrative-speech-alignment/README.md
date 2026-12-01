@@ -1,4 +1,4 @@
-# `@hypit/narrative-speech-alignment`
+# `@arckhe-hypit/narrative-speech-alignment`
 
 Provider-neutral deterministic timing locator for one authored Segment on a normalized local temporal
 domain. The package does not
@@ -7,7 +7,7 @@ candidate paths. A runtime adapter preserves its raw provider artifact and suppl
 word, character, score and speech-activity evidence used here in exact 16 kHz sample coordinates.
 
 This is an independently versioned and packaged algorithm, not a root SDK facade and not a WhisperX
-implementation. The official Distribution obtains it through `@hypit/whisperx`'s ordinary npm
+implementation. The official Distribution obtains it through `@arckhe-hypit/whisperx`'s ordinary npm
 dependency; another package producing the same provider-neutral evidence may depend on it directly.
 The project package manager and lockfile own the selected physical version.
 
@@ -32,11 +32,11 @@ port. The package depends only on Narrative, Temporal and provider-neutral Evide
 contracts plus protocol utilities; it has no Media, Core, Driver, Provider, Artifact, queue or credential
 authority.
 
-Caption display is outside this package. `@hypit/narrative-caption` combines an independently owned
+Caption display is outside this package. `@arckhe-hypit/narrative-caption` combines an independently owned
 Caption document/binding with the resulting Narrative timing; it never asks this locator to infer
 display text or display-unit timing.
 
-The result is the `@hypit/narrative-temporal` `NarrativeAlignment`, not media and not a Timeline.
+The result is the `@arckhe-hypit/narrative-temporal` `NarrativeAlignment`, not media and not a Timeline.
 An explicit Narrative Projection from that package later combines one or more
 `NarrativeAlignment + LocalTemporalDomain + equal-length Window` relations for a chosen Timeline. Visual,
 audio and caption consumers then request absolute Instants or Windows through that declared relation;

@@ -4,12 +4,12 @@ import type {
   VisualTextFlow,
   VisualTextPaintLayer,
   VisualTextTypography,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   VisualFrameTreatment,
   MediaLayerSet,
-} from "@hypit/visual-track";
-import type { SpatialFrame } from "@hypit/spatial";
+} from "@arckhe-hypit/visual-track";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 export type DepthStackVisibility = {
   readonly previous: number;

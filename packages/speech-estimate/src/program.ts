@@ -1,4 +1,4 @@
-import type { Text } from "@hypit/hypit/text";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 import { dictionary as cmuPronouncingDictionary } from "cmu-pronouncing-dictionary";
 
 import type {

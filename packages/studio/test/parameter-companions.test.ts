@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { StudioPlacement, StudioItemDraft, StudioParameterCompanion } from "@hypit/studio-companion";
-import { studioContributionFromPackage, createStudioCompanionFacet } from "@hypit/studio-companion";
+import type { StudioPlacement, StudioItemDraft, StudioParameterCompanion } from "@arckhe-hypit/studio-companion";
+import { studioContributionFromPackage, createStudioCompanionFacet } from "@arckhe-hypit/studio-companion";
 import { composeParameterDeclarations, sourceBindingsForDraft, inspectorFieldsForBindings } from "../src/parameters.js";
 import { StudioCompanionRegistry } from "../src/studio-registry.js";
 import { parameterAuthorValue, serializeParameterValue } from "../src/parameter-values.js";

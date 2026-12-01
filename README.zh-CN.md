@@ -194,11 +194,11 @@ Agent 会检查环境，索要这条视频需要的凭据，生成素材并构�
 <table>
   <tr>
     <td>缺陷报告</td>
-    <td><a href="https://github.com/hypit-ai/hypit/issues/new?template=bug_report.yml">提交 issue</a></td>
+    <td><a href="https://github.com/hypit-ai/arckhe-hypit/issues/new?template=bug_report.yml">提交 issue</a></td>
   </tr>
   <tr>
     <td>功能请求</td>
-    <td><a href="https://github.com/hypit-ai/hypit/issues/new?template=feature_request.yml">提交 issue</a></td>
+    <td><a href="https://github.com/hypit-ai/arckhe-hypit/issues/new?template=feature_request.yml">提交 issue</a></td>
   </tr>
   <tr>
     <td>问题咨询</td>
@@ -305,7 +305,7 @@ Agent 会检查环境，索要这条视频需要的凭据，生成素材并构�
 
 ## 贡献者
 
-<a href="https://github.com/hypit-ai/hypit/graphs/contributors">
+<a href="https://github.com/hypit-ai/arckhe-hypit/graphs/contributors">
   <img alt="Contributors" src="https://contrib.rocks/image?repo=hypit-ai/hypit">
 </a>
 

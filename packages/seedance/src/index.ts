@@ -1,17 +1,17 @@
-import { sealGenerationPortTable } from "@hypit/generation";
+import { sealGenerationPortTable } from "@arckhe-hypit/generation";
 import type {
   GenerationPortTable,
   GenerationPortValue,
   GenerationRequest,
-} from "@hypit/generation";
-import { blobTypes } from "@hypit/hypit/blob";
-import type { ResourceId } from "@hypit/hypit/protocol";
-import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import type { ResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 import { validateSeedanceInputs } from "./validation.js";
 
-export const seedanceModuleRef = { name: "@hypit/seedance", version: "1" } as const;
+export const seedanceModuleRef = { name: "@arckhe-hypit/seedance", version: "1" } as const;
 export const seedanceModels = ["seedance-2", "seedance-2-fast", "seedance-2-mini", "seedance-2.5"] as const;
 export type SeedanceModel = typeof seedanceModels[number];
 

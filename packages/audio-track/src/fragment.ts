@@ -1,10 +1,10 @@
-import { timelineTypes } from "@hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import { mediaTypes } from "@hypit/media";
-import { temporalTypes } from "@hypit/temporal";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { audioTrackProducers, audioTrackTypes } from "./manifest.js";
 

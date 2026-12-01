@@ -1,4 +1,4 @@
-# `@hypit/kernel`
+# `@arckhe-hypit/kernel`
 
 The domain neutral graph compiler and build state machine.
 

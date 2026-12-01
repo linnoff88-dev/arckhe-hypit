@@ -8,8 +8,8 @@ import { promisify } from "node:util";
 import { chmod, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
-import { canonicalize } from "@hypit/protocol";
-import type { RuntimeEndpointAdapterImplementation } from "@hypit/runtime-local/extension";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { RuntimeEndpointAdapterImplementation } from "@arckhe-hypit/runtime-local/extension";
 import { hypitPackage } from "../src/activation.js";
 import { browserDownloadBaseUrl, browserDownloadUrl, browserExecutablePath, installHtmlBrowser, recommendedBrowserVersion, requireBrowserExecutable } from "../src/browser.js";
 

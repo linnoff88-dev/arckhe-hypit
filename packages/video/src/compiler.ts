@@ -1,17 +1,17 @@
-import type { CliCompilerOptions } from "@hypit/hypit/cli";
-import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@hypit/hypit/admission";
-import { ModulePackageRegistry, Compiler } from "@hypit/hypit/compiler";
-import { AuthorFrontendRegistry, installAuthorFrontendFacets } from "@hypit/hypit/author";
+import type { CliCompilerOptions } from "@arckhe-hypit/arckhe-hypit/cli";
+import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@arckhe-hypit/arckhe-hypit/admission";
+import { ModulePackageRegistry, Compiler } from "@arckhe-hypit/arckhe-hypit/compiler";
+import { AuthorFrontendRegistry, installAuthorFrontendFacets } from "@arckhe-hypit/arckhe-hypit/author";
 import {
   createMarkupAuthorFrontend,
   installMarkupSurfaceFacets,
   MarkupSurfaceRegistry,
-} from "@hypit/hypit/markup";
+} from "@arckhe-hypit/arckhe-hypit/markup";
 import {
   resolveNodePackageResourceSpecifier,
   resolveNodePackageSource,
-} from "@hypit/hypit/loader/node";
-import { NodeFilesystemWorkspace } from "@hypit/hypit/workspace/node";
+} from "@arckhe-hypit/arckhe-hypit/loader/node";
+import { NodeFilesystemWorkspace } from "@arckhe-hypit/arckhe-hypit/workspace/node";
 
 export function createVideoWorkspace(options: Pick<CliCompilerOptions,
   "workspaceRoot" | "assetRoots" | "packageRoot" | "distributionPackageRoot">) {

@@ -1,9 +1,9 @@
-import type { ModuleRef } from "@hypit/hypit/protocol";
-import type { GenerationWireMapping } from "@hypit/generation";
+import type { ModuleRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { GenerationWireMapping } from "@arckhe-hypit/generation";
 
-const SEEDANCE: ModuleRef = { name: "@hypit/seedance", version: "1" };
-const MINIMAX_H3: ModuleRef = { name: "@hypit/minimax-h3", version: "1" };
-const WAN: ModuleRef = { name: "@hypit/wan", version: "1" };
+const SEEDANCE: ModuleRef = { name: "@arckhe-hypit/seedance", version: "1" };
+const MINIMAX_H3: ModuleRef = { name: "@arckhe-hypit/minimax-h3", version: "1" };
+const WAN: ModuleRef = { name: "@arckhe-hypit/wan", version: "1" };
 
 /**
  * One mapping plus the Monid provider that relays the endpoint. Monid addresses an endpoint by

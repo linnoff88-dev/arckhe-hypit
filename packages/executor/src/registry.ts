@@ -5,16 +5,16 @@ import type {
   EndpointScheduling,
   ImmediateEndpointHandler,
   AsyncEndpoint,
-} from "@hypit/endpoint";
+} from "@arckhe-hypit/endpoint";
 import type {
   ProducerRegistrar,
-} from "@hypit/producer";
+} from "@arckhe-hypit/producer";
 import type {
   CapabilityRef,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
-import { capacityUnits, verifyCredentialRef } from "@hypit/runtime";
+} from "@arckhe-hypit/protocol";
+import { capacityUnits, verifyCredentialRef } from "@arckhe-hypit/runtime";
 
 import type {
   ProducerHandler,

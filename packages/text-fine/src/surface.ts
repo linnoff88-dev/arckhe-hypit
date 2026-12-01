@@ -1,7 +1,7 @@
-import { timelineTypes } from "@hypit/timeline";
-import { resolveTemporalContext } from "@hypit/temporal/markup";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
 
-import { compositionTypes } from "@hypit/composition";
+import { compositionTypes } from "@arckhe-hypit/composition";
 import type {
   VisualColorPaint,
   VisualStyleDeclaration,
@@ -10,22 +10,22 @@ import type {
   VisualTextRunStyle,
   VisualTextSequenceAnimation,
   VisualTextTypography,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import {
   assertFontArtifactRef,
   assertFontStackRef,
   mediaTypes,
-} from "@hypit/media";
-import type { FontArtifactRef, FontStackRef } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation, GraphFragment } from "@hypit/hypit/author";
-import { recipeType } from "@hypit/hypit/recipe";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { textTypes } from "@hypit/hypit/text";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/hypit/markup";
-import { temporalTypes } from "@hypit/temporal";
-import { resolveTemporalWindowReference } from "@hypit/temporal/markup";
+} from "@arckhe-hypit/media";
+import type { FontArtifactRef, FontStackRef } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation, GraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { resolveTemporalWindowReference } from "@arckhe-hypit/temporal/markup";
 
 import { fineTextWindowAttributeVocabulary, textFineProducers, textFineTypes } from "./manifest.js";
 import {

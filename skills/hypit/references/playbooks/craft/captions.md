@@ -207,7 +207,7 @@ overrides, Segment-wide selections, word attributes and hiding selected captions
 
 ## Reuse Fine or author a new family
 
-UGC, podcast and interview work can use `@hypit/caption-fine`. Fine supports exact fonts,
+UGC, podcast and interview work can use `@arckhe-hypit/caption-fine`. Fine supports exact fonts,
 placement and anchors, wrapping, Cue boxes, active-word treatment, lead/tail and motion through
 explicit Style Recipes. Role overrides can distinguish podcast hosts; a tracked head can supply a
 moving placement point without changing the verbal pipeline.
@@ -221,7 +221,7 @@ moving placement point without changing the verbal pipeline.
 ```
 
 This excerpt assumes the imported Surfaces, fonts and Styles already declared in the Source.
-Use the owning package README and `hypit vocabulary @hypit/caption-fine` for current Recipe fields.
+Use the owning package README and `hypit vocabulary @arckhe-hypit/caption-fine` for current Recipe fields.
 Keep one coherent interpretation of the Script across speakers and styles; different colors do not
 require unrelated transcripts or separately invented timing.
 

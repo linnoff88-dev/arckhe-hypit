@@ -1,7 +1,7 @@
-import { createAdmissionPackageFacet } from "@hypit/admission";
-import { createProducerPackageFacet } from "@hypit/producer";
-import { createAuthorFrontendFacet } from "@hypit/author";
-import { createMarkupSurfaceFacet } from "@hypit/markup";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/producer";
+import { createAuthorFrontendFacet } from "@arckhe-hypit/author";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/markup";
 
 import {
   decodeTextRenderSurface,

@@ -1,12 +1,12 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { plannedNeedInputs } from "@hypit/hypit/producer";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import { synchronizedMediaSampleFrames, verifySynchronizedMedia } from "@hypit/media";
-import type { SynchronizedMedia } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import { assertLocalTemporalDomain } from "@hypit/temporal";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { plannedNeedInputs } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import { synchronizedMediaSampleFrames, verifySynchronizedMedia } from "@arckhe-hypit/media";
+import type { SynchronizedMedia } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertLocalTemporalDomain } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import {
   assertAlignedTranscriptEvidenceIdentity,

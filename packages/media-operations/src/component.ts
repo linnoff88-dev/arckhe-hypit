@@ -1,17 +1,17 @@
-import { mediaFrameRangeSamples, verifyMediaFrameRange } from "@hypit/media";
-import { mediaComponent } from "@hypit/media";
-import { plannedNeedInputs } from "@hypit/hypit/producer";
-import type { ProducerPackage, PlannedNeedFacet } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { verifyMediaInspection, verifyMediaStreamSelection, verifyMuxedMedia, verifyTimelineVisual, verifySynchronizedMedia, verifyTimelineAudio } from "@hypit/media";
-import type { MediaInspection, MediaStreamSelection, MuxedMedia, TimelineVisual, TimelineAudio } from "@hypit/media";
-import { assertClockIdentity } from "@hypit/timeline";
-import type { Clock, Timeline } from "@hypit/timeline";
-import { durationInFrames } from "@hypit/temporal";
-import type { TemporalDuration } from "@hypit/temporal";
-import type { Composition } from "@hypit/composition";
-import type { BlobRef, CanonicalValue, CapabilityRef, ProducerRef, StoredValue } from "@hypit/hypit/protocol";
-import { canonicalize } from "@hypit/hypit/protocol";
+import { mediaFrameRangeSamples, verifyMediaFrameRange } from "@arckhe-hypit/media";
+import { mediaComponent } from "@arckhe-hypit/media";
+import { plannedNeedInputs } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { ProducerPackage, PlannedNeedFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { verifyMediaInspection, verifyMediaStreamSelection, verifyMuxedMedia, verifyTimelineVisual, verifySynchronizedMedia, verifyTimelineAudio } from "@arckhe-hypit/media";
+import type { MediaInspection, MediaStreamSelection, MuxedMedia, TimelineVisual, TimelineAudio } from "@arckhe-hypit/media";
+import { assertClockIdentity } from "@arckhe-hypit/timeline";
+import type { Clock, Timeline } from "@arckhe-hypit/timeline";
+import { durationInFrames } from "@arckhe-hypit/temporal";
+import type { TemporalDuration } from "@arckhe-hypit/temporal";
+import type { Composition } from "@arckhe-hypit/composition";
+import type { BlobRef, CanonicalValue, CapabilityRef, ProducerRef, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import {
   compileAudioProgramPlan,

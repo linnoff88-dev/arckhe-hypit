@@ -1,11 +1,11 @@
-import { timelineTypes } from "@hypit/timeline";
-import { mediaTypes } from "@hypit/media";
-import { blobTypes } from "@hypit/hypit/blob";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { htmlProgramProducers } from "@hypit/html-program";
-import { mediaOperationsProducers } from "@hypit/media-operations";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { htmlProgramProducers } from "@arckhe-hypit/html-program";
+import { mediaOperationsProducers } from "@arckhe-hypit/media-operations";
 
 const input = (name: string) => ({ kind: "fragment-input" as const, name });
 const operation = (id: string) => ({ kind: "fragment-operation" as const, operation: id });

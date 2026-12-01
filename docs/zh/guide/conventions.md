@@ -3,14 +3,14 @@ title: 代码规范
 description: 命名、模块边界、TypeScript 配置与 wire 数据。
 ---
 
-这些规范面向 Hypit 仓库内的工作。项目扩展使用所有者自己的 scope 和公开的 `@hypit/hypit/*` SDK 子路径，见 [包与扩展](./packages.md)。
+这些规范面向 Hypit 仓库内的工作。项目扩展使用所有者自己的 scope 和公开的 `@arckhe-hypit/arckhe-hypit/*` SDK 子路径，见 [包与扩展](./packages.md)。
 
 ## 命名
 
 | 项目 | 约定 | 示例 |
 |---|---|---|
 | 包目录 | kebab-case | `packages/narrative-speech-alignment/` |
-| 包名 | `@hypit/` scope | `@hypit/narrative-speech-alignment` |
+| 包名 | `@arckhe-hypit/` scope | `@arckhe-hypit/narrative-speech-alignment` |
 | Provider 包 | `provider-` 前缀 | `@studio/provider-images` |
 | TypeScript 文件 | kebab-case | `align.ts` |
 | 导出类型 | PascalCase | `SpeechAlignment` |
@@ -20,7 +20,7 @@ description: 命名、模块边界、TypeScript 配置与 wire 数据。
 
 - 包通过 `package.json` 的 exports 声明公开入口；`src/index.ts` 是常见的工作区入口。
 - 内部模块使用显式的 `.js` 扩展名（NodeNext 解析）。
-- 跨包导入使用 `@hypit/*`，绝不跨包边界使用相对路径。
+- 跨包导入使用 `@arckhe-hypit/*`，绝不跨包边界使用相对路径。
 - 禁止生产依赖形成循环。
 
 ## TypeScript 配置
@@ -45,7 +45,7 @@ description: 命名、模块边界、TypeScript 配置与 wire 数据。
 - 项目自有的 Module 与 Frontend 身份统一使用逻辑版本字面量 `1`。
 - 包版本通过 npm 或 pnpm 选择物理发行，与逻辑 Module 和 Frontend 接口版本分别表达。
 - 包管理器和 lockfile 负责固定安装版本及其依赖。
-- wire 类型定义在 `@hypit/protocol` 中，且不可变。
+- wire 类型定义在 `@arckhe-hypit/protocol` 中，且不可变。
 - Nominal Type 由 Module 拥有，不在中心化的联合类型中注册。
 - 类型 schema 使用与 JSON 兼容的结构，而不是 TypeScript 接口。
 

@@ -1,4 +1,4 @@
-import type { ResolvedSource } from "@hypit/source";
+import type { ResolvedSource } from "@arckhe-hypit/source";
 
 import type {
   RunDocument,

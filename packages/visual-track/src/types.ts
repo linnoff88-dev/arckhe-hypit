@@ -1,13 +1,13 @@
-import type { FrameSpan, VisualEasing, VisualSourceTimeMap, VisualSourceTimeRational } from "@hypit/composition";
-import type { CompositableSurfaceRef, MediaRational } from "@hypit/media";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import type { FrameSpan, VisualEasing, VisualSourceTimeMap, VisualSourceTimeRational } from "@arckhe-hypit/composition";
+import type { CompositableSurfaceRef, MediaRational } from "@arckhe-hypit/media";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   ContentFit,
   IntrinsicExtent,
   SpatialFrame,
   SpatialMap2D,
   SpatialPath,
-} from "@hypit/spatial";
+} from "@arckhe-hypit/spatial";
 
 /** Intrinsic visual truth resolved before Media authoring; never a Provider or lineage envelope. */
 export type MediaVisualSource =

@@ -1,4 +1,4 @@
-import { sealTimeline, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { videoContractManifests } from "../../../test/support/video-domain.js";
@@ -6,12 +6,12 @@ import { fixtureResource } from "../../../test/fixture-resource.js";
 import { narrativeProjectionFixture, timelineFixture } from "../../../test/timeline-fixture.js";
 import { projectMomentInstantFixture, projectSegmentWindow, projectSelectionWindow } from "../../../test/temporal-fixture.js";
 
-import { createResolvedClosure } from "@hypit/kernel";
-import type { FontArtifactRef, SynchronizedMedia } from "@hypit/media";
-import { mediaTypes } from "@hypit/media";
-import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import { sealCanvas, sealSpatialFrame } from "@hypit/spatial";
-import type { Recipe } from "@hypit/recipe";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
+import type { FontArtifactRef, SynchronizedMedia } from "@arckhe-hypit/media";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import { sealCanvas, sealSpatialFrame } from "@arckhe-hypit/spatial";
+import type { Recipe } from "@arckhe-hypit/recipe";
 
 import {
   appendColumnItem,
@@ -64,7 +64,7 @@ import {
   tierBoardGeometry,
   tierCell,
   tierStageGeometry,
-} from "@hypit/ranking";
+} from "@arckhe-hypit/ranking";
 import type {
   ColumnItemSpec,
   ColumnSchedule,
@@ -76,18 +76,18 @@ import type {
   TierBoardSchedule,
   TierBoardItemSpec,
   TopThreeItemSpec,
-} from "@hypit/ranking";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/recipe";
-import { sealText, textManifest, textTypes } from "@hypit/text";
-import { temporalTypes } from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
+} from "@arckhe-hypit/ranking";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/recipe";
+import { sealText, textManifest, textTypes } from "@arckhe-hypit/text";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
 import type {
   StructuredElement,
   StructuredNode,
   SurfaceResolvedReference,
   MarkupAttributeValue,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 const space = sealTimeline({ id: "test-space", frameCount: 240, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -591,7 +591,7 @@ test("all three author Surfaces preserve absolute temporal, spatial, font, image
     assert.ok(fragment.exports.some((output) => output.name === "visual"));
     assert.ok(fragment.inputs.some((input) => input.name === "frame"));
     assert.equal(result.fragments.some((fragment) => fragment.operations.some((operation) =>
-      operation.producer.module.name === "@hypit/narrative-temporal")), false);
+      operation.producer.module.name === "@arckhe-hypit/narrative-temporal")), false);
   }
   const programTier = await decodeTierBoardSurface({
     sourceName: "ranking.svml", element: cases[0][1],
@@ -601,9 +601,9 @@ test("all three author Surfaces preserve absolute temporal, spatial, font, image
   const tierFragment = programTier.fragments.find((candidate) => candidate.exports.some((output) => output.name === "visual"))!;
   assert.equal(tierFragment.inputs.find((input) => input.name === "outer")?.type.name, "TemporalWindow");
   assert.equal(programTier.fragments.some((fragment) => fragment.operations.some((operation) =>
-    operation.producer.module.name === "@hypit/temporal")), false);
+    operation.producer.module.name === "@arckhe-hypit/temporal")), false);
   assert.equal(programTier.fragments.some((fragment) => fragment.operations.some((operation) =>
-    operation.producer.module.name === "@hypit/narrative-temporal")), false);
+    operation.producer.module.name === "@arckhe-hypit/narrative-temporal")), false);
   const column = await decodeColumnSurface({
     sourceName: "ranking.svml", element: cases[1][1],
     resolveReference: (path) => references.get(path),

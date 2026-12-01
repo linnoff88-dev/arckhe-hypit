@@ -1,7 +1,7 @@
-import type { Compiler } from "@hypit/compiler";
-import type { LoadedPackage, LogicalPackageAddress, PackageContribution } from "@hypit/loader";
-import type { BuildResultRepository } from "@hypit/result";
-import type { Workspace } from "@hypit/workspace";
+import type { Compiler } from "@arckhe-hypit/compiler";
+import type { LoadedPackage, LogicalPackageAddress, PackageContribution } from "@arckhe-hypit/loader";
+import type { BuildResultRepository } from "@arckhe-hypit/result";
+import type { Workspace } from "@arckhe-hypit/workspace";
 import type { CliDiagnostic, CliResultRepositoryLocation, CliRuntimeHost } from "./runtime-port.js";
 
 export type CliCompilerOptions = {

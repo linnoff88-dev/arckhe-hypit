@@ -1,4 +1,4 @@
-import type { ModuleManifest, TypeRef } from "@hypit/hypit/protocol";
+import type { ModuleManifest, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   narrativeSegmentRefSchema,
   narrativeSchema,
@@ -6,7 +6,7 @@ import {
   narrativeSelectionSchema,
 } from "./schema.js";
 
-export const narrativeModuleRef = { name: "@hypit/narrative", version: "1" } as const;
+export const narrativeModuleRef = { name: "@arckhe-hypit/narrative", version: "1" } as const;
 export const narrativeTypes = {
   narrative: { module: narrativeModuleRef, name: "Narrative" },
   segmentRef: { module: narrativeModuleRef, name: "NarrativeSegmentRef" },

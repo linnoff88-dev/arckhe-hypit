@@ -1,6 +1,6 @@
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { compositionTypes } from "@hypit/composition";
-import { timelineTypes } from "@hypit/timeline";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 import { htmlDocumentProducers, htmlDocumentTypes } from "./manifest.js";
 
 export const htmlDocumentFragment = sealGraphFragment({

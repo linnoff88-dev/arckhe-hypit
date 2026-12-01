@@ -11,7 +11,7 @@ that explains the shared production need.
 
 ## Before you start
 
-Pick up an [open issue](https://github.com/hypit-ai/hypit/issues) or open one describing what you
+Pick up an [open issue](https://github.com/hypit-ai/arckhe-hypit/issues) or open one describing what you
 want to work on. For anything that changes a protocol type, a package boundary or a Provider
 contract, describe the approach in the issue first.
 
@@ -66,11 +66,11 @@ for the exact import mapping, dependency update and verification steps. Projects
 older checkout should first use the [0.3 project migration](migrations/0.3.md).
 
 Video-domain SDKs are independently installed packages. Component code using a former root subpath,
-such as `@hypit/hypit/composition`, must import from `@hypit/composition` and declare that package
+such as `@arckhe-hypit/arckhe-hypit/composition`, must import from `@arckhe-hypit/composition` and declare that package
 in its own `dependencies`. The same applies to Timeline, Temporal, Spatial, Media, Narrative,
 Caption, Generation, HTML Program, evidence and projection packages. Import the subpath exported by
-the owning package when using an API such as `@hypit/temporal/markup` or `@hypit/temporal/studio`.
-Generic host APIs remain under `@hypit/hypit/*`. Logical SVML module references retain their `@1`
+the owning package when using an API such as `@arckhe-hypit/temporal/markup` or `@arckhe-hypit/temporal/studio`.
+Generic host APIs remain under `@arckhe-hypit/arckhe-hypit/*`. Logical SVML module references retain their `@1`
 identities; this change concerns npm ownership and TypeScript imports.
 
 The root release is `0.3.1`, but this SDK import migration is not source-compatible with `0.3.0`.
@@ -110,9 +110,9 @@ For manual publication or an independent-package update, open **Actions → Publ
 on `main` and enter the successful **CI run ID**. Leave **Publish** unchecked to download and inspect
 the candidate without npm writes; check it to publish. The run ID selects the tested files even if
 main has since advanced. The **packages** input selects exact space-separated names, such as
-`@hypit/studio`; empty selects the complete candidate. This does not require a new root version when
+`@arckhe-hypit/studio`; empty selects the complete candidate. This does not require a new root version when
 the existing root dependency ranges remain valid. Locally the equivalent selection is
-`node scripts/publish-release-candidate.mjs dist/release/release-plan.json --package=@hypit/studio`.
+`node scripts/publish-release-candidate.mjs dist/release/release-plan.json --package=@arckhe-hypit/studio`.
 
 If publication or attachment fails, rerun publication with the same candidate, not CI. Matching
 immutable npm versions are skipped; existing Release attachments are retained. A publishing-tool
@@ -136,8 +136,8 @@ candidate, sign in with `npm login`, then publish and bind that new package:
 
 ```sh
 gh run download <ci-run-id> --name npm-package --dir <candidate-directory>
-node scripts/publish-release-candidate.mjs <candidate-directory>/release-plan.json --package=@hypit/new-package
-npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishers.mjs <candidate-directory>/release-plan.json --package=@hypit/new-package
+node scripts/publish-release-candidate.mjs <candidate-directory>/release-plan.json --package=@arckhe-hypit/new-package
+npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishers.mjs <candidate-directory>/release-plan.json --package=@arckhe-hypit/new-package
 ```
 
 The publication command selects only the named new package, not the root Distribution; existing

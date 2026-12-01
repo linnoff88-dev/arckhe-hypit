@@ -1,10 +1,10 @@
-import { assertOrderedBuildId } from "@hypit/protocol";
+import { assertOrderedBuildId } from "@arckhe-hypit/protocol";
 import type {
   BlobRef,
   BuildState,
   CanonicalValue,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 /** The one durable conclusion of a finished Build. Active execution belongs to Runtime. */
 export type BuildResultOutcome = "complete" | "failed" | "cancelled";

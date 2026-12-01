@@ -1,4 +1,4 @@
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   anchoredFrameProgramSchema,
   aspectFrameProgramSchema,
@@ -11,7 +11,7 @@ import {
   spatialPointSchema,
 } from "./schema.js";
 
-export const spatialModuleRef = { name: "@hypit/spatial", version: "1" } as const;
+export const spatialModuleRef = { name: "@arckhe-hypit/spatial", version: "1" } as const;
 export const spatialTypes = {
   canvas: { module: spatialModuleRef, name: "Canvas" },
   point: { module: spatialModuleRef, name: "SpatialPoint" },

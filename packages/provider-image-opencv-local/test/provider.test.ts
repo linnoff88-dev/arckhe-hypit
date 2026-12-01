@@ -3,17 +3,17 @@ import { spawnSync } from "node:child_process";
 import { join, resolve } from "node:path";
 import test from "node:test";
 
-import { blobTypes } from "@hypit/blob";
-import { EndpointRegistry, MemoryResourceStore } from "@hypit/executor";
-import { sealImageTransformProgram } from "@hypit/image-operations";
-import type { ImageTransformProgram } from "@hypit/image-operations";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { EndpointRegistry, MemoryResourceStore } from "@arckhe-hypit/executor";
+import { sealImageTransformProgram } from "@arckhe-hypit/image-operations";
+import type { ImageTransformProgram } from "@arckhe-hypit/image-operations";
 import {
   createLocalOpenCvImageProvider,
   localOpenCvImageProviderModuleRef,
-} from "@hypit/provider-image-opencv-local";
-import { canonicalize } from "@hypit/protocol";
-import type { BlobRef, Need } from "@hypit/protocol";
-import { imageOperationsCapabilities } from "@hypit/image-operations";
+} from "@arckhe-hypit/provider-image-opencv-local";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { BlobRef, Need } from "@arckhe-hypit/protocol";
+import { imageOperationsCapabilities } from "@arckhe-hypit/image-operations";
 
 import { resolveLocalOpenCvDeployment } from "../src/deployment.js";
 import { localOpenCvProgram } from "../src/program.js";

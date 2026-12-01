@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { credentialRef } from "@hypit/runtime";
-import { OsCredentialStore } from "@hypit/credential-store-local";
+import { credentialRef } from "@arckhe-hypit/runtime";
+import { OsCredentialStore } from "@arckhe-hypit/credential-store-local";
 
 function memoryStore(entries: Readonly<Record<string, string>> = {}) {
   const values = new Map(Object.entries(entries));

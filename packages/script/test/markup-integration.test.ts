@@ -1,13 +1,13 @@
-import { narrativeManifest } from "@hypit/narrative";
-import { captionManifest } from "@hypit/caption";
-import { narrativeCaptionManifest } from "@hypit/narrative-caption";
-import type { Narrative, NarrativeSegmentRef } from "@hypit/narrative";
-import { textManifest } from "@hypit/text";
+import { narrativeManifest } from "@arckhe-hypit/narrative";
+import { captionManifest } from "@arckhe-hypit/caption";
+import { narrativeCaptionManifest } from "@arckhe-hypit/narrative-caption";
+import type { Narrative, NarrativeSegmentRef } from "@arckhe-hypit/narrative";
+import { textManifest } from "@arckhe-hypit/text";
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { createResolvedClosure } from "@hypit/kernel";
-import type { ModuleManifest } from "@hypit/protocol";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
 import {
   decodeScriptSurface,
   narrativeType,
@@ -15,13 +15,13 @@ import {
   scriptMarkupSurfaces,
   scriptModuleRef,
   parseScript,
-} from "@hypit/script";
+} from "@arckhe-hypit/script";
 import {
   MarkupFrontendError,
   MarkupSurfaceRegistry,
   decodeMarkup,
   parseStructuredElement,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 function scriptContext() {
   const closure = createResolvedClosure([captionManifest, narrativeManifest, narrativeCaptionManifest, textManifest, scriptManifest]);
@@ -40,7 +40,7 @@ function scriptContext() {
 
 test("Script's raw boundary scanner respects escapes before comments and closing tags", async () => {
   const body = String.raw`<line>Show \<!-- and \</script> literally. \\<!-- </script> is a comment --> Done.</line>`;
-  const source = `<svml><import from="@hypit/script@1"/><script id="story">${body}</script></svml>`;
+  const source = `<svml><import from="@arckhe-hypit/script@1"/><script id="story">${body}</script></svml>`;
   const result = await decodeMarkup({ name: "escapes.svml", text: source }, scriptContext());
   const speech = result.records.find(record => record.id === "story.segment.line.speech")!;
   assert.deepEqual(speech.value, { kind: "inline", value: { value: parseScript("body", body).serializations.speech } });
@@ -51,7 +51,7 @@ test("Script teaches Markup <script> only through its imported Manifest", async 
     {
       name: "talk.svml",
       text: `<svml>
-        <import from="@hypit/script@1"/>
+        <import from="@arckhe-hypit/script@1"/>
 
         <script id="story">
           <opening>
@@ -111,7 +111,7 @@ test("a raw Surface cannot consume the Markup document close", async () => {
     decodeMarkup(
       {
         name: "swallowed.svml",
-        text: `<svml><import from="@hypit/script@1"/><script><opening>Hello.</opening></script></svml>`,
+        text: `<svml><import from="@arckhe-hypit/script@1"/><script><opening>Hello.</opening></script></svml>`,
       },
       { closure, registry, resolveModule: () => scriptModuleRef },
     ),
@@ -125,9 +125,9 @@ test("imports are frozen before body decoding", async () => {
       {
         name: "late.svml",
         text: `<svml>
-          <import from="@hypit/script@1"/>
+          <import from="@arckhe-hypit/script@1"/>
           <script><opening>Hello.</opening></script>
-          <import from="@hypit/script@1"/>
+          <import from="@arckhe-hypit/script@1"/>
         </svml>`,
       },
       scriptContext(),
@@ -229,7 +229,7 @@ test("a module can use Markup's generic structured parser without adding another
 test("a wordless Script publishes its Segment and an empty CaptionDocument", async () => {
   const result = await decodeMarkup({
     name: "wordless.svml",
-    text: '<svml><import from="@hypit/script@1"/><script id="story"><empty></empty></script></svml>',
+    text: '<svml><import from="@arckhe-hypit/script@1"/><script id="story"><empty></empty></script></svml>',
   }, scriptContext());
   const narrative = result.records.find((record) => record.id === "story")!;
   assert.equal(narrative.value.kind, "inline");

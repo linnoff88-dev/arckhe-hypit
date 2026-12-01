@@ -1,6 +1,6 @@
-import { assertFontStackRef } from "@hypit/media";
-import type { FontStackRef } from "@hypit/media";
-import type { Recipe } from "@hypit/hypit/recipe";
+import { assertFontStackRef } from "@arckhe-hypit/media";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import { sealCommentStickerStyle } from "./program.js";
 import type { CommentStickerStyle, CommentStickerTextStyle } from "./types.js";

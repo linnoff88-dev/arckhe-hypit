@@ -1,7 +1,7 @@
 import { videoContractManifests } from "../../../test/support/video-domain.js";
-import { narrativeTemporalDependency, narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { spatialTypes } from "@hypit/spatial";
+import { narrativeTemporalDependency, narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 import assert from "node:assert/strict";
 import test from "node:test";
 
@@ -12,24 +12,24 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   bindAuthorFragment,
   elaborateGraphFragment,
   mergeFragmentContributions,
   sealGraphFragment,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 import type {
   FragmentContribution,
   GraphFragment,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 import type {
   CompiledGraph,
   LinkedProgram,
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 const testModule = { name: "example.fragment-speech", version: "0.0.0" } as const;
 const requestType = { module: testModule, name: "Request" } satisfies TypeRef;

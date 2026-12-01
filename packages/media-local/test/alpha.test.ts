@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { MemoryResourceStore, alphaSize, ffmpegBytes, hasMediaBinaries, normalizeTestVideo, testMediaEnvironment, transparentVideoFixture, writeTestArtifact } from "../../../test/alpha-video-fixture.js";
 import { executeExtractFrame } from "../src/execute.js";
-import { canonicalize } from "@hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/protocol";
 
 for (const format of ["webm", "webm-vp8", "mov"] as const) {
   test(`Normalize preserves transparent and translucent pixels, motion and audio from ${format}`, {

@@ -1,12 +1,12 @@
-import type { CanonicalValue } from "@hypit/protocol";
-import { recipeType } from "@hypit/recipe";
-import type { Recipe } from "@hypit/recipe";
+import type { CanonicalValue } from "@arckhe-hypit/protocol";
+import { recipeType } from "@arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/recipe";
 import type {
   MarkupAttributeValue,
   StructuredElement,
   StructuredSurfaceHandler,
   SurfaceResolvedReference,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 import { createTextRenderFragment } from "./fragment.js";
 import {

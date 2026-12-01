@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { compositionTypes } from "@hypit/composition";
-import { captionTypes } from "@hypit/caption";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { captionTypes } from "@arckhe-hypit/caption";
 
 import type { CompiledSource } from "../src/compile.js";
 import { traceFor } from "../src/studio-trace.js";
@@ -27,7 +27,7 @@ test("Track traces retain direct references to author Records", () => {
       placements: [{
         tag: "caption-fine:Caption",
         surface: "track",
-        module: { name: "@hypit/caption-fine", version: "1" },
+        module: { name: "@arckhe-hypit/caption-fine", version: "1" },
         id: "captions",
         outputs: ["source::output::captions.track"],
         outputPorts: [{ name: "track", ref: "source::output::captions.track" }],

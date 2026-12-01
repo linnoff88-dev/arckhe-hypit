@@ -1,5 +1,5 @@
-import { sealLocalTemporalDomain } from "@hypit/temporal";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import { sealLocalTemporalDomain } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import { verifySynchronizedMedia } from "./identity.js";
 import type { SynchronizedMedia } from "./types.js";

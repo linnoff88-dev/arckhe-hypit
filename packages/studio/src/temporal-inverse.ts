@@ -1,14 +1,14 @@
 import { isAbsolute, relative, resolve } from "node:path";
 
-import type { BuildState, ProducerStep, StoredValue, TypedRecord } from "@hypit/hypit/protocol";
-import { sameType } from "@hypit/hypit/protocol";
-import { temporalTypes } from "@hypit/temporal";
+import type { BuildState, ProducerStep, StoredValue, TypedRecord } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 import type {
   StudioSourceBinding,
   StudioTemporalConstraint,
   StudioTemporalInstantProjection,
   StudioTemporalRelationValue,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 import type { Placement } from "./observe.js";
 import type { StudioSourceFile } from "./parameters.js";
@@ -105,7 +105,7 @@ export function temporalAuthorBindings(input: {
       id: owner,
       binding: owner,
       name: binding,
-      value: element.attributes[binding] as import("@hypit/hypit/protocol").CanonicalValue,
+      value: element.attributes[binding] as import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue,
       language: file.language,
       writable: true,
       source: {

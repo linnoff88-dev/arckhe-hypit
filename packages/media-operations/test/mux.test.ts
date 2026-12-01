@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { sealTimelineVisual, sealTimelineAudio } from "@hypit/media";
+import { sealTimelineVisual, sealTimelineAudio } from "@arckhe-hypit/media";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import { mediaOperationsComponent } from "../src/component.js";
 import { mediaOperationsProducers } from "../src/manifest.js";

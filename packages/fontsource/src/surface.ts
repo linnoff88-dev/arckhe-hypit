@@ -1,13 +1,13 @@
 import { readFile } from "node:fs/promises";
 
-import type { StructuredElement, StructuredSurfaceHandler } from "@hypit/hypit/markup";
-import { assertAttributes, assertEmptyElement } from "@hypit/hypit/markup";
-import { assertFontArtifactRef, mediaTypes } from "@hypit/media";
-import type { FontArtifactRef } from "@hypit/media";
+import type { StructuredElement, StructuredSurfaceHandler } from "@arckhe-hypit/arckhe-hypit/markup";
+import { assertAttributes, assertEmptyElement } from "@arckhe-hypit/arckhe-hypit/markup";
+import { assertFontArtifactRef, mediaTypes } from "@arckhe-hypit/media";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
 import {
   NodePackageNotFoundError,
   resolveNodePackageResource,
-} from "@hypit/hypit/loader/node";
+} from "@arckhe-hypit/arckhe-hypit/loader/node";
 
 type FontsourceMetadata = {
   readonly id: string;

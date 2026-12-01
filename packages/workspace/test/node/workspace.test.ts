@@ -4,11 +4,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { WorkspaceError } from "@hypit/workspace";
+import { WorkspaceError } from "@arckhe-hypit/workspace";
 import { NodeFilesystemWorkspace } from "../../src/node/index.js";
-import { decodeSourceText } from "@hypit/source";
+import { decodeSourceText } from "@arckhe-hypit/source";
 
-const rawSourceAdapter = (unit: import("@hypit/source").SourceUnit) => ({ unit, frontend: "test.frontend@1" });
+const rawSourceAdapter = (unit: import("@arckhe-hypit/source").SourceUnit) => ({ unit, frontend: "test.frontend@1" });
 
 test("an in-root Source whose basename starts with .. is admitted", async () => {
   const parent = await mkdtemp(join(tmpdir(), "hypit-workspace-dotdot-name-"));

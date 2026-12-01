@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/comment-sticker",
+  "name": "@arckhe-hypit/comment-sticker",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -17,28 +17,28 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/studio-companion": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/studio-companion": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/html-program": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/studio-companion": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/spatial": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/timeline": "workspace:*",
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/html-program": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/studio-companion": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/spatial": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/spatial": "workspace:^0.1.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/spatial": "workspace:^0.1.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   }
 }

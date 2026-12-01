@@ -1,8 +1,8 @@
 import { resolve } from "node:path";
 
-import { MemoryResourceStore } from "@hypit/executor";
-import type { Need } from "@hypit/protocol";
-import type { ResourceStore } from "@hypit/runtime";
+import { MemoryResourceStore } from "@arckhe-hypit/executor";
+import type { Need } from "@arckhe-hypit/protocol";
+import type { ResourceStore } from "@arckhe-hypit/runtime";
 
 import type { CliApplicationContext } from "./application.js";
 import type { CliCapabilityProvider, CliRuntimeHost } from "./runtime-port.js";

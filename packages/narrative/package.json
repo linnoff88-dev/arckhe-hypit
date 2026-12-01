@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/narrative",
+  "name": "@arckhe-hypit/narrative",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,12 +15,12 @@
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/producer": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   }
 }

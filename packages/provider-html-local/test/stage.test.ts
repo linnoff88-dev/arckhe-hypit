@@ -4,9 +4,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import test from "node:test";
-import { htmlVisual, compileHtmlProgram } from "@hypit/html-program";
-import { sealComposition, sealVisualTrack } from "@hypit/composition";
-import { sealTimeline } from "@hypit/timeline";
+import { htmlVisual, compileHtmlProgram } from "@arckhe-hypit/html-program";
+import { sealComposition, sealVisualTrack } from "@arckhe-hypit/composition";
+import { sealTimeline } from "@arckhe-hypit/timeline";
 import { stageHtmlProgram } from "../src/stage.js";
 
 test("typed Surface inspection borrows the completed streamed file used by capture", async () => {

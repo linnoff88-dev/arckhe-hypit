@@ -1,5 +1,5 @@
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
 import { htmlProgramComponent, htmlProgramManifest } from "./index.js";
 
 export const hypitPackage = {

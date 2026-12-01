@@ -18,16 +18,16 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
     "typescript": "5.9.3",
     "@types/node": "24.10.1"
   },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0",
-    "@hypit/spatial": "workspace:^0.1.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/html-program": "workspace:^0.1.0"
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0",
+    "@arckhe-hypit/spatial": "workspace:^0.1.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/html-program": "workspace:^0.1.0"
   }
 }

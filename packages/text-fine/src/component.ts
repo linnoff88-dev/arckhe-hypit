@@ -1,11 +1,11 @@
-import type { Timeline } from "@hypit/timeline";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import type { CompositableSurfaceRef } from "@hypit/media";
-import type { SpatialFrame, SpatialPath, SpatialPoint } from "@hypit/spatial";
-import type { Text } from "@hypit/hypit/text";
-import { canonicalize } from "@hypit/hypit/protocol";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CompositableSurfaceRef } from "@arckhe-hypit/media";
+import type { SpatialFrame, SpatialPath, SpatialPoint } from "@arckhe-hypit/spatial";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { textFineProducers } from "./manifest.js";
 import { bindAreaTextPlacement, bindPathTextPlacement, bindPointTextPlacement, createFineTextOccurrence, renderFineTextMask, renderFineTextOccurrence, materializePlainTextItem } from "./program.js";
@@ -22,7 +22,7 @@ import type {
   TextMaskSpec,
   TextStyle,
 } from "./types.js";
-import type { TemporalWindow } from "@hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
 
 function inline<T>(value: StoredValue | undefined, subject: string): T {
   if (value?.kind !== "inline") throw new Error(`${subject} must be inline.`);

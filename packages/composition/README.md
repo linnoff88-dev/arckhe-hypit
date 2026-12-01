@@ -1,4 +1,4 @@
-# `@hypit/composition`
+# `@arckhe-hypit/composition`
 
 Provider-neutral visual and audio Track contracts and their final Composition.
 
@@ -57,8 +57,8 @@ each selected Output explicitly.
 
 A Composition carries its id, Canvas with clear color, and peer Tracks. The Tracks retain their
 Timeline identity; assembly and rendering receive the corresponding Timeline separately.
-`@hypit/film` is one author-facing way to assemble it;
-`@hypit/html-video` consumes it to produce a video.
+`@arckhe-hypit/film` is one author-facing way to assemble it;
+`@arckhe-hypit/html-video` consumes it to produce a video.
 
 ### Visibility without a new source-time origin
 

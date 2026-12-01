@@ -15,8 +15,8 @@ import {
 import { createReadStream } from "node:fs";
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 
-import { assertOrderedBuildId, buildIdCreatedAt, sameType } from "@hypit/protocol";
-import type { BlobRef, TypeRef } from "@hypit/protocol";
+import { assertOrderedBuildId, buildIdCreatedAt, sameType } from "@arckhe-hypit/protocol";
+import type { BlobRef, TypeRef } from "@arckhe-hypit/protocol";
 
 import type {
   BuildResultResourceSource,
@@ -44,7 +44,7 @@ import {
   encodeBuildResultManifest,
 } from "../decode.js";
 import { syncBuildResultOutputs } from "../writer.js";
-import { replaceFile } from "@hypit/atomic-file";
+import { replaceFile } from "@arckhe-hypit/atomic-file";
 
 const manifestName = "result.json";
 const writerStateName = ".writer.json";

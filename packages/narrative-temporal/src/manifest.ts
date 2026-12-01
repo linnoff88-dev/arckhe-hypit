@@ -1,9 +1,9 @@
-import { narrativeDependency, narrativeTypes } from "@hypit/narrative";
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+import { narrativeDependency, narrativeTypes } from "@arckhe-hypit/narrative";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
-export const narrativeTemporalModuleRef = { name: "@hypit/narrative-temporal", version: "1" } as const;
+export const narrativeTemporalModuleRef = { name: "@arckhe-hypit/narrative-temporal", version: "1" } as const;
 export const narrativeTemporalTypes = {
   narrativeAlignment: { module: narrativeTemporalModuleRef, name: "NarrativeAlignment" },
   narrativeProjection: { module: narrativeTemporalModuleRef, name: "NarrativeProjection" },

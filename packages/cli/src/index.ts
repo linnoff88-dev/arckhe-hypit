@@ -16,7 +16,7 @@ export { loadDiscoveredSourcePackages } from "./source-packages.js";
 export { collectRunFrontends, loadRunFile, resolveBuildResultValue } from "./run-file.js";
 export type { LoadedRunFile } from "./run-file.js";
 export { hypitHostStateRoot, hypitProjectStateRoot } from "./paths.js";
-export { resolveProjectRoot } from "@hypit/project";
+export { resolveProjectRoot } from "@arckhe-hypit/project";
 export { renderCliError, writeCliHelp, writeCliOutput } from "./output.js";
 export type {
   CliColorMode,

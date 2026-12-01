@@ -1,5 +1,5 @@
-import { assertSpatialFrame, assertSpatialPath } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
+import { assertSpatialFrame, assertSpatialPath } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 import type { VisualFrameTreatment } from "./types.js";
 

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { sealText } from "@hypit/text";
+import { sealText } from "@arckhe-hypit/text";
 
 import {
   countSpeechEstimateUnits,
@@ -9,7 +9,7 @@ import {
   sealSpeechEstimatePolicy,
   speechEstimatePolicyFromAttributes,
   speechEstimatePolicyFromRecipe,
-} from "@hypit/speech-estimate";
+} from "@arckhe-hypit/speech-estimate";
 
 const normal = sealSpeechEstimatePolicy({
   language: "en",

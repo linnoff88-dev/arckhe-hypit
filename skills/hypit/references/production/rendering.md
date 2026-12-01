@@ -13,8 +13,8 @@ same composition can therefore be inspected in Studio, rendered in part, or rend
 With the named inputs already declared:
 
 ```svml
-<import as="film" from="@hypit/film@1"/>
-<import as="html" from="@hypit/html-video@1"/>
+<import as="film" from="@arckhe-hypit/film@1"/>
+<import as="html" from="@arckhe-hypit/html-video@1"/>
 
 <film:Film id="main" canvas={canvas.canvas} timeline={speech.timeline}
   appearance={look.film.main}>
@@ -47,7 +47,7 @@ context in which Tracks resolve Script references. For a pure MG piece, author a
 explicit end and pass it to the components, Film and HTML Video:
 
 ```svml
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 <time:Clock id="animation-clock" frame-rate="30"/>
 <time:Timeline id="animation" clock={animation-clock} end="8s">
   <time:Instant id="question" at="0.5s"/>

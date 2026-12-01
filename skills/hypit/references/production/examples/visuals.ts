@@ -1,8 +1,8 @@
-import { sealVisualTrack } from "@hypit/composition";
-import type { FrameSpan } from "@hypit/composition";
-import type { FontArtifactRef } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+import { sealVisualTrack } from "@arckhe-hypit/composition";
+import type { FrameSpan } from "@arckhe-hypit/composition";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 
 // The caller supplies its projected Window, resolved Frame and selected font faces.
 export function renderCard(input: {

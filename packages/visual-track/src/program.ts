@@ -1,12 +1,12 @@
-import { assertVisualTrackIdentity, sealVisualTrack } from "@hypit/composition";
-import type { VisualTrack } from "@hypit/composition";
-import { canonicalize } from "@hypit/hypit/protocol";
-import { assertSpatialFrame, assertSpatialPath } from "@hypit/spatial";
-import type { SpatialPath } from "@hypit/spatial";
-import { assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertVisualTrackIdentity, sealVisualTrack } from "@arckhe-hypit/composition";
+import type { VisualTrack } from "@arckhe-hypit/composition";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertSpatialFrame, assertSpatialPath } from "@arckhe-hypit/spatial";
+import type { SpatialPath } from "@arckhe-hypit/spatial";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import {
   assertMediaIdentity,

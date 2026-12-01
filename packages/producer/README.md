@@ -1,7 +1,7 @@
-# `@hypit/producer`
+# `@arckhe-hypit/producer`
 
 The minimal host-neutral SDK for trusted deterministic Producers. A package exports enumerable
-Producer facets; Type-owner validation is independently owned by `@hypit/admission`. Both identities
+Producer facets; Type-owner validation is independently owned by `@arckhe-hypit/admission`. Both identities
 are data: an exact nominal reference plus handler. Hosts enumerate them without running an opaque
 `install()` callback.
 Producer handlers receive only the
@@ -9,7 +9,7 @@ Core command, Producer identity and immutable typed inputs.
 
 They receive no ResourceStore, credentials, network client, queue or Runtime infrastructure. Work that
 needs those authorities must emit an explicit Need and be implemented by a separately selected
-Provider package's Endpoint instance. `@hypit/executor` implements the structural registrar but is not part of this
+Provider package's Endpoint instance. `@arckhe-hypit/executor` implements the structural registrar but is not part of this
 SDK.
 
 This is dependency inversion, not a sandbox. Until components run in an isolated Worker, selected
@@ -19,7 +19,7 @@ JavaScript packages remain trusted code and may still possess ambient authority 
 
 A component normally lives in the video's `packages/` and is installed through that project's
 ordinary package manager. Use the owner's scope, such as `@studio/score-strip`; the active
-Hypit project publishes under `@hypit/*`. A Source imports the package's logical Module ABI, for example
+Hypit project publishes under `@arckhe-hypit/*`. A Source imports the package's logical Module ABI, for example
 `<import as="score" from="@studio/score-strip@1"/>`. That `1` is not its npm release version.
 
 External Author Packages use the released Distribution's narrow public subpaths. There is no central
@@ -27,17 +27,17 @@ Author Kit; import only the owner of each responsibility:
 
 | Owner | Interface |
 | --- | --- |
-| `@hypit/hypit/protocol` | Module manifests and serializable graph identities |
-| `@hypit/hypit/producer` | deterministic Producer handlers and Producer package facets |
-| `@hypit/hypit/admission` | package-owned Type validators and Admission package facets |
-| `@hypit/hypit/author` | sealed Author Graph Fragments |
-| `@hypit/hypit/markup` | Markup Surface declarations and handlers |
-| `@hypit/temporal/markup` | author-time semantic Window/Instant projection helpers |
-| `@hypit/composition` | peer Track values and renderer-independent visual representation |
-| `@hypit/studio-companion` (optional, in Companion code) | editor Item projection, Inspector bindings and executed temporal lineage |
+| `@arckhe-hypit/arckhe-hypit/protocol` | Module manifests and serializable graph identities |
+| `@arckhe-hypit/arckhe-hypit/producer` | deterministic Producer handlers and Producer package facets |
+| `@arckhe-hypit/arckhe-hypit/admission` | package-owned Type validators and Admission package facets |
+| `@arckhe-hypit/arckhe-hypit/author` | sealed Author Graph Fragments |
+| `@arckhe-hypit/arckhe-hypit/markup` | Markup Surface declarations and handlers |
+| `@arckhe-hypit/temporal/markup` | author-time semantic Window/Instant projection helpers |
+| `@arckhe-hypit/composition` | peer Track values and renderer-independent visual representation |
+| `@arckhe-hypit/studio-companion` (optional, in Companion code) | editor Item projection, Inspector bindings and executed temporal lineage |
 
-The Author Package keeps `@hypit/hypit` as its framework development dependency. A package that
-contributes a Companion also declares `@hypit/studio-companion` as a development dependency. It
+The Author Package keeps `@arckhe-hypit/hypit` as its framework development dependency. A package that
+contributes a Companion also declares `@arckhe-hypit/studio-companion` as a development dependency. It
 compiles its activation to JavaScript and publishes only its own files. The active Distribution
 supplies these APIs at execution, so a component does not carry a second Core or choose its own
 framework version. This
@@ -53,9 +53,9 @@ The activation module connects the implementation pieces; this is a wiring excer
 local Manifest, Producer/Admission packages and Surface declarations/handlers already exist:
 
 ```ts
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
 import { manifest, moduleRef, surfaces } from "./manifest.js";
 import { component } from "./component.js";
 import { decodeTrack } from "./surface.js";

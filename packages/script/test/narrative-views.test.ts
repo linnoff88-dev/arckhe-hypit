@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { captionDocument, narrativeCaptionBinding, decodeScriptSurface, formatScript, narrativeDialogueTextValue,
-  narrativeSpeechTextValue, narrativeValue, parseScript } from "@hypit/script";
+  narrativeSpeechTextValue, narrativeValue, parseScript } from "@arckhe-hypit/script";
 import { assertNarrativeIdentity, narrativeAnchorTokenBoundary, narrativeSelectionTokenRange,
-  narrativeTokensForSelection, narrativeTypes } from "@hypit/narrative";
-import type { Narrative, NarrativeSelectionRef } from "@hypit/narrative";
-import { captionTypes, decodeHiddenCaptionStyleSurface, sealCaptionStyle } from "@hypit/caption";
-import type { CaptionDocument, CaptionProgram } from "@hypit/caption";
-import { captionUnitsForNarrativeSelection } from "@hypit/narrative-caption";
-import { parseStructuredElement } from "@hypit/markup";
-import type { SurfaceResolvedReference } from "@hypit/markup";
-import { countSpeechEstimateUnits } from "@hypit/speech-estimate";
-import type { Text } from "@hypit/text";
+  narrativeTokensForSelection, narrativeTypes } from "@arckhe-hypit/narrative";
+import type { Narrative, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import { captionTypes, decodeHiddenCaptionStyleSurface, sealCaptionStyle } from "@arckhe-hypit/caption";
+import type { CaptionDocument, CaptionProgram } from "@arckhe-hypit/caption";
+import { captionUnitsForNarrativeSelection } from "@arckhe-hypit/narrative-caption";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { countSpeechEstimateUnits } from "@arckhe-hypit/speech-estimate";
+import type { Text } from "@arckhe-hypit/text";
 
 const body = `<intro><HOST>Try @{brand} <hypit|Hai-Pit> @{/brand} today. ||</intro>
 <gap/>
@@ -84,7 +84,7 @@ test("Script exports Narrative and CaptionDocument as independent views from one
   const document = caption.value.value as unknown as CaptionDocument;
   assertNarrativeIdentity(narrative);
   assert.equal("caption" in narrative, false);
-  assert.match(document.words.map((word) => word.text).join(""), /hypit/);
+  assert.match(document.words.map((word) => word.text).join(""), /arckhe-hypit/);
   assert.match(document.words.map((word) => word.text).join(""), /声工坊/);
   assert.ok(!document.words.some((word) => word.text.includes("indeed")));
   assert.ok(narrative.tokens.some((token) => token.text === "indeed"));

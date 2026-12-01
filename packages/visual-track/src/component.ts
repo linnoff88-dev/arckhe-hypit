@@ -1,11 +1,11 @@
-import type { ProducerPackage, ProducerHandlerContext } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { CompositableSurfaceRef, SynchronizedMedia } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, StoredValue } from "@hypit/hypit/protocol";
-import type { ContentFit, IntrinsicExtent, SpatialFrame, SpatialMap2D, SpatialPath } from "@hypit/spatial";
-import type { TemporalWindow } from "@hypit/temporal";
-import type { Timeline } from "@hypit/timeline";
+import type { ProducerPackage, ProducerHandlerContext } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { CompositableSurfaceRef, SynchronizedMedia } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ContentFit, IntrinsicExtent, SpatialFrame, SpatialMap2D, SpatialPath } from "@arckhe-hypit/spatial";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import {
   appendMediaPaintLayer,

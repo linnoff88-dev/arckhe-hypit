@@ -6,12 +6,12 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createBeatApiProvider } from "./provider.js";
 
 const adapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-beatapi",
+  use: "@arckhe-hypit/provider-beatapi",
   activate(context) {
     if (context.pool === undefined) throw new Error("BeatAPI Provider Pool is required");
     const config = runtimeConfigObject(context.config, "BeatAPI");

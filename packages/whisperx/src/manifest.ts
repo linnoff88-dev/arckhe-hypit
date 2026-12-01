@@ -1,12 +1,12 @@
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { narrativeDependency, narrativeTypes } from "@hypit/narrative";
-import { narrativeTemporalDependency, narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import { speechEvidenceDependency, speechEvidenceTypes } from "@hypit/speech-evidence";
-import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
-import { speechAlignmentModuleRef } from "@hypit/narrative-speech-alignment";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { narrativeDependency, narrativeTypes } from "@arckhe-hypit/narrative";
+import { narrativeTemporalDependency, narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import { speechEvidenceDependency, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { speechAlignmentModuleRef } from "@arckhe-hypit/narrative-speech-alignment";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
 
-export const whisperXModuleRef = { name: "@hypit/whisperx", version: "1" } as const;
+export const whisperXModuleRef = { name: "@arckhe-hypit/whisperx", version: "1" } as const;
 export const whisperXTypes = {
   language: { module: whisperXModuleRef, name: "WhisperXLanguage" },
 } satisfies Record<string, TypeRef>;

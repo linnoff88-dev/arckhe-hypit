@@ -1,14 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { mediaLocalTemporalDomain } from "@hypit/media";
-import type { Narrative } from "@hypit/narrative";
-import { captionUnitsForNarrativeSelection, projectNarrativeCaptionTiming } from "@hypit/narrative-caption";
-import { captionDocument, narrativeCaptionBinding, narrativeValue, parseScript } from "@hypit/script";
-import { createNarrativeProjection, projectNarrativeAlignment, selectionFrameSpan } from "@hypit/narrative-temporal";
-import { alignNarrative } from "@hypit/narrative-speech-alignment";
-import type { Timeline } from "@hypit/timeline";
-import { interpretWhisperXTranscript } from "@hypit/whisperx";
+import { mediaLocalTemporalDomain } from "@arckhe-hypit/media";
+import type { Narrative } from "@arckhe-hypit/narrative";
+import { captionUnitsForNarrativeSelection, projectNarrativeCaptionTiming } from "@arckhe-hypit/narrative-caption";
+import { captionDocument, narrativeCaptionBinding, narrativeValue, parseScript } from "@arckhe-hypit/script";
+import { createNarrativeProjection, projectNarrativeAlignment, selectionFrameSpan } from "@arckhe-hypit/narrative-temporal";
+import { alignNarrative } from "@arckhe-hypit/narrative-speech-alignment";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { interpretWhisperXTranscript } from "@arckhe-hypit/whisperx";
 
 import { fixtureResource } from "./fixture-resource.js";
 

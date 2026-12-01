@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { blobTypes } from "@hypit/hypit/blob";
-import { parseStructuredElement } from "@hypit/markup";
-import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 
 import {

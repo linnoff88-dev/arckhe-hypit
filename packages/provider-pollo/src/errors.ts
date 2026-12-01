@@ -1,5 +1,5 @@
-import { EndpointServiceError } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, retryAfterMs } from "@hypit/hypit/endpoint/http";
+import { EndpointServiceError } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, retryAfterMs } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 
 /** Pollo's `{ errorCode, message, code, requestId }` envelope and generation `failMsg`, kept at the service boundary. */
 function record(value: unknown): Record<string, unknown> | undefined {

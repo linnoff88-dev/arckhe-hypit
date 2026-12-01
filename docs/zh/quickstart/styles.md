@@ -8,7 +8,7 @@ SVS（`.svs`）文件使用类 CSS 语法定义可复用的类型化配置值。
 ## 基本语法
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 
 <sheet version="1" id="studio">
   film.vertical {
@@ -23,7 +23,7 @@ SVS（`.svs`）文件使用类 CSS 语法定义可复用的类型化配置值。
 </sheet>
 ```
 
-- 处理指令 `<?svml using="@hypit/recipe@1"?>` 用于选择 SVS 解析器。
+- 处理指令 `<?svml using="@arckhe-hypit/recipe@1"?>` 用于选择 SVS 解析器。
 - `<sheet>` 元素包裹所有声明。`id` 属性成为顶层命名空间。
 - 每个块的格式为 `namespace.name { ... }`，属性以 `;` 结尾的键值对形式书写。
 - 注释使用 `/* ... */`。
@@ -297,8 +297,8 @@ SVS 描述字体策略，但不选择或打开字体字节。官方 Hypit Distri
 在视频项目自己的 `package.json` 中安装实际选中的上游字体包，普通 lockfile 固定真实版本：
 
 ```svml
-<import as="fonts" from="@hypit/fontsource@1"/>
-<import as="media" from="@hypit/media@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 
 <fonts:Face id="caption-latin" package="@fontsource-variable/inter" weight="600" style="normal"/>
 <fonts:Face id="caption-han" package="@fontsource-variable/noto-sans-sc" weight="600" style="normal"/>
@@ -327,7 +327,7 @@ Caption Recipe 不再重复家族、字重或字形。CJK 与 Emoji 即使由多
 品牌字体与自定义字体仍是显式作者资产，不会被塞进中央目录：
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 <media:Font id="brand" src="./assets/Brand-Semibold.woff2"
   weight="600" style="normal"/>
 ```
@@ -337,7 +337,7 @@ Caption Recipe 不再重复家族、字重或字形。CJK 与 Emoji 即使由多
 一个完整的 `recipes.svs` 文件，用于四段式说话人头像项目：
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 
 <sheet version="1" id="studio">
 

@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/html-video",
+  "name": "@arckhe-hypit/html-video",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,33 +15,33 @@
     "activation": "./src/activation.ts"
   },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/html-program": "workspace:^0.1.0",
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/media-operations": "workspace:^0.2.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/html-program": "workspace:^0.1.0",
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/media-operations": "workspace:^0.2.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/compiler": "workspace:*",
-    "@hypit/blob": "workspace:*",
-    "@hypit/composition": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/source": "workspace:*",
-    "@hypit/html-program": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/timeline": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/executor": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/protocol": "workspace:*"
+    "@arckhe-hypit/compiler": "workspace:*",
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/composition": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*",
+    "@arckhe-hypit/html-program": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*"
   }
 }

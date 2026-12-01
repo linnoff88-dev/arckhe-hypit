@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/provider-image-opencv-local",
+  "name": "@arckhe-hypit/provider-image-opencv-local",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -16,16 +16,16 @@
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/image-operations": "workspace:^0.2.0",
-    "@hypit/runtime-local": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/image-operations": "workspace:^0.2.0",
+    "@arckhe-hypit/runtime-local": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/executor": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/image-operations": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/runtime-local": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/image-operations": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*"
   }
 }

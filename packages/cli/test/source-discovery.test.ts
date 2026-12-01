@@ -4,10 +4,10 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { modulePackageAbi } from "@hypit/protocol";
-import { createAuthorFrontendFacet } from "@hypit/author";
-import { createRunFrontendFacet, runFragmentFacetAbi } from "@hypit/run";
-import { sourceFrontendPackageAbi } from "@hypit/source";
+import { modulePackageAbi } from "@arckhe-hypit/protocol";
+import { createAuthorFrontendFacet } from "@arckhe-hypit/author";
+import { createRunFrontendFacet, runFragmentFacetAbi } from "@arckhe-hypit/run";
+import { sourceFrontendPackageAbi } from "@arckhe-hypit/source";
 
 import { discoverSourcePackages } from "../src/source-discovery.js";
 

@@ -1,11 +1,11 @@
-import type { CliDistribution } from "@hypit/hypit/cli";
+import type { CliDistribution } from "@arckhe-hypit/arckhe-hypit/cli";
 import {
   doctorProjectBuildResultRepository,
   findRuntimeProfile,
   openLocalRuntimeHost,
   openProjectBuildResultRepository,
-} from "@hypit/runtime-local";
-import type { LocalRuntimeCliDistribution } from "@hypit/runtime-local/cli";
+} from "@arckhe-hypit/runtime-local";
+import type { LocalRuntimeCliDistribution } from "@arckhe-hypit/runtime-local/cli";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import {
@@ -44,29 +44,29 @@ export function createVideoDistribution(options: VideoDistributionOptions = {}):
     bootstrapPackages: [],
     initialRuntimeProfile: {
       format: "hypit.runtime-local@1",
-      dataRoot: ".hypit/runtimes/local",
+      dataRoot: ".arckhe-hypit/runtimes/local",
       // The starter selects the portable Store, so the Profile it writes is openable and writable on
       // Linux as well: macOS and Windows keep the platform locker, and a Linux host uses an
       // owner-private file. An explicit file backend remains available inside the same local Store.
       credentials: {
-        local: { use: "@hypit/credential-store-local" },
+        local: { use: "@arckhe-hypit/credential-store-local" },
       },
       endpoints: {
         "hypihub.default": {
-          use: "@hypit/provider-hypihub",
+          use: "@arckhe-hypit/provider-hypihub",
           config: {
             baseUrl: "https://hypit.ai",
             apiKey: { store: "local", key: "hypihub.oauth" },
           },
         },
         "media.local": {
-          use: "@hypit/media-local",
+          use: "@arckhe-hypit/media-local",
         },
         "html.local": {
-          use: "@hypit/provider-html-local",
+          use: "@arckhe-hypit/provider-html-local",
         },
         "image.opencv.local": {
-          use: "@hypit/provider-image-opencv-local",
+          use: "@arckhe-hypit/provider-image-opencv-local",
         },
       },
     },

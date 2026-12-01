@@ -8,9 +8,9 @@ import type { CliDistribution } from "../src/distribution.js";
 import { parseCommand } from "../src/arguments.js";
 import { runCliApplication } from "../src/application.js";
 import type { CliIo } from "../src/output.js";
-import { resolveProjectRoot } from "@hypit/project";
+import { resolveProjectRoot } from "@arckhe-hypit/project";
 import type { CliRuntimeControl } from "../src/runtime-port.js";
-import { findRuntimeProfile, selectRuntimeProfile } from "@hypit/runtime-local";
+import { findRuntimeProfile, selectRuntimeProfile } from "@arckhe-hypit/runtime-local";
 import { cliCommandModules } from "../../runtime-local/src/cli.js";
 import type { LocalRuntimeCliDistribution } from "../../runtime-local/src/cli.js";
 
@@ -229,7 +229,7 @@ test("runtime init writes and selects the Distribution starter without opening a
     let opened = false;
     const starter = {
       format: "hypit.runtime-local@1" as const,
-      dataRoot: ".hypit/runtimes/local",
+      dataRoot: ".arckhe-hypit/runtimes/local",
       credentials: {},
       endpoints: {},
     };

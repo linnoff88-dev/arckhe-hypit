@@ -16,7 +16,7 @@ the Hypit Skill through its supported skill installer. For the skills CLI:
 npx skills add hypit-ai/hypit -g
 ```
 
-The Agent can then locate or install the `@hypit/hypit` executable. Give it a reference video or a
+The Agent can then locate or install the `@arckhe-hypit/hypit` executable. Give it a reference video or a
 brief and describe the result you want. [Quickstart](../quickstart.md) covers the production itself.
 Listing an Agent here describes a way to use Hypit; partnerships are identified separately below.
 
@@ -38,7 +38,7 @@ separate actions.
 describes managing coding agents and connecting them to a shared workspace.
 
 Use Hypit in the working environment of the Agent you run there. The Hypit Skill's maintained
-source is the repository's [`skills/hypit/`](https://github.com/hypit-ai/hypit/tree/main/skills/hypit)
+source is the repository's [`skills/arckhe-hypit/`](https://github.com/hypit-ai/arckhe-hypit/tree/main/skills/hypit)
 directory; a Skill installer should include its references and supporting files. Follow the
 current entry and installation options provided by OpenAgents, then use the same Hypit production
 tools and project files. The chosen installer owns Skill updates; the executable has its own

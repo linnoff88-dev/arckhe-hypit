@@ -1,12 +1,12 @@
-import { timelineTypes } from "@hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation, GraphFragment } from "@hypit/hypit/author";
-import { mediaTypes } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { textTypes } from "@hypit/hypit/text";
-import { temporalTypes } from "@hypit/temporal";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation, GraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { rankingProducers, rankingTypes } from "./manifest.js";
 import type { RankingVariant } from "./types.js";

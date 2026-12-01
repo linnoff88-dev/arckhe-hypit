@@ -9,9 +9,9 @@ import {
 } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
-import { isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef, ResourceId } from "@hypit/hypit/protocol";
-import type { ResourceIOOptions, ResourceStore } from "@hypit/hypit/runtime";
+import { isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, ResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ResourceIOOptions, ResourceStore } from "@arckhe-hypit/arckhe-hypit/runtime";
 
 function resourcePath(root: string, resource: ResourceId): string {
   if (!isResourceId(resource)) throw new Error("Resource id is invalid");

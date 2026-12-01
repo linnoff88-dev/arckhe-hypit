@@ -1,15 +1,15 @@
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { timelineDependency } from "@hypit/timeline";
-import { htmlProgramModuleRef } from "@hypit/html-program";
-import type { ModuleManifest } from "@hypit/hypit/protocol";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { timelineDependency } from "@arckhe-hypit/timeline";
+import { htmlProgramModuleRef } from "@arckhe-hypit/html-program";
+import type { ModuleManifest } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   mediaOperationsModuleRef,
-} from "@hypit/media-operations";
+} from "@arckhe-hypit/media-operations";
 
-export const htmlVideoModuleRef = { name: "@hypit/html-video", version: "1" } as const;
+export const htmlVideoModuleRef = { name: "@arckhe-hypit/html-video", version: "1" } as const;
 export const htmlVideoMarkupSurfaces = [{
     name: "video",
     tag: "Video",

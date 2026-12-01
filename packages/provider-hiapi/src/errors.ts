@@ -1,5 +1,5 @@
-import { EndpointServiceError } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, retryAfterMs } from "@hypit/hypit/endpoint/http";
+import { EndpointServiceError } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, retryAfterMs } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 
 /** HiAPI's `{ code, message, error_code }` envelope and task `error` object, kept at the service boundary. */
 function record(value: unknown): Record<string, unknown> | undefined {

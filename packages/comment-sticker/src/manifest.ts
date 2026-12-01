@@ -1,17 +1,17 @@
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 import { readFile } from "node:fs/promises";
 
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { fontArtifactSchema, mediaDependency, mediaTypes } from "@hypit/media";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { fontArtifactSchema, mediaDependency, mediaTypes } from "@arckhe-hypit/media";
 
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { spatialDependency, spatialFrameSchema, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
-import { textDependency, textTypes } from "@hypit/hypit/text";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialDependency, spatialFrameSchema, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",
@@ -19,7 +19,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const commentStickerModuleRef = { name: "@hypit/comment-sticker", version: "1" } as const;
+export const commentStickerModuleRef = { name: "@arckhe-hypit/comment-sticker", version: "1" } as const;
 
 export const commentStickerTypes = {
   header: { module: commentStickerModuleRef, name: "CommentStickerHeader" },

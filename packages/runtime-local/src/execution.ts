@@ -2,7 +2,7 @@ import type {
   CapacityAcquire,
   CapacityAcquireRequest,
   CapacityReservation,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 
 export type BuildOutcome = "complete" | "failed" | "cancelled";
 
@@ -17,7 +17,7 @@ export type BuildResultRepositoryLocation = {
 export type BuildExecutionRequest = {
   readonly build: string;
   /** Host-owned execution choices. Opaque to the graph and Core. */
-  readonly context?: import("@hypit/hypit/protocol").CanonicalValue;
+  readonly context?: import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue;
   /** Installed execution packages loaded when this execution context starts. */
   readonly executionPackages: readonly string[];
   /** Exact project Result Repository selected at submission. */

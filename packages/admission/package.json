@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/admission",
+  "name": "@arckhe-hypit/admission",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,8 +8,8 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/facet": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/protocol": "workspace:*"
+    "@arckhe-hypit/facet": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*"
   }
 }

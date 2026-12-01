@@ -4,11 +4,11 @@ import {
   generationTypes,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { monidMappings } from "./mapping.js";
 import type { MonidMapping } from "./mapping.js";
 
@@ -58,7 +58,7 @@ function wanRejection(mapping: MonidMapping, request: GenerationRequest): string
 }
 
 function rejection(mapping: MonidMapping, request: GenerationRequest): string | undefined {
-  if (mapping.capability.module.name === "@hypit/wan") return wanRejection(mapping, request);
+  if (mapping.capability.module.name === "@arckhe-hypit/wan") return wanRejection(mapping, request);
   if (mapping.capability.name === "minimax-h3") {
     // MiniMax-H3 resolves the framing from the uploaded image in frame mode and defaults
     // reference-to-video to adaptive. Text-to-video carries no such source, and the endpoint
@@ -131,7 +131,7 @@ export const monidRoutes: readonly MonidRoute[] = monidMappings.map((mapping) =>
     if (reason !== undefined) throw new Error(reason);
     // The Wan endpoints take the compiled fields as their body; the ModelArk endpoints fold their
     // media into one role-tagged `content` array first.
-    const body = mapping.capability.module.name === "@hypit/wan" ? (input: Record<string, unknown>) => input
+    const body = mapping.capability.module.name === "@arckhe-hypit/wan" ? (input: Record<string, unknown>) => input
       : mapping.capability.name === "minimax-h3" ? minimaxH3Input : arkInput;
     return {
       service: mapping.service,

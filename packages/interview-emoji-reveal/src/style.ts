@@ -1,5 +1,5 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { Recipe } from "@hypit/hypit/recipe";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import { assertEmojiRevealStyle } from "./program.js";
 import type { EmojiRevealStyle } from "./types.js";

@@ -1,16 +1,16 @@
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@hypit/hypit/markup";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { blobRefObjectSchema } from "@hypit/hypit/protocol";
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { blobRefObjectSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
 import {
   temporalContextAttributeVocabulary,
   temporalWindowAttributeVocabulary,
-} from "@hypit/temporal/markup";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+} from "@arckhe-hypit/temporal/markup";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
-export const audioTrackModuleRef = { name: "@hypit/audio-track", version: "1" } as const;
+export const audioTrackModuleRef = { name: "@arckhe-hypit/audio-track", version: "1" } as const;
 export const audioTrackTypes = {
   header: { module: audioTrackModuleRef, name: "AudioTrackHeader" },
   sourceTime: { module: audioTrackModuleRef, name: "AudioSourceTime" },

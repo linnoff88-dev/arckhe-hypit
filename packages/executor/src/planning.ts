@@ -1,7 +1,7 @@
-import { BuildMachine } from "@hypit/kernel";
-import type { BuildDefinition, BuildState } from "@hypit/protocol";
-import { TypeValidatorRegistry } from "@hypit/admission";
-import type { TypeValidatorRegistryLike } from "@hypit/admission";
+import { BuildMachine } from "@arckhe-hypit/kernel";
+import type { BuildDefinition, BuildState } from "@arckhe-hypit/protocol";
+import { TypeValidatorRegistry } from "@arckhe-hypit/admission";
+import type { TypeValidatorRegistryLike } from "@arckhe-hypit/admission";
 
 import { Executor } from "./executor.js";
 import { EndpointRegistry, ProducerRegistry } from "./registry.js";

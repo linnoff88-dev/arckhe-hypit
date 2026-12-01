@@ -1,9 +1,9 @@
-import { captionTypes } from "@hypit/caption";
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { timelineTypes } from "@hypit/timeline";
-import { regionEvidenceTypes } from "@hypit/region-evidence";
-import { spatialTypes } from "@hypit/spatial";
+import { captionTypes } from "@arckhe-hypit/caption";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { regionEvidenceTypes } from "@arckhe-hypit/region-evidence";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 import { captionFineProducers, captionFineTypes } from "./manifest.js";
 

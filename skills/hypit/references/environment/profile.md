@@ -28,7 +28,7 @@ video. Keep the entries and bindings appropriate to the work and the user's chos
 
 Use `hypit runtime use <profile>` to record an existing Profile for this project.
 `--runtime <profile>` selects one for a single invocation. Commands read the project's
-`.hypit/runtime` selection file; they do not guess from a familiar filename or another project's
+`.arckhe-hypit/runtime` selection file; they do not guess from a familiar filename or another project's
 selection. From elsewhere, `hypit paths --project /path/to/project` inspects that project. The same
 project option applies to environment commands and Build status/control. See the
 [project boundary](../creation/project-files.md#establish-the-project-boundary).
@@ -38,11 +38,11 @@ Keep these locations distinct:
 | Location | Responsibility |
 | --- | --- |
 | Project directory | Sources, Runs, assets and component dependencies |
-| `.hypit/runtime` | File naming the selected Profile |
+| `.arckhe-hypit/runtime` | File naming the selected Profile |
 | Profile file | Editable execution choices; may be shared intentionally |
 | Profile `dataRoot` | Execution data, Worker state and working files; relative to the Profile's directory |
 | Host state / Program Home | Machine-level prepared packages and helpers, reported by `hypit paths` |
-| Project `.hypit/results` | Finished Results and Outputs owned by this project |
+| Project `.arckhe-hypit/results` | Finished Results and Outputs owned by this project |
 
 The selection file and execution directory must be different paths. CLI, Studio and creation
 commands address the same project context; there is no second CLI environment to initialize.
@@ -55,11 +55,11 @@ A complete minimal Profile for credential-free local media work is:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/execution",
+  "dataRoot": ".arckhe-hypit/execution",
   "credentials": {},
   "endpoints": {
     "media.local": {
-      "use": "@hypit/media-local"
+      "use": "@arckhe-hypit/media-local"
     }
   },
   "bindings": {}
@@ -99,7 +99,7 @@ declaring and configuring `whisperx.local`, merge:
 ```json
 {
   "bindings": {
-    "@hypit/whisperx@1#whisperx-alignment": "whisperx.local"
+    "@arckhe-hypit/whisperx@1#whisperx-alignment": "whisperx.local"
   }
 }
 ```
@@ -125,8 +125,8 @@ A Profile names a Store and a key. The value stays in that Store.
 
 | Store package | Storage and use |
 | --- | --- |
-| `@hypit/credential-store-local` | Writable local credentials: macOS Keychain, Windows Credential Locker, or an owner-private file on Linux; set `backend: "file"` to choose files explicitly |
-| `@hypit/credential-store-env` | Reads one named environment variable; read-only |
+| `@arckhe-hypit/credential-store-local` | Writable local credentials: macOS Keychain, Windows Credential Locker, or an owner-private file on Linux; set `backend: "file"` to choose files explicitly |
+| `@arckhe-hypit/credential-store-env` | Reads one named environment variable; read-only |
 
 The local Store selects by operating system; it is not a sequence of stores to try.
 A read failure never migrates a secret or falls back to another Store. Preserve an existing choice.
@@ -142,11 +142,11 @@ For example, these are the Store declaration and credential reference used by a 
 ```json
 {
   "credentials": {
-    "local": { "use": "@hypit/credential-store-local" }
+    "local": { "use": "@arckhe-hypit/credential-store-local" }
   },
   "endpoints": {
     "hypihub.default": {
-      "use": "@hypit/provider-hypihub",
+      "use": "@arckhe-hypit/provider-hypihub",
       "config": {
         "apiKey": { "store": "local", "key": "hypihub.oauth" }
       }
@@ -173,11 +173,11 @@ selected Endpoint's credential reference accordingly:
 ```json
 {
   "credentials": {
-    "env": { "use": "@hypit/credential-store-env" }
+    "env": { "use": "@arckhe-hypit/credential-store-env" }
   },
   "endpoints": {
     "hypihub.default": {
-      "use": "@hypit/provider-hypihub",
+      "use": "@arckhe-hypit/provider-hypihub",
       "config": {
         "apiKey": { "store": "env", "key": "HYPIT_HUB_API_KEY" }
       }
@@ -216,7 +216,7 @@ For example, merge this Endpoint entry for an intentionally chosen render budget
 {
   "endpoints": {
     "html.local": {
-      "use": "@hypit/provider-html-local",
+      "use": "@arckhe-hypit/provider-html-local",
       "pool": "local-render",
       "config": {
         "defaultConcurrency": 2,

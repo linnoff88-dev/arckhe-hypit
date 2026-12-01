@@ -4,13 +4,13 @@ import {
   decodeVisualFrameTreatment,
   decodeMediaSampleSpec,
   visualMaterialKeys,
-} from "@hypit/visual-track";
+} from "@arckhe-hypit/visual-track";
 import type {
   MediaPaintLayerSpec,
   MediaSampleLayerSpec,
-} from "@hypit/visual-track";
-import type { ContentFit } from "@hypit/spatial";
-import type { Recipe } from "@hypit/hypit/recipe";
+} from "@arckhe-hypit/visual-track";
+import type { ContentFit } from "@arckhe-hypit/spatial";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import {
   sealDepthStackCardSpec,

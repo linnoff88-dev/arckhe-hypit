@@ -1,8 +1,8 @@
-import type { CliCommandModule } from "@hypit/hypit/cli";
+import type { CliCommandModule } from "@arckhe-hypit/arckhe-hypit/cli";
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/studio",
+  id: "@arckhe-hypit/studio",
   commands: ["studio", "snapshot"],
   writeRootHelp(io) {
     io.write("\nStudio\n  studio --run <build.svrun>\n  snapshot --studio <url> ...\n  hypit studio --help or hypit snapshot --help\n");

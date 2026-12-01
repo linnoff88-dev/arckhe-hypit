@@ -1,6 +1,6 @@
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { CliApplicationContext, CliIo } from "@hypit/hypit/cli";
+import type { CliApplicationContext, CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
 
 const here = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -22,7 +22,7 @@ package exports resolve from --package-root (the project by default).
 Relative command-line paths start at the current directory; --project selects
 the project, without rebasing those paths. Otherwise the nearest package.json
 whose hypit.project is true defines the project.
-Without --runtime, Studio uses that project's .hypit/runtime selection.
+Without --runtime, Studio uses that project's .arckhe-hypit/runtime selection.
 The server prints its project, Run, Runtime selection and browser URL.
 Press Ctrl+C to stop it.
 `);
@@ -79,7 +79,7 @@ export async function runStudio(
   if (runArgument === undefined || runArgument.trim().length === 0) invalidArguments("Missing --run");
   const runPath = resolve(invokedFrom, runArgument);
   const { createServer } = await import("vite");
-  const { resolveDistributionPackageImport } = await import("@hypit/hypit/loader/node");
+  const { resolveDistributionPackageImport } = await import("@arckhe-hypit/arckhe-hypit/loader/node");
   const { openStudioBuildLibrary } = await import("./build-library.js");
   const { loadStudioCompanionRegistry } = await import("./companion-assembly.js");
   const { loadStudioDomain } = await import("./domain.js");

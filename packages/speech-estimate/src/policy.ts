@@ -1,4 +1,4 @@
-import type { Recipe } from "@hypit/hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import { sealSpeechEstimatePolicy } from "./program.js";
 import type {

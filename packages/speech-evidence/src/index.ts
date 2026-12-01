@@ -1,7 +1,7 @@
-import { isResourceId } from "@hypit/hypit/protocol";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import type { BlobRef, CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import { isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import type { BlobRef, CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 export { parseTranscriptWords, phraseRanges, transcriptDocumentFromEvidence, wordsAt } from "./transcript-document.js";
 export type { FrameWords, TranscriptWord } from "./transcript-document.js";
 
@@ -104,7 +104,7 @@ export const alignedTranscriptEvidenceFields = {
 } as const satisfies Readonly<Record<string, { readonly schema: ValueSchema; readonly optional?: boolean }>>;
 
 export const alignedTranscriptEvidenceSchema: ValueSchema = object(alignedTranscriptEvidenceFields);
-export const speechEvidenceModuleRef = { name: "@hypit/speech-evidence", version: "1" } as const;
+export const speechEvidenceModuleRef = { name: "@arckhe-hypit/speech-evidence", version: "1" } as const;
 export const speechEvidenceTypes = {
   audio: { module: speechEvidenceModuleRef, name: "SpeechEvidenceAudio" },
   alignedTranscript: { module: speechEvidenceModuleRef, name: "AlignedTranscriptEvidence" },

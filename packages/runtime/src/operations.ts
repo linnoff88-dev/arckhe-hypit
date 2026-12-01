@@ -2,7 +2,7 @@ import type {
   CanonicalValue,
   StoredValue,
   FulfillNeedCommand,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type { CredentialRef } from "./credentials.js";
 
 /** Provider-authored, non-secret acknowledgement suitable for Results and user inspection. */

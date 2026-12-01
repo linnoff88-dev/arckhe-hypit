@@ -1,12 +1,12 @@
 import {
   createFrontendFacet,
   frontendsFromFacets,
-} from "@hypit/facet";
+} from "@arckhe-hypit/facet";
 import type {
   FrontendFacet,
   Facet,
-} from "@hypit/facet";
-import { sourceFrontendPackageAbi } from "@hypit/source";
+} from "@arckhe-hypit/facet";
+import { sourceFrontendPackageAbi } from "@arckhe-hypit/source";
 
 import type { AuthorFrontend } from "./source.js";
 

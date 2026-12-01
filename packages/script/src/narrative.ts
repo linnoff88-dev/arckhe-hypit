@@ -1,8 +1,8 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import type { CaptionCue, CaptionDocument, CaptionDisplayWord, CaptionUnit } from "@hypit/caption";
-import type { NarrativeCaptionBinding } from "@hypit/narrative-caption";
-import { sealText } from "@hypit/hypit/text";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CaptionCue, CaptionDocument, CaptionDisplayWord, CaptionUnit } from "@arckhe-hypit/caption";
+import type { NarrativeCaptionBinding } from "@arckhe-hypit/narrative-caption";
+import { sealText } from "@arckhe-hypit/arckhe-hypit/text";
 
 import type { ParsedCaptionRegion, ParsedNarrative } from "./types.js";
 import { cleanProjection, displaySurfaces, joinProjection, lexicalCount } from "./lexical.js";

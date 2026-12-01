@@ -1,7 +1,7 @@
-import { verifyMediaInspection } from "@hypit/media";
-import type { MediaAudioStream, MediaInspection, MediaVideoStream } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import { verifyMediaInspection } from "@arckhe-hypit/media";
+import type { MediaAudioStream, MediaInspection, MediaVideoStream } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type {
   AudioExtractionRequest,

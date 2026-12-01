@@ -6,9 +6,9 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import test from "node:test";
 import { promisify } from "node:util";
-import { captureBrowserExecutablePath } from "@hypit/browser-capture";
+import { captureBrowserExecutablePath } from "@arckhe-hypit/browser-capture";
 import { runCaptureCli } from "../src/cli.js";
-import type { CliIo } from "@hypit/hypit/cli";
+import type { CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
 
 const executablePath = process.env.HYPIT_CAPTURE_TEST_BROWSER ?? await captureBrowserExecutablePath();
 const exec = promisify(execFile);

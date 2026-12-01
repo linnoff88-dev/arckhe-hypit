@@ -1,4 +1,4 @@
-import type { CanonicalValue, SourceRange } from "@hypit/protocol";
+import type { CanonicalValue, SourceRange } from "@arckhe-hypit/protocol";
 
 export type Recipe = {
   readonly path: string;

@@ -1,11 +1,11 @@
-import type { FrameSpan } from "@hypit/composition";
+import type { FrameSpan } from "@arckhe-hypit/composition";
 import type {
   FontArtifactRef,
   SynchronizedMedia,
-} from "@hypit/media";
-import type { BlobRef } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+} from "@arckhe-hypit/media";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 export type RankingVariant = "tier-board" | "column" | "top-three";
 

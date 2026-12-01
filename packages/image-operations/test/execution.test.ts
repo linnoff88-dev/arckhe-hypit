@@ -10,7 +10,7 @@ import {
   imageOperationsCapabilities,
   imageTransformOutputMediaType,
   imageTransformRequest,
-} from "@hypit/image-operations";
+} from "@arckhe-hypit/image-operations";
 
 const image = {
   kind: "blob" as const,

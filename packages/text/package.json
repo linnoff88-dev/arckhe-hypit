@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/text",
+  "name": "@arckhe-hypit/text",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -11,13 +11,13 @@
     "activation": "./src/activation.ts"
   },
   "dependencies": {
-    "@hypit/producer": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/source": "workspace:*",
-    "@hypit/admission": "workspace:*"
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*"
   }
 }

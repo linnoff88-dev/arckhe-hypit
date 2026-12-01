@@ -7,19 +7,19 @@ import {
   sealBuildRequest,
   sealRecord,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   AuthorGraphError,
   elaborateAuthorGraph,
   sealGraphFragment,
-} from "@hypit/author";
-import type { AuthorComponent, GraphFragment } from "@hypit/author";
+} from "@arckhe-hypit/author";
+import type { AuthorComponent, GraphFragment } from "@arckhe-hypit/author";
 import type {
   LinkedProgram,
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 const laboratory = { name: "example.laboratory", version: "1" } as const;
 const sampleType = { module: laboratory, name: "Sample" } satisfies TypeRef;

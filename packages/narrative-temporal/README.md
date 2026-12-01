@@ -1,6 +1,6 @@
 # Narrative Temporal
 
-`@hypit/narrative-temporal` owns the public relation between Narrative boundary identities, finite
+`@arckhe-hypit/narrative-temporal` owns the public relation between Narrative boundary identities, finite
 source-local domains and one absolute Timeline. It contains no speech, media, Caption or rendering
 policy.
 
@@ -11,7 +11,7 @@ Timeline. Narrative Selections, Moments and Segments can then project to ordinar
 `TemporalInstant` and `TemporalWindow` values before a general component consumes them.
 
 ```svml
-<import as="semantic" from="@hypit/narrative-temporal@1"/>
+<import as="semantic" from="@arckhe-hypit/narrative-temporal@1"/>
 <semantic:Projection id="story-time" narrative={story} timeline={program.timeline}>
   <semantic:Map alignment={opening.alignment} domain={opening.domain} window={program.opening}/>
 </semantic:Projection>

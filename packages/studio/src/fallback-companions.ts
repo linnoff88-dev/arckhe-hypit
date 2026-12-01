@@ -1,7 +1,7 @@
-import type { StudioTrackCompanion, StudioTrackCompanionContext, StudioItemDraft } from "@hypit/studio-companion";
-import { artifactPreview, previewLayer, temporalLineageFor, temporalDomainSource } from "@hypit/studio-companion";
-import { compositionTypes } from "@hypit/composition";
-import { timelineTypes } from "@hypit/timeline";
+import type { StudioTrackCompanion, StudioTrackCompanionContext, StudioItemDraft } from "@arckhe-hypit/studio-companion";
+import { artifactPreview, previewLayer, temporalLineageFor, temporalDomainSource } from "@arckhe-hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 type TerminalVisualTrack = {
   readonly presents?: readonly {
@@ -79,18 +79,18 @@ function projectTerminalAudio(context: StudioTrackCompanionContext): readonly St
 /** Cross-domain terminal protocols understood even when no Companion is installed. */
 export const fallbackStudioTrackCompanions: readonly StudioTrackCompanion[] = [
   {
-    id: "@hypit/studio#timeline", role: "timeline", output: { type: timelineTypes.timeline },
+    id: "@arckhe-hypit/studio#timeline", role: "timeline", output: { type: timelineTypes.timeline },
     family: "timeline", tone: "teal", label: "Timeline", icon: "brand",
     lane: { heightPx: 45 },
   },
   {
-    id: "@hypit/studio#audio-track", role: "track", output: { type: compositionTypes.audioTrack },
+    id: "@arckhe-hypit/studio#audio-track", role: "track", output: { type: compositionTypes.audioTrack },
     family: "audio", tone: "green", icon: "waveform",
     project: projectTerminalAudio,
     lane: { heightPx: 48 },
   },
   {
-    id: "@hypit/studio#visual-track", role: "track", output: { type: compositionTypes.visualTrack },
+    id: "@arckhe-hypit/studio#visual-track", role: "track", output: { type: compositionTypes.visualTrack },
     family: "visual", tone: "blue", icon: "video",
     project: projectTerminalVisual,
     lane: { heightPx: 76 },

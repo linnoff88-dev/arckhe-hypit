@@ -1,6 +1,6 @@
-import { sealMediaStreamSelection, verifyMediaInspection } from "@hypit/media";
-import type { MediaAudioStream, MediaInspection, MediaStreamSelection, MediaVideoStream } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
+import { sealMediaStreamSelection, verifyMediaInspection } from "@arckhe-hypit/media";
+import type { MediaAudioStream, MediaInspection, MediaStreamSelection, MediaVideoStream } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { MediaSelectionRequest } from "./types.js";
 

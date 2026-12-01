@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { compositionTypes } from "@hypit/composition";
-import { audioTrackTypes } from "@hypit/audio-track";
-import { visualTrackTypes } from "@hypit/visual-track";
-import type { StudioTrackCompanionContext } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { audioTrackTypes } from "@arckhe-hypit/audio-track";
+import { visualTrackTypes } from "@arckhe-hypit/visual-track";
+import type { StudioTrackCompanionContext } from "@arckhe-hypit/studio-companion";
 import { audioTrackStudioTrackCompanions } from "../../audio-track/src/studio.js";
 import { textFineStudioTrackCompanions } from "../../text-fine/src/studio.js";
 import { visualTrackStudioTrackCompanions } from "../../visual-track/src/studio.js";

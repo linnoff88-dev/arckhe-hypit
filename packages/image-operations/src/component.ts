@@ -1,8 +1,8 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import { plannedNeedInputs } from "@hypit/hypit/producer";
-import type { BlobRef, CanonicalValue, StoredValue } from "@hypit/hypit/protocol";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { plannedNeedInputs } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { BlobRef, CanonicalValue, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
 import { imageTransformRequest } from "./execution.js";
 
 import { imageTransformProducers, imageTransformTypes } from "./manifest.js";

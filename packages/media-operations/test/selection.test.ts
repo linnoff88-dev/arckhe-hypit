@@ -1,5 +1,5 @@
-import { sealMediaInspection, verifyMediaStreamSelection } from "@hypit/media";
-import type { MediaInspection, MediaVideoStream } from "@hypit/media";
+import { sealMediaInspection, verifyMediaStreamSelection } from "@arckhe-hypit/media";
+import type { MediaInspection, MediaVideoStream } from "@arckhe-hypit/media";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";

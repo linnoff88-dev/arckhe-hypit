@@ -1,4 +1,4 @@
-import type { CaptionDisplayWord } from "@hypit/caption";
+import type { CaptionDisplayWord } from "@arckhe-hypit/caption";
 
 type Surface = Pick<CaptionDisplayWord, "text" | "separatorBefore">;
 

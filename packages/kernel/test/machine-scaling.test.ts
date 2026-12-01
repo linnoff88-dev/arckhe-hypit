@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { BuildMachine } from "@hypit/kernel";
-import type { BuildFact, InvokeProducerCommand } from "@hypit/protocol";
+import { BuildMachine } from "@arckhe-hypit/kernel";
+import type { BuildFact, InvokeProducerCommand } from "@arckhe-hypit/protocol";
 
 import { completeChainStep, createChainDefinition } from "./chain-fixture.js";
 

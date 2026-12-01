@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { parseRecipe } from "@hypit/recipe";
-import { renderText, sealTextBindings, textTemplateFromRecipes } from "@hypit/text";
+import { parseRecipe } from "@arckhe-hypit/recipe";
+import { renderText, sealTextBindings, textTemplateFromRecipes } from "@arckhe-hypit/text";
 
 const cases = [
   { file: "speaker-v1.svs", id: "speaker-v1", bindings: { dialogue: "HOST: Meaning comes first." }, marker: "@audio1 is the speaker's voice-timbre reference" },

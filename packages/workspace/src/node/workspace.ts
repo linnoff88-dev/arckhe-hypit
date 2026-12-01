@@ -10,15 +10,15 @@ import type {
   SourceAssetRequest,
   SourceImportRequest,
   SourceUnit,
-} from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 import type {
   BlobAttachment,
   Workspace,
   WorkspaceSession,
 } from "../index.js";
 import { WorkspaceError } from "../index.js";
-import type { BlobRef } from "@hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/protocol";
 
 function isWithin(root: string, path: string): boolean {
   const relation = relative(root, path);

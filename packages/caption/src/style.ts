@@ -1,8 +1,8 @@
-import { canonicalStringify, canonicalize } from "@hypit/hypit/protocol";
+import { canonicalStringify, canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { assertCaptionDocumentIdentity } from "./identity.js";
-import { assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
 import type { CaptionDocument, CaptionProgram, CaptionStyleIntent } from "./types.js";
 
 const ID = /^[A-Za-z][A-Za-z0-9_.-]{0,127}$/u;

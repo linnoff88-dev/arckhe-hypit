@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { StudioEditHandle, StudioTemporalDomainAnchor, StudioTemporalInstantProjection } from "@hypit/studio-companion";
-import { adjustScriptSelection, parseScript } from "@hypit/script";
-import { projectProgramInstant } from "@hypit/temporal";
-import { parseTemporalInstant } from "@hypit/temporal/markup";
+import type { StudioEditHandle, StudioTemporalDomainAnchor, StudioTemporalInstantProjection } from "@arckhe-hypit/studio-companion";
+import { adjustScriptSelection, parseScript } from "@arckhe-hypit/script";
+import { projectProgramInstant } from "@arckhe-hypit/temporal";
+import { parseTemporalInstant } from "@arckhe-hypit/temporal/markup";
 import { chooseDomainGesture, domainGestureSpan } from "../src/temporal-edit.js";
-import { formatTemporalPointEdit } from "@hypit/temporal/studio";
+import { formatTemporalPointEdit } from "@arckhe-hypit/temporal/studio";
 
 const source = '<one><HOST>@{proof} One two @{/proof} three.</one>';
 const narrative = parseScript("gesture", source);
@@ -13,7 +13,7 @@ const narrative = parseScript("gesture", source);
 const frames = [0, 0, 5, 10, 20, 40, 55, 55];
 const anchors: readonly StudioTemporalDomainAnchor[] = narrative.anchors.map((anchor, index) => ({ ...anchor, frame: frames[index]! }));
 const selection = narrative.selections[0]!;
-const narrativeType = { module: { name: "@hypit/narrative", version: "1" }, name: "NarrativeReference" } as const;
+const narrativeType = { module: { name: "@arckhe-hypit/narrative", version: "1" }, name: "NarrativeReference" } as const;
 const domainIdentity = { companion: "script", id: "story" } as const;
 const temporalSource = { kind: "selection", id: "proof", narrativeId: "story", timelineId: "film", type: narrativeType, domain: domainIdentity } as const;
 const endpoint = (boundary: "start" | "end", frame: number): StudioTemporalInstantProjection => ({
@@ -113,7 +113,7 @@ test("clock expressions retain units until edited and edited values reproject to
     const space = { id: "clock", frameCount: 300, frameRate };
     const locate = (value: string) => projectProgramInstant({
       itemId: "point", subjectId: "point", timeline: { ...space },
-      projection: parseTemporalInstant(value, "point") as import("@hypit/temporal").TemporalInstantExpression,
+      projection: parseTemporalInstant(value, "point") as import("@arckhe-hypit/temporal").TemporalInstantExpression,
     }).frame;
     assert.equal(locate("2s"), Math.round(2 * frameRate.numerator / frameRate.denominator));
     assert.equal(locate("60f"), 60);

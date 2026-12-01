@@ -5,11 +5,11 @@ import {
   sealGeneratedAudioSet,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { hypiHubMappings } from "./mapping.js";
 
 export type HypiHubModelOperation = "images" | "image_edits" | "videos" | "audio_speech" | "transcriptions";
@@ -37,7 +37,7 @@ function scalar(request: GenerationRequest, port: string): string | number | boo
 
 /** Current HypiHub GPT Image combinations, independently declared at this Endpoint boundary. */
 function hypiHubGenerationRejection(mapping: GenerationWireMapping, request: GenerationRequest): string | undefined {
-  if (mapping.capability.module.name !== "@hypit/gpt-image" || mapping.capability.name !== "gpt-image-2") {
+  if (mapping.capability.module.name !== "@arckhe-hypit/gpt-image" || mapping.capability.name !== "gpt-image-2") {
     return undefined;
   }
   const ratio = scalar(request, "aspectRatio");
@@ -56,7 +56,7 @@ function hypiHubGenerationRejection(mapping: GenerationWireMapping, request: Gen
 }
 
 export const hypiHubRoutes: readonly HypiHubRoute[] = hypiHubMappings.map((mapping) => {
-  const hasRequestLimits = mapping.capability.module.name === "@hypit/gpt-image"
+  const hasRequestLimits = mapping.capability.module.name === "@arckhe-hypit/gpt-image"
     && mapping.capability.name === "gpt-image-2";
   return {
     ...mapping,

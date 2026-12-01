@@ -1,9 +1,9 @@
-import { discoverSourcePackages } from "@hypit/hypit/cli";
+import { discoverSourcePackages } from "@arckhe-hypit/arckhe-hypit/cli";
 import {
   createMarkupAuthorFrontend,
   MarkupSurfaceRegistry,
-} from "@hypit/hypit/markup";
-import type { LoadedPackage } from "@hypit/hypit/loader";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import type { LoadedPackage } from "@arckhe-hypit/arckhe-hypit/loader";
 
 const markupFrontend = createMarkupAuthorFrontend({
   registry: new MarkupSurfaceRegistry(),

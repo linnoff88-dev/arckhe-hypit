@@ -1,4 +1,4 @@
-# `@hypit/visual-track`
+# `@arckhe-hypit/visual-track`
 
 Visual Track is the plain picture-placement package. Its author model is deliberately small:
 
@@ -119,14 +119,14 @@ component. The Track does not force authors to start from raw Composition IR, an
 today's effect names into tomorrow's ceiling.
 
 Audio from synchronized media is never selected implicitly. Author the corresponding occurrence
-independently through [`@hypit/audio-track`](../audio-track/README.md).
+independently through [`@arckhe-hypit/audio-track`](../audio-track/README.md).
 
 ## Distribution and Studio
 
 Visual Track is an official default Author Package, not a Core or terminal-ABI package. The Hypit
 video Distribution obtains it through an ordinary npm dependency so a default installation can use
-it immediately, while its code, version and activation remain owned by `@hypit/visual-track`.
-Projects select it explicitly with the logical `@hypit/visual-track@1` Module ABI. Package managers
+it immediately, while its code, version and activation remain owned by `@arckhe-hypit/visual-track`.
+Projects select it explicitly with the logical `@arckhe-hypit/visual-track@1` Module ABI. Package managers
 and the project lockfile select the physical implementation version.
 
 The stable terminal [`VisualTrack`](../composition/README.md) type is owned by Composition. Visual

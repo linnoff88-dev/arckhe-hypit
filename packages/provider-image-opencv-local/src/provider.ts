@@ -4,21 +4,21 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { blobTypes } from "@hypit/hypit/blob";
-import { defineEndpoint } from "@hypit/hypit/endpoint";
-import type { EndpointFulfillment, EndpointInvocationContext } from "@hypit/hypit/endpoint";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { defineEndpoint } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { EndpointFulfillment, EndpointInvocationContext } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   assertImageComposeRequest,
   assertImageTransformRequest,
   imageComposeSources,
   imageOperationsCapabilities,
   imageTransformOutputMediaType,
-} from "@hypit/image-operations";
-import type { ImageComposeRequest, ImageTransformRequest } from "@hypit/image-operations";
+} from "@arckhe-hypit/image-operations";
+import type { ImageComposeRequest, ImageTransformRequest } from "@arckhe-hypit/image-operations";
 
 export const localOpenCvImageProviderModuleRef = {
-  name: "@hypit/provider-image-opencv-local",
+  name: "@arckhe-hypit/provider-image-opencv-local",
   version: "1",
 } as const;
 

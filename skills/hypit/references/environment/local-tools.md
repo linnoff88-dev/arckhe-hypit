@@ -15,7 +15,7 @@ Go to [host tools](#supply-host-executables-at-machine-scope),
 Use `hypit paths` to locate the selected Profile and machine state. Inspect relevant service
 configuration, the Provider's documented installation locations, and executables such as `ffmpeg`
 and `uv`. Hypit's managed WhisperX has its own Python environment; a missing global `whisperx`
-command leaves that installation's state unknown. The installed `@hypit/provider-whisperx-local`
+command leaves that installation's state unknown. The installed `@arckhe-hypit/provider-whisperx-local`
 README owns its preparation and service locations.
 
 Establish what already works, what needs starting or repair, and what needs downloads. Use those
@@ -91,7 +91,7 @@ actual paths into the selected Endpoint. For example, replace these illustrative
 {
   "endpoints": {
     "media.local": {
-      "use": "@hypit/media-local",
+      "use": "@arckhe-hypit/media-local",
       "config": {
         "ffmpegPath": "/opt/media/bin/ffmpeg",
         "ffprobePath": "/opt/media/bin/ffprobe"
@@ -164,7 +164,7 @@ tools follow the same separation of preparation and use without inventing a Prof
 ## Prepare the local rendering browser
 
 The selected HTML renderer Provider owns the browser used for rendering. Read the installed
-`@hypit/provider-html-local` README for the configuration supported by that installation;
+`@arckhe-hypit/provider-html-local` README for the configuration supported by that installation;
 a newer Skill does not add options to an older executable. [Distribution updates](distribution.md#check-and-update-the-relevant-installation)
 explains how to check and update the relevant installation when a needed option is absent.
 
@@ -184,7 +184,7 @@ The normal declaration needs no browser version copied into every project:
 {
   "endpoints": {
     "html.local": {
-      "use": "@hypit/provider-html-local"
+      "use": "@arckhe-hypit/provider-html-local"
     }
   }
 }
@@ -230,7 +230,7 @@ merge this fragment into the Profile, retaining the other services the productio
 {
   "endpoints": {
     "whisperx.local": {
-      "use": "@hypit/provider-whisperx-local",
+      "use": "@arckhe-hypit/provider-whisperx-local",
       "config": {
         "expectedModel": "small",
         "expectedDevice": "cpu",
@@ -240,7 +240,7 @@ merge this fragment into the Profile, retaining the other services the productio
     }
   },
   "bindings": {
-    "@hypit/whisperx@1#whisperx-alignment": "whisperx.local"
+    "@arckhe-hypit/whisperx@1#whisperx-alignment": "whisperx.local"
   }
 }
 ```
@@ -378,7 +378,7 @@ a request to that client, not evidence that every weight download used the mirro
 A Hugging Face route does not redirect Torch alignment models fetched from other hosts.
 
 For npm, a read-only check such as
-`npm view @hypit/hypit versions --json --registry https://registry.npmmirror.com`
+`npm view @arckhe-hypit/hypit versions --json --registry https://registry.npmmirror.com`
 shows which releases that registry currently offers. Pass the same `--registry` to the chosen npm
 installation command if it has the needed version. Python's frozen URL limitation above needs its
 own solution; changing a pip setting cannot repair a uv download.

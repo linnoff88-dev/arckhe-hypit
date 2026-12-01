@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { BuildState, ProducerStep, TypeRef, TypedRecord } from "@hypit/protocol";
+import type { BuildState, ProducerStep, TypeRef, TypedRecord } from "@arckhe-hypit/protocol";
 
 import { planTemporalInverse, temporalAuthorBindings } from "../src/temporal-inverse.js";
 import { StudioCompanionRegistry } from "../src/studio-registry.js";
-import { commonTemporalStudioRelations } from "@hypit/temporal/studio";
+import { commonTemporalStudioRelations } from "@arckhe-hypit/temporal/studio";
 import { timelineAuthorProducers } from "../../timeline-author/src/manifest.js";
 import { timelineAuthorStudioTemporalRelations } from "../../timeline-author/src/studio.js";
 
@@ -15,39 +15,39 @@ const record = (id: string, owner: string, name: string, value: unknown): TypedR
   id, type: type(owner, name), value: { kind: "inline", value: value as never },
 });
 const step = (id: string, name: string, inputs: ProducerStep["inputs"], outputs: ProducerStep["outputs"]): ProducerStep => ({
-  id, producer: { module: module("@hypit/temporal"), name }, inputs, outputs, needs: {},
+  id, producer: { module: module("@arckhe-hypit/temporal"), name }, inputs, outputs, needs: {},
 });
 
 function fixture(): BuildState {
   const program = [
-    record("timeline", "@hypit/timeline", "Timeline", {
+    record("timeline", "@arckhe-hypit/timeline", "Timeline", {
       id: "main", frameRate: { numerator: 30, denominator: 1 }, frameCount: 100,
     }),
-    record("start-spec", "@hypit/temporal", "TemporalInstantSpec", {
+    record("start-spec", "@arckhe-hypit/temporal", "TemporalInstantSpec", {
       id: "clip.start", subjectId: "clip", projection: { ref: "absolute", at: { unit: "frames", value: 10 } },
       author: { binding: "from", relation: "direct" },
     }),
-    record("duration", "@hypit/temporal", "TemporalDuration", { unit: "frames", value: 20 }),
-    record("shift-spec", "@hypit/temporal", "TemporalShiftSpec", {
+    record("duration", "@arckhe-hypit/temporal", "TemporalDuration", { unit: "frames", value: 20 }),
+    record("shift-spec", "@arckhe-hypit/temporal", "TemporalShiftSpec", {
       id: "clip.end", subjectId: "clip", direction: 1,
       author: { binding: "for", relation: "after-start" },
     }),
-    record("window-spec", "@hypit/temporal", "TemporalWindowSpec", { id: "clip", subjectId: "clip" }),
+    record("window-spec", "@arckhe-hypit/temporal", "TemporalWindowSpec", { id: "clip", subjectId: "clip" }),
   ];
   const executed = [
-    record("upstream-start", "@hypit/temporal", "TemporalInstant", {
+    record("upstream-start", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "clip.start", subjectId: "clip", timelineId: "main", frame: 10,
     }),
-    record("start", "@hypit/temporal", "TemporalInstant", {
+    record("start", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "clip.start", subjectId: "clip", timelineId: "main", frame: 10,
     }),
-    record("extent", "@hypit/temporal", "TemporalExtent", {
+    record("extent", "@arckhe-hypit/temporal", "TemporalExtent", {
       frameRate: { numerator: 30, denominator: 1 }, frameCount: 20,
     }),
-    record("end", "@hypit/temporal", "TemporalInstant", {
+    record("end", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "clip.end", subjectId: "clip", timelineId: "main", frame: 30,
     }),
-    record("window", "@hypit/temporal", "TemporalWindow", {
+    record("window", "@arckhe-hypit/temporal", "TemporalWindow", {
       id: "clip", subjectId: "clip",
       start: { id: "clip.start", subjectId: "clip", timelineId: "main", frame: 10 },
       end: { id: "clip.end", subjectId: "clip", timelineId: "main", frame: 30 },
@@ -130,23 +130,23 @@ test("move preserves duration while trim-end changes only the owned extent", () 
 });
 
 test("Timeline Author Companion reverses its private Point, Extent and Span graph", () => {
-  const timelineModule = module("@hypit/timeline-author");
+  const timelineModule = module("@arckhe-hypit/timeline-author");
   const authorType = (name: string) => ({ module: timelineModule, name });
   const program = [
-    record("clock", "@hypit/timeline", "Clock", { frameRate: { numerator: 30, denominator: 1 } }),
-    record("from-duration", "@hypit/timeline-author", "ConstructionDurationSpec", {
+    record("clock", "@arckhe-hypit/timeline", "Clock", { frameRate: { numerator: 30, denominator: 1 } }),
+    record("from-duration", "@arckhe-hypit/timeline-author", "ConstructionDurationSpec", {
       duration: { unit: "frames", value: 10 },
     }),
-    record("from-spec", "@hypit/timeline-author", "ConstructionOffsetSpec", {
+    record("from-spec", "@arckhe-hypit/timeline-author", "ConstructionOffsetSpec", {
       direction: 1, author: { binding: "from", declarationId: "clip", expression: { kind: "absolute" } },
     }),
-    record("for-spec", "@hypit/timeline-author", "ConstructionDurationSpec", {
+    record("for-spec", "@arckhe-hypit/timeline-author", "ConstructionDurationSpec", {
       duration: { unit: "frames", value: 20 }, author: { binding: "for", declarationId: "clip" },
     }),
-    record("timeline", "@hypit/timeline", "Timeline", {
+    record("timeline", "@arckhe-hypit/timeline", "Timeline", {
       id: "main", frameRate: { numerator: 30, denominator: 1 }, frameCount: 100,
     }),
-    record("identity", "@hypit/timeline-author", "ConstructionIdentitySpec", { id: "main.clip" }),
+    record("identity", "@arckhe-hypit/timeline-author", "ConstructionIdentitySpec", { id: "main.clip" }),
   ];
   const executed = [
     { id: "origin", type: authorType("ConstructionPoint"), value: { kind: "inline", value: { frame: 0 } } },
@@ -154,7 +154,7 @@ test("Timeline Author Companion reverses its private Point, Extent and Span grap
     { id: "start-point", type: authorType("ConstructionPoint"), value: { kind: "inline", value: { frame: 10 } } },
     { id: "clip-extent", type: authorType("ConstructionExtent"), value: { kind: "inline", value: { frameCount: 20 } } },
     { id: "clip-span", type: authorType("ConstructionSpan"), value: { kind: "inline", value: { startFrame: 10, endFrameExclusive: 30 } } },
-    record("author-window", "@hypit/temporal", "TemporalWindow", {
+    record("author-window", "@arckhe-hypit/temporal", "TemporalWindow", {
       id: "main.clip", subjectId: "main.clip",
       start: { id: "main.clip.start", subjectId: "main.clip", timelineId: "main", frame: 10 },
       end: { id: "main.clip.end", subjectId: "main.clip", timelineId: "main", frame: 30 },
@@ -201,7 +201,7 @@ test("Timeline Author Companion reverses its private Point, Extent and Span grap
 
 test("relation candidates are solved by their final author writes", () => {
   const spec = record("spec", "@example/time", "Spec", { author: { binding: "at" } });
-  const point = record("point", "@hypit/temporal", "TemporalInstant", {
+  const point = record("point", "@arckhe-hypit/temporal", "TemporalInstant", {
     id: "point", subjectId: "point", timelineId: "main", frame: 10,
   });
   const producer = { module: module("@example/time"), name: "choose-point" };

@@ -1,25 +1,25 @@
 import { resolve } from "node:path";
 
-import type { CompiledAuthorSource } from "@hypit/compiler";
+import type { CompiledAuthorSource } from "@arckhe-hypit/compiler";
 import {
   producerPackagesFromFacets,
   registerProducerFacets,
-} from "@hypit/producer";
+} from "@arckhe-hypit/producer";
 import type {
   PlannedNeedFacet,
   PlannedNeedPresentation,
   PlannedNeedSpecification,
-} from "@hypit/producer";
-import { evaluateProducerPlan, ProducerRegistry } from "@hypit/executor";
-import type { PackageContribution } from "@hypit/loader";
-import type { BuildDefinition, BuildState, CanonicalValue, CapabilityRef } from "@hypit/protocol";
+} from "@arckhe-hypit/producer";
+import { evaluateProducerPlan, ProducerRegistry } from "@arckhe-hypit/executor";
+import type { PackageContribution } from "@arckhe-hypit/loader";
+import type { BuildDefinition, BuildState, CanonicalValue, CapabilityRef } from "@arckhe-hypit/protocol";
 import type { CliBuildCatalogDescriptor, CliProviderQuery, CliRuntimeHost } from "./runtime-port.js";
-import { plannedNeeds } from "@hypit/kernel";
+import { plannedNeeds } from "@arckhe-hypit/kernel";
 import {
   admissionPackagesFromFacets,
   registerTypeValidatorFacets,
   TypeValidatorRegistry,
-} from "@hypit/admission";
+} from "@arckhe-hypit/admission";
 
 export function createCatalogDescriptor(options: {
   readonly source: string;

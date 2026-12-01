@@ -6,12 +6,12 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createMonidProvider } from "./provider.js";
 
 const adapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-monid",
+  use: "@arckhe-hypit/provider-monid",
   activate(context) {
     if (context.pool === undefined) throw new Error("Monid Provider Pool is required");
     const config = runtimeConfigObject(context.config, "Monid");

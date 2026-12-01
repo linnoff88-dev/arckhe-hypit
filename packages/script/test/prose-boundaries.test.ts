@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { adjustScriptMoment, captionDocument, narrativeCaptionBinding, parseScript, serializeCaption, serializeSpeech } from "@hypit/script";
+import { adjustScriptMoment, captionDocument, narrativeCaptionBinding, parseScript, serializeCaption, serializeSpeech } from "@arckhe-hypit/script";
 
 const parse = (text: string) => parseScript("boundary", `<line>${text}</line>`);
 const caption = (text: string) => {

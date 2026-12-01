@@ -6,7 +6,7 @@ owns the creative decisions; [Source syntax](source-syntax.md) owns imports and 
 [Timing](timing.md) explains how components use the resulting identities.
 
 These are the author forms owned by the installed Script package. Package releases and logical Module
-ABIs are different: `@hypit/script@1` is the logical import. Correct a syntax error in the Source
+ABIs are different: `@arckhe-hypit/script@1` is the logical import. Correct a syntax error in the Source
 rather than changing authored wording or spaces. The installed package owns the parser and exact
 diagnostics.
 

@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { MarkupAttributeValue, StructuredElement, SurfaceResolvedReference } from "@hypit/markup";
-import { temporalTypes } from "@hypit/temporal";
-import { timelineTypes } from "@hypit/timeline";
+import type { MarkupAttributeValue, StructuredElement, SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import {
   createTemporalInstantConstruction,

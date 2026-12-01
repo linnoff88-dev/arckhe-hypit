@@ -6,7 +6,7 @@ import {
   decodeMediaAudioSurface,
   decodeMediaImageSurface,
   decodeMediaVideoSurface,
-} from "@hypit/media";
+} from "@arckhe-hypit/media";
 
 const range = { start: 0, end: 80 };
 
@@ -41,7 +41,7 @@ for (const fixture of [
 
     assert.deepEqual(requests, [{ from: fixture.src, mediaType: fixture.mediaType, range }]);
     assert.deepEqual(result.records, [{ id: "reference", type: {
-      module: { name: "@hypit/blob", version: "1" }, name: "Blob",
+      module: { name: "@arckhe-hypit/blob", version: "1" }, name: "Blob",
     }, value: artifact, range }]);
   });
 }

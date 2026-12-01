@@ -33,7 +33,7 @@ Profile, model credential or Build.
 
 Supported sites and access requirements depend on yt-dlp and the source site. A failed download
 includes the downloader's error. When a site needs additional download options, the installed
-`@hypit/yt-dlp/runtime/README.md` explains direct use of the packaged tool; the site's own download or
+`@arckhe-hypit/yt-dlp/runtime/README.md` explains direct use of the packaged tool; the site's own download or
 export can also supply the same local file.
 
 ## Continue from the saved file

@@ -1,12 +1,12 @@
 import {
   blobDependency,
   blobTypes,
-} from "@hypit/hypit/blob";
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/blob";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { generatedAudioSetSchema, generatedImageSetSchema, generatedVideoSetSchema } from "./schema.js";
 
-export const generationModuleRef = { name: "@hypit/generation", version: "1" } as const;
+export const generationModuleRef = { name: "@arckhe-hypit/generation", version: "1" } as const;
 export const generationTypes = {
   audioSet: { module: generationModuleRef, name: "GeneratedAudioSet" },
   imageSet: { module: generationModuleRef, name: "GeneratedImageSet" },

@@ -1,4 +1,4 @@
-# `@hypit/blob`
+# `@arckhe-hypit/blob`
 
 Domain-neutral nominal contract for one byte Artifact referenced by a Runtime Resource id.
 

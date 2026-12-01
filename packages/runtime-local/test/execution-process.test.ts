@@ -5,9 +5,9 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { setTimeout as pause } from "node:timers/promises";
 import test from "node:test";
-import { defineBuild } from "@hypit/kernel";
-import { FileBuildResultRepository } from "@hypit/result/node";
-import { installDistributionPackageResolution } from "@hypit/loader/node";
+import { defineBuild } from "@arckhe-hypit/kernel";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
+import { installDistributionPackageResolution } from "@arckhe-hypit/loader/node";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
 import { createGreetingBuild, manifest, capabilities, producers, types } from "../../kernel/test/greeting-fixture.js";
 import { createRuntimeFromConfig, statePath } from "../src/config.js";
@@ -50,8 +50,8 @@ test("isolated Builds load fresh transitive code and Profile choices, share capa
       import { revision } from './revision.js';
       import { access, writeFile, appendFile } from 'node:fs/promises';
       import { setTimeout as pause } from 'node:timers/promises';
-      import { createRuntimeEndpointAdapterFacet } from '@hypit/runtime-local/extension';
-      import { defineEndpoint } from '@hypit/endpoint';
+      import { createRuntimeEndpointAdapterFacet } from '@arckhe-hypit/runtime-local/extension';
+      import { defineEndpoint } from '@arckhe-hypit/endpoint';
       const producers = ${JSON.stringify(producers)};
       export default {
         format: 'hypit.package@1', modules: [{ manifest: ${JSON.stringify(manifest)} }],

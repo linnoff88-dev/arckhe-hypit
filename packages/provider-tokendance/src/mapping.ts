@@ -1,9 +1,9 @@
-import type { ModuleRef } from "@hypit/hypit/protocol";
-import type { GenerationWireMapping } from "@hypit/generation";
+import type { ModuleRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { GenerationWireMapping } from "@arckhe-hypit/generation";
 
-const SEEDANCE: ModuleRef = { name: "@hypit/seedance", version: "1" };
-const SEEDREAM: ModuleRef = { name: "@hypit/seedream", version: "1" };
-const MINIMAX: ModuleRef = { name: "@hypit/minimax-h3", version: "1" };
+const SEEDANCE: ModuleRef = { name: "@arckhe-hypit/seedance", version: "1" };
+const SEEDREAM: ModuleRef = { name: "@arckhe-hypit/seedream", version: "1" };
+const MINIMAX: ModuleRef = { name: "@arckhe-hypit/minimax-h3", version: "1" };
 
 /**
  * TokenDance model IDs and the request fields they accept. Media fields name the `role` of an Ark

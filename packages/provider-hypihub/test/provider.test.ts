@@ -1,21 +1,21 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { encodeOAuth2Credential } from "@hypit/runtime";
+import { encodeOAuth2Credential } from "@arckhe-hypit/runtime";
 
-import { EndpointRegistry, MemoryResourceStore } from "@hypit/executor";
-import { defineEndpoint } from "@hypit/endpoint";
-import type { AsyncEndpoint } from "@hypit/endpoint";
-import type { CanonicalValue, Need } from "@hypit/protocol";
-import { mimoSpeechEndpoints, sealMimoSpeechRequest } from "@hypit/mimo-speech";
-import { fishAudioSpeechEndpoints, sealFishAudioSpeechRequest } from "@hypit/fishaudio-speech";
-import { elevenLabsSpeechEndpoints, sealElevenLabsSpeechRequest } from "@hypit/elevenlabs-speech";
-import { generationTypes } from "@hypit/generation";
-import { gptImageEndpoints, sealGptImage2Request } from "@hypit/gpt-image";
-import { sealSeedanceRequest, seedanceEndpoints } from "@hypit/seedance";
-import { sealSpeechEvidenceAudio, speechEvidenceTypes } from "@hypit/speech-evidence";
-import { whisperXCapabilities, whisperXRequestForEvidenceAudio } from "@hypit/whisperx";
-import { portraitMattingEndpoint, sealPortraitMattingRequest } from "@hypit/volcengine-matting";
+import { EndpointRegistry, MemoryResourceStore } from "@arckhe-hypit/executor";
+import { defineEndpoint } from "@arckhe-hypit/endpoint";
+import type { AsyncEndpoint } from "@arckhe-hypit/endpoint";
+import type { CanonicalValue, Need } from "@arckhe-hypit/protocol";
+import { mimoSpeechEndpoints, sealMimoSpeechRequest } from "@arckhe-hypit/mimo-speech";
+import { fishAudioSpeechEndpoints, sealFishAudioSpeechRequest } from "@arckhe-hypit/fishaudio-speech";
+import { elevenLabsSpeechEndpoints, sealElevenLabsSpeechRequest } from "@arckhe-hypit/elevenlabs-speech";
+import { generationTypes } from "@arckhe-hypit/generation";
+import { gptImageEndpoints, sealGptImage2Request } from "@arckhe-hypit/gpt-image";
+import { sealSeedanceRequest, seedanceEndpoints } from "@arckhe-hypit/seedance";
+import { sealSpeechEvidenceAudio, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import { whisperXCapabilities, whisperXRequestForEvidenceAudio } from "@arckhe-hypit/whisperx";
+import { portraitMattingEndpoint, sealPortraitMattingRequest } from "@arckhe-hypit/volcengine-matting";
 
 import { createHypiHubProvider, diagnoseHypiHubProvider } from "../src/provider.js";
 
@@ -290,7 +290,7 @@ test("HypiHub retains operation prices when canonical-model references are still
     },
   });
   const request = {
-    capability: { module: { name: "@hypit/gpt-image", version: "1" }, name: "gpt-image-2" },
+    capability: { module: { name: "@arckhe-hypit/gpt-image", version: "1" }, name: "gpt-image-2" },
     returns: generationTypes.imageSet,
     constraints: {
       ports: { prompt: ["A portrait."], aspectRatio: ["9:16"], resolution: ["1K"] },
@@ -342,12 +342,12 @@ test("HypiHub doctor recognizes canonical cards without legacy aliases or substi
     { id: "seedance-2-mini", endpoints: ["videos"] },
   ];
   const capabilities = [
-    { module: { name: "@hypit/gpt-image", version: "1" }, name: "gpt-image-2" },
-    { module: { name: "@hypit/seedream", version: "1" }, name: "seedream-5-lite" },
-    { module: { name: "@hypit/minimax-h3", version: "1" }, name: "minimax-h3" },
-    { module: { name: "@hypit/grok-imagine", version: "1" }, name: "grok-imagine-video" },
+    { module: { name: "@arckhe-hypit/gpt-image", version: "1" }, name: "gpt-image-2" },
+    { module: { name: "@arckhe-hypit/seedream", version: "1" }, name: "seedream-5-lite" },
+    { module: { name: "@arckhe-hypit/minimax-h3", version: "1" }, name: "minimax-h3" },
+    { module: { name: "@arckhe-hypit/grok-imagine", version: "1" }, name: "grok-imagine-video" },
     seedanceEndpoints.mini!.capability,
-    { module: { name: "@hypit/grok-imagine", version: "1" }, name: "grok-imagine-video-1.5-preview" },
+    { module: { name: "@arckhe-hypit/grok-imagine", version: "1" }, name: "grok-imagine-video-1.5-preview" },
   ];
   const diagnostics = await diagnoseHypiHubProvider({
     fetch: async () => Response.json({ data: cards }),

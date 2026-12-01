@@ -1,4 +1,4 @@
-import type { ExecutionDiagnostic } from "@hypit/hypit/endpoint";
+import type { ExecutionDiagnostic } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { killRenderTree } from "./process-tree.js";

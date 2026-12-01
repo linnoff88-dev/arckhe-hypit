@@ -6,27 +6,27 @@ import {
   link,
   sealBuildRequest,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   AuthorGraphError,
   elaborateAuthorGraph,
   sealGraphFragment,
-} from "@hypit/author";
-import type { GraphFragment } from "@hypit/author";
+} from "@arckhe-hypit/author";
+import type { GraphFragment } from "@arckhe-hypit/author";
 import type {
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   MarkupFrontendError,
   MarkupSurfaceRegistry,
   decodeMarkup,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 import type {
   StructuredElement,
   MarkupAttributeValue,
-} from "@hypit/markup";
+} from "@arckhe-hypit/markup";
 
 const laboratory = { name: "example.text-laboratory", version: "1" } as const;
 const sampleType = { module: laboratory, name: "Sample" } satisfies TypeRef;

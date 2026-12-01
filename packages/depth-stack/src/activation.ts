@@ -1,7 +1,7 @@
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
 
 import {
   decodeDepthStackLabelSurface,

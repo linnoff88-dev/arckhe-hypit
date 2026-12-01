@@ -1,7 +1,7 @@
-# `@hypit/provider-image-opencv-local`
+# `@arckhe-hypit/provider-image-opencv-local`
 
 Local OpenCV/NumPy realization of the two deterministic capabilities owned by
-`@hypit/image-operations`: `transform-image` and `compose-image`.
+`@arckhe-hypit/image-operations`: `transform-image` and `compose-image`.
 
 Transform and Compose remain separate Needs. One Provider implements both while its private Python
 interpreter shares decoding, fit, interpolation, alpha and encoding primitives. Each Need runs in a

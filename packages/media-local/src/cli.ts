@@ -1,10 +1,10 @@
-import type { CliCommandModule } from "@hypit/hypit/cli";
+import type { CliCommandModule } from "@arckhe-hypit/arckhe-hypit/cli";
 
 import { isMediaCommand, mediaCommands, runMediaCli, writeMediaHelp } from "./files.js";
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/media-local",
+  id: "@arckhe-hypit/media-local",
   commands: ["media"],
   writeRootHelp(io) {
     io.write(`\nLocal media\n  media ${mediaCommands.join(" | ")}\n  hypit media --help for exact options\n`);

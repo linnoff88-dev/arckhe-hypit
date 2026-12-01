@@ -1,4 +1,4 @@
-import type { Recipe } from "@hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/recipe";
 
 import { sealTextTemplate } from "./program.js";
 import type {

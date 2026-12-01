@@ -1,7 +1,7 @@
-import type { LoadedPackage } from "@hypit/loader";
+import type { LoadedPackage } from "@arckhe-hypit/loader";
 import { resolve } from "node:path";
 
-import { resolveProjectRoot as resolveMarkedProjectRoot } from "@hypit/project";
+import { resolveProjectRoot as resolveMarkedProjectRoot } from "@arckhe-hypit/project";
 
 import { genericCliCommandNames } from "./command.js";
 import type { CliDistribution } from "./distribution.js";

@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/provider-monid",
+  "name": "@arckhe-hypit/provider-monid",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,21 +15,21 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/runtime-local": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/runtime-local": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/endpoint": "workspace:*",
-    "@hypit/generation": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/minimax-h3": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/runtime": "workspace:*",
-    "@hypit/runtime-local": "workspace:*",
-    "@hypit/wan": "workspace:*",
-    "@hypit/seedance": "workspace:*"
+    "@arckhe-hypit/endpoint": "workspace:*",
+    "@arckhe-hypit/generation": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/minimax-h3": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/runtime": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*",
+    "@arckhe-hypit/wan": "workspace:*",
+    "@arckhe-hypit/seedance": "workspace:*"
   },
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0"
   }
 }

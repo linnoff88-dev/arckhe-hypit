@@ -39,12 +39,12 @@ test("author check keeps the default summary compact and reserves Output types f
       sourceKind: "author",
       ok: true,
       source: "/project/main.svml",
-      frontend: "@hypit/markup@1",
+      frontend: "@arckhe-hypit/markup@1",
       units: 2,
       assets: 1,
       modules: 1,
       outputCount: 1,
-      outputs: [{ name: "story", type: "@hypit/narrative@1/Narrative" }],
+      outputs: [{ name: "story", type: "@arckhe-hypit/narrative@1/Narrative" }],
     },
   } as const;
   const output = capture(human, presentation);
@@ -87,13 +87,13 @@ test("plan presents useful choices and readable requests without default graph i
       preflight: {
         ok: true,
         capabilityCount: 1,
-        capabilities: ["@hypit/media@1/inspect"],
+        capabilities: ["@arckhe-hypit/media@1/inspect"],
         diagnosticCount: 0,
         diagnostics: [],
       },
       choiceCount: 1,
       choices: [{ output: "take.video", candidate: "preview" }],
-      unreached: [{ output: "unused.image", operation: "@hypit/gpt-image@1/request-gpt-image-2" }],
+      unreached: [{ output: "unused.image", operation: "@arckhe-hypit/gpt-image@1/request-gpt-image-2" }],
     },
   } as const;
   const output = capture(human, presentation);
@@ -132,20 +132,20 @@ test("plan names the Provider and price page behind each request, and points at 
   const output = capture(human, { kind: "plan", machine: { ...base, providerRequestCount: 2, localRequestCount: 1, unresolvedRequestCount: 0, unsupportedRequestCount: 1, providers: [
     {
       request: "seedance:one",
-      capability: "@hypit/seedance@1#seedance-2-mini",
+      capability: "@arckhe-hypit/seedance@1#seedance-2-mini",
       status: "resolved",
       endpoint: "hypihub.default",
-      use: "@hypit/provider-hypihub",
+      use: "@arckhe-hypit/provider-hypihub",
       pricing: { kind: "page", url: "https://hypit.ai/commercial/pricing/" },
     },
-    { request: "media:one", capability: "@hypit/media@1#inspect", status: "resolved", endpoint: "media.local", use: "@hypit/media-local", pricing: { kind: "local" } },
-    { request: "whisper:one", capability: "@hypit/whisperx@1#whisperx-alignment", status: "resolved", endpoint: "whisperx.remote", use: "@hypit/provider-example" },
+    { request: "media:one", capability: "@arckhe-hypit/media@1#inspect", status: "resolved", endpoint: "media.local", use: "@arckhe-hypit/media-local", pricing: { kind: "local" } },
+    { request: "whisper:one", capability: "@arckhe-hypit/whisperx@1#whisperx-alignment", status: "resolved", endpoint: "whisperx.remote", use: "@arckhe-hypit/provider-example" },
     {
       request: "image:one",
-      capability: "@hypit/gpt-image@1#gpt-image-2",
+      capability: "@arckhe-hypit/gpt-image@1#gpt-image-2",
       status: "unsupported",
       endpoint: "hypihub.default",
-      use: "@hypit/provider-hypihub",
+      use: "@arckhe-hypit/provider-hypihub",
       rejections: [{
         endpoint: "hypihub.default",
         message: "transparent background is available only at 1K; requested 2K",
@@ -155,7 +155,7 @@ test("plan names the Provider and price page behind each request, and points at 
     request: "seedance:one",
     step: "video::component::presenter.generate",
     port: "request",
-    capability: "@hypit/seedance@1#seedance-2-mini",
+    capability: "@arckhe-hypit/seedance@1#seedance-2-mini",
     summary: { fields: { prompt: "42 chars", duration: 10, resolution: "720p" }, references: { image: 1 } },
     pending: [{ input: "referenceImages", record: "presenter:image", sourceStep: "presenter.generate", kind: "image" }],
   }] } });
@@ -170,31 +170,31 @@ test("plan names the Provider and price page behind each request, and points at 
   assert.doesNotMatch(output, /seedance@1#/u);
 
   const verbose = capture({ ...human, verbose: true }, { kind: "plan", machine: { ...base, providers: [
-    { request: "seedance:one", capability: "@hypit/seedance@1#seedance-2-mini", status: "ambiguous", endpoints: ["hypihub.default", "images.personal"] },
+    { request: "seedance:one", capability: "@arckhe-hypit/seedance@1#seedance-2-mini", status: "ambiguous", endpoints: ["hypihub.default", "images.personal"] },
   ] } });
   assert.match(verbose, /@hypit\/seedance@1#seedance-2-mini\n\s+hypihub\.default, images\.personal all offer it/u);
 });
 
 test("pricing presents Provider-owned material beside the corresponding Needs", () => {
   const presentation = { kind: "pricing", machine: createPricingOutput("/project/build.svrun", [{
-      request: "seedance:one", capability: "@hypit/seedance@1#seedance-2", status: "resolved",
-      endpoint: "hypihub.default", use: "@hypit/provider-hypihub",
+      request: "seedance:one", capability: "@arckhe-hypit/seedance@1#seedance-2", status: "resolved",
+      endpoint: "hypihub.default", use: "@arckhe-hypit/provider-hypihub",
       pricing: { kind: "page", url: "https://hypit.ai/commercial/pricing/" },
       pricingDocuments: [{
         source: "https://hypit.ai/v1/pricing?model=seedance-2",
         data: { model: "seedance-2", pricing: { mode: "per_second", per_second_usd: 0.1045 } },
       }],
     }, {
-      request: "image:one", capability: "@hypit/gpt-image@1#gpt-image-2", status: "resolved",
+      request: "image:one", capability: "@arckhe-hypit/gpt-image@1#gpt-image-2", status: "resolved",
       endpoint: "images.personal", use: "@studio/provider-images",
       pricing: { kind: "page", url: "https://images.example/pricing" },
     }], [{
       request: "seedance:one", step: "video::component::presenter.generate", port: "generation",
-      capability: "@hypit/seedance@1#seedance-2", endpoint: "hypihub.default",
+      capability: "@arckhe-hypit/seedance@1#seedance-2", endpoint: "hypihub.default",
       summary: { fields: { duration: 5, resolution: "720p" }, references: {} }, pending: [],
     }, {
       request: "image:one", step: "video::component::portrait.generate", port: "generation",
-      capability: "@hypit/gpt-image@1#gpt-image-2", endpoint: "images.personal", pending: [],
+      capability: "@arckhe-hypit/gpt-image@1#gpt-image-2", endpoint: "images.personal", pending: [],
     }]),
   } as const;
   const output = capture(human, presentation);
@@ -332,7 +332,7 @@ test("run check treats historical reuse as a normal summary", () => {
       ok: true,
       run: "/project/build.svrun",
       author: "/project/main.svml",
-      frontend: "@hypit/markup/run@1",
+      frontend: "@arckhe-hypit/markup/run@1",
       targetCount: 1,
       targets: ["final.video"],
       candidates: 1,

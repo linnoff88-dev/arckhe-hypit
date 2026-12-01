@@ -1,10 +1,10 @@
-import type { ModuleManifest, TypeRef } from "@hypit/hypit/protocol";
-import { captionDependency, captionTypes } from "@hypit/caption";
-import { narrativeDependency, narrativeSchema, narrativeTypes } from "@hypit/narrative";
-import { narrativeCaptionDependency, narrativeCaptionTypes } from "@hypit/narrative-caption";
-import { textDependency, textTypes } from "@hypit/hypit/text";
+import type { ModuleManifest, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { captionDependency, captionTypes } from "@arckhe-hypit/caption";
+import { narrativeDependency, narrativeSchema, narrativeTypes } from "@arckhe-hypit/narrative";
+import { narrativeCaptionDependency, narrativeCaptionTypes } from "@arckhe-hypit/narrative-caption";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const scriptModuleRef = { name: "@hypit/script", version: "1" } as const;
+export const scriptModuleRef = { name: "@arckhe-hypit/script", version: "1" } as const;
 export const narrativeType: TypeRef = narrativeTypes.narrative;
 export const narrativeSegmentRefType: TypeRef = narrativeTypes.segmentRef;
 export const narrativeSelectionType: TypeRef = narrativeTypes.selection;

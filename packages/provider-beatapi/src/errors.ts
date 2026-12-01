@@ -1,5 +1,5 @@
-import { EndpointServiceError } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, retryAfterMs } from "@hypit/hypit/endpoint/http";
+import { EndpointServiceError } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, retryAfterMs } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 
 /** BeatAPI's `{ error: { code, message, request_id, retry_after_seconds } }` envelope and terminal task errors. */
 function record(value: unknown): Record<string, unknown> | undefined {

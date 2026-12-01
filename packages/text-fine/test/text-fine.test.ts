@@ -1,4 +1,4 @@
-import { sealTimeline, timelineDependency, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -6,16 +6,16 @@ import { narrativeProjectionFixture, timelineFixture } from "../../../test/timel
 import { projectProgramWindow, projectSelectionWindow } from "../../../test/temporal-fixture.js";
 
 import { spatialComponent, videoContractManifests } from "../../../test/support/video-domain.js";
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { compositionTypes, sealComposition } from "@hypit/composition";
-import { createResolvedClosure, sealBuildRequest, start } from "@hypit/kernel";
-import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@hypit/author";
-import { compileSourceClosure } from "@hypit/compiler";
-import { compileHtmlProgram } from "@hypit/html-program";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import type { CompositableSurfaceRef, FontArtifactRef } from "@hypit/media";
-import type { NarrativeSelectionRef } from "@hypit/narrative";
-import type { ModuleManifest } from "@hypit/protocol";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { compositionTypes, sealComposition } from "@arckhe-hypit/composition";
+import { createResolvedClosure, sealBuildRequest, start } from "@arckhe-hypit/kernel";
+import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@arckhe-hypit/author";
+import { compileSourceClosure } from "@arckhe-hypit/compiler";
+import { compileHtmlProgram } from "@arckhe-hypit/html-program";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, FontArtifactRef } from "@arckhe-hypit/media";
+import type { NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
 import {
   bindAreaTextPlacement,
   bindPathTextPlacement,
@@ -40,15 +40,15 @@ import {
   textFineModuleRef,
   textFineProducers,
   textFineTypes,
-} from "@hypit/text-fine";
-import type { TextStyle } from "@hypit/text-fine";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import { recipeManifest, recipeType } from "@hypit/recipe";
-import { sealText, textComponent, textDependency, textManifest, textTypes } from "@hypit/text";
-import { MarkupSurfaceRegistry, createMarkupAuthorFrontend } from "@hypit/markup";
-import { createRecordAdmitter, TypeValidatorRegistry } from "@hypit/admission";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
+} from "@arckhe-hypit/text-fine";
+import type { TextStyle } from "@arckhe-hypit/text-fine";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeManifest, recipeType } from "@arckhe-hypit/recipe";
+import { sealText, textComponent, textDependency, textManifest, textTypes } from "@arckhe-hypit/text";
+import { MarkupSurfaceRegistry, createMarkupAuthorFrontend } from "@arckhe-hypit/markup";
+import { createRecordAdmitter, TypeValidatorRegistry } from "@arckhe-hypit/admission";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
 
 const space = sealTimeline({ id: "test-space", frameCount: 150, frameRate: { numerator: 30, denominator: 1 },
 });
@@ -130,7 +130,7 @@ function textStyle(id: string): TextStyle {
   });
 }
 
-const flowPolicy = (z: number, overrides: Partial<import("@hypit/text-fine").TextAreaFlow> = {}) => ({
+const flowPolicy = (z: number, overrides: Partial<import("@arckhe-hypit/text-fine").TextAreaFlow> = {}) => ({
   z,
   flow: {
     inlineSize: "fixed" as const, blockSize: "fixed" as const,
@@ -368,10 +368,10 @@ test("the self-described Markup Surfaces compile Style, Motion and all three spa
     entry: resolveSelfDescribedTextSource({
       id: "/project/text.svml",
       name: "text.svml",
-      text: `<?svml using="@hypit/markup@1"?>
+      text: `<?svml using="@arckhe-hypit/markup@1"?>
       <svml>
         <import as="fixture" from="example.text-inputs@1"/>
-        <import as="text" from="@hypit/text-fine@1"/>
+        <import as="text" from="@arckhe-hypit/text-fine@1"/>
         <fixture:Inputs/>
         <text:Style id="poster" recipe={editorial} font={exact-font}>
           <text:Fill color="#f8fafc"/>
@@ -631,10 +631,10 @@ test("a paragraph's source indentation is not part of its words", async () => {
   const compiled = await compileSourceClosure({
     entry: resolveSelfDescribedTextSource({
       id: "/project/text.svml", name: "text.svml",
-      text: `<?svml using="@hypit/markup@1"?>
+      text: `<?svml using="@arckhe-hypit/markup@1"?>
         <svml>
           <import as="fixture" from="example.text-inputs@1"/>
-          <import as="text" from="@hypit/text-fine@1"/>
+          <import as="text" from="@arckhe-hypit/text-fine@1"/>
           <fixture:Inputs/>
           <text:Style id="poster" recipe={editorial} font={exact-font}>
             <text:Fill color="#f8fafc"/>

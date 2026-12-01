@@ -1,9 +1,9 @@
-import { assertTimelineIdentity } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertTimelineIdentity } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   assertVisualTrackIdentity,
   sealVisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   VisualAnimation,
   VisualElement,
@@ -11,16 +11,16 @@ import type {
   VisualTextFlow,
   VisualTextTypography,
   VisualTrack,
-} from "@hypit/composition";
-import { assertFontArtifactRef } from "@hypit/media";
-import { canonicalize, isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
-import { assertSpatialFrame } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
-import { assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
-import { verifyText } from "@hypit/hypit/text";
-import type { Text } from "@hypit/hypit/text";
+} from "@arckhe-hypit/composition";
+import { assertFontArtifactRef } from "@arckhe-hypit/media";
+import { canonicalize, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertSpatialFrame } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
+import { verifyText } from "@arckhe-hypit/arckhe-hypit/text";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 
 import type {
   CommentStickerContent,

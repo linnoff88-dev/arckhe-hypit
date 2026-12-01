@@ -1,13 +1,13 @@
 import { randomUUID } from "node:crypto";
-import { BuildMachine } from "@hypit/hypit/kernel";
-import { isStreamingResourceStore } from "@hypit/hypit/runtime";
+import { BuildMachine } from "@arckhe-hypit/arckhe-hypit/kernel";
+import { isStreamingResourceStore } from "@arckhe-hypit/arckhe-hypit/runtime";
 import type {
   BuildSnapshot,
   OperationSnapshot,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { BuildExecutionSnapshot } from "./execution.js";
-import type { CommandResult } from "@hypit/hypit/protocol";
-import type { BuildResultWriter } from "@hypit/hypit/result";
+import type { CommandResult } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BuildResultWriter } from "@arckhe-hypit/arckhe-hypit/result";
 
 import type {
   CreateLocalResultWriterOptions,
@@ -55,7 +55,7 @@ export function createLocalResultWriter(
   const owner = randomUUID();
   const openWriter = async (execution: BuildExecutionSnapshot): Promise<{
     readonly writer: BuildResultWriter;
-    readonly manifest: import("@hypit/hypit/result").BuildResultManifest;
+    readonly manifest: import("@arckhe-hypit/arckhe-hypit/result").BuildResultManifest;
     close(): Promise<void>;
   }> => {
     const opened = await options.openBuildResultRepository(execution.result);
@@ -102,7 +102,7 @@ export function createLocalResultWriter(
 
   const syncResult = async (
     execution: BuildExecutionSnapshot,
-    state: import("@hypit/hypit/protocol").BuildState,
+    state: import("@arckhe-hypit/arckhe-hypit/protocol").BuildState,
   ): Promise<void> => {
     const result = await openWriter(execution);
     try {

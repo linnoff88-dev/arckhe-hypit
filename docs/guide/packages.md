@@ -15,8 +15,8 @@ interface and implementation; the execution system runs the resulting dependency
 | Model | Defines an exact generation request and its outputs | Source imports |
 | Provider Endpoint | Executes supported requests through an API or local tool | Runtime Profile |
 | Credential store | Resolves the named credentials for an Endpoint | Runtime Profile |
-| Result repository | Keeps a project's Build records and produced files | Runtime implementation; Local Runtime uses project `.hypit/results` |
-| Distribution | Supplies the executable applications and official packages | Installed `@hypit/hypit` release |
+| Result repository | Keeps a project's Build records and produced files | Runtime implementation; Local Runtime uses project `.arckhe-hypit/results` |
+| Distribution | Supplies the executable applications and official packages | Installed `@arckhe-hypit/hypit` release |
 
 For example, a Model describes a requested video, while a Provider maps that request to a service.
 A ranking component describes how a board behaves, while the renderer draws its contribution into
@@ -42,7 +42,7 @@ The consumer installs a chosen version and keeps its lockfile with the project.
 ## Installation and Source imports
 
 The Skill, executable Distribution and video project are installed and updated separately. The
-`@hypit/hypit` Distribution embeds Core, installs product-selected default author packages as ordinary
+`@arckhe-hypit/hypit` Distribution embeds Core, installs product-selected default author packages as ordinary
 npm dependencies, and exposes public extension APIs. Its selected Runtime adapters can prepare their
 declared services and other runtime materials through
 `hypit runtime up`. npm dependencies are installed with the package that owns them: Distribution
@@ -54,16 +54,16 @@ video uses those installed versions. Missing packages are reported with the info
 install them.
 
 When upgrading an existing production, read the selected release's migration notes before changing
-its executable or component dependencies. The [0.3 project migration guide](https://github.com/hypit-ai/hypit/blob/main/migrations/0.3.md)
+its executable or component dependencies. The [0.3 project migration guide](https://github.com/hypit-ai/arckhe-hypit/blob/main/migrations/0.3.md)
 covers older project syntax and usage, and links to the 0.3.1 SDK import changes. Keep existing
 material and Results while verifying the migrated work.
 
 ## Write and share an extension
 
 An external package develops against the narrow public owners it uses, such as
-`@hypit/hypit/author`, `@hypit/hypit/producer`, `@hypit/hypit/admission`,
-`@hypit/hypit/markup`, `@hypit/composition`, `@hypit/generation/model` or
-`@hypit/hypit/endpoint`. Use the selected `@hypit/hypit` release as a
+`@arckhe-hypit/arckhe-hypit/author`, `@arckhe-hypit/arckhe-hypit/producer`, `@arckhe-hypit/arckhe-hypit/admission`,
+`@arckhe-hypit/arckhe-hypit/markup`, `@arckhe-hypit/composition`, `@arckhe-hypit/generation/model` or
+`@arckhe-hypit/arckhe-hypit/endpoint`. Use the selected `@arckhe-hypit/hypit` release as a
 development dependency, compile the extension to JavaScript, and ship its own code and assets. Its
 `package.json` names an activation entry describing what it provides. The active Distribution
 supplies the public Hypit APIs when it loads the selected extension.

@@ -2,14 +2,14 @@ import { copyFile, link, mkdir, mkdtemp, readFile, rename, rm, stat } from "node
 import { tmpdir } from "node:os";
 import { dirname, extname, join, resolve } from "node:path";
 
-import type { CliIo } from "@hypit/hypit/cli";
+import type { CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
 import sharp from "sharp";
 
 import { decodeMediaFrames } from "./file-frames.js";
 import { writeFrameGrid } from "./frame-grid.js";
 import { runProcess, runProcessOutput, runProcessWithInput } from "./process.js";
-import { parseTranscriptWords, phraseRanges, wordsAt } from "@hypit/speech-evidence";
-import type { FrameWords, TranscriptWord } from "@hypit/speech-evidence";
+import { parseTranscriptWords, phraseRanges, wordsAt } from "@arckhe-hypit/speech-evidence";
+import type { FrameWords, TranscriptWord } from "@arckhe-hypit/speech-evidence";
 
 /**
  * Local views of media at chosen times and scales. Transcript annotations use the same seconds as

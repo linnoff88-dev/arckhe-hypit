@@ -7,7 +7,7 @@ import type {
   StudioTemporalInstantProjection,
   StudioTemporalRelationTrace,
   StudioTemporalRelationValue,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 import { timelineAuthorModuleRef, timelineAuthorProducers } from "./manifest.js";
 import type {

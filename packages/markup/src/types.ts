@@ -7,7 +7,7 @@ import type {
   TypeRef,
   TypedRecord,
   ValueSchema,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   AuthorComponent,
   AuthorFrontend,
@@ -19,7 +19,7 @@ import type {
   Awaitable,
   GraphFragment,
   ResolvedAuthorSourceImport,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 
 /** Decoder-local Markup text; Source identity and closure ownership stay outside the parser. */
 export type MarkupSource = {
@@ -100,7 +100,7 @@ export type RawSurfaceInput = {
   readonly openingStart: number;
   readonly contentStart: number;
   readonly attributes: Readonly<Record<string, MarkupAttributeValue>>;
-  readonly resolveAsset: (request: AuthorSourceAssetRequest) => Awaitable<import("@hypit/author").ResolvedAuthorSourceAsset>;
+  readonly resolveAsset: (request: AuthorSourceAssetRequest) => Awaitable<import("@arckhe-hypit/author").ResolvedAuthorSourceAsset>;
 };
 
 export type RawSurfaceOutput = SurfaceDecodeOutput & {
@@ -118,7 +118,7 @@ export type StructuredSurfaceInput = {
    * A component output has a ref and Type but no compile-time Record value.
    */
   readonly resolveReference: (path: string) => SurfaceResolvedReference | undefined;
-  readonly resolveAsset: (request: AuthorSourceAssetRequest) => Awaitable<import("@hypit/author").ResolvedAuthorSourceAsset>;
+  readonly resolveAsset: (request: AuthorSourceAssetRequest) => Awaitable<import("@arckhe-hypit/author").ResolvedAuthorSourceAsset>;
 };
 
 export type SurfaceResolvedReference = {
@@ -226,7 +226,7 @@ export type MarkupDecodeContext = {
   readonly registry: MarkupSurfaceRegistryLike;
   readonly resolveModule: (request: MarkupImportRequest) => ModuleRef;
   readonly sourceImports?: readonly ResolvedAuthorSourceImport[];
-  readonly resolveAsset?: (request: AuthorSourceAssetRequest) => Awaitable<import("@hypit/author").ResolvedAuthorSourceAsset>;
+  readonly resolveAsset?: (request: AuthorSourceAssetRequest) => Awaitable<import("@arckhe-hypit/author").ResolvedAuthorSourceAsset>;
 };
 
 export type MarkupDecodeResult = {

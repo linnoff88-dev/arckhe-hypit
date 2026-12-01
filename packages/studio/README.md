@@ -13,7 +13,7 @@ traces its Film or Render target back to the semantic and visual projections
 Studio can edit, runs deterministic Producers and explicitly permitted transient Needs, and composites the
 resulting Tracks with HTML renderer.
 
-`@hypit/studio/cli` exports Studio's `hypit.cli-command@1` contribution. The root CLI Host selects it
+`@arckhe-hypit/studio/cli` exports Studio's `hypit.cli-command@1` contribution. The root CLI Host selects it
 through the installed Distribution manifest; Studio does not own or wrap the Hypit executable.
 
 ```bash
@@ -21,7 +21,7 @@ cd /path/to/external-video-project
 hypit studio --run build.svrun
 ```
 
-When `--runtime` is omitted, Studio reads the resolved project's `.hypit/runtime`
+When `--runtime` is omitted, Studio reads the resolved project's `.arckhe-hypit/runtime`
 selection made by `hypit runtime use`. It does not search parent projects for a
 Profile. `--project` explicitly selects the project boundary; `--package-root`
 overrides the author package resolution root when those locations intentionally differ.
@@ -254,10 +254,10 @@ Studio profile, package scan or replacement map.
 Project packages live at `<project>/packages/<package-basename>/`. Neither the
 project nor its packages are added to the Hypit Distribution or contributor workspace.
 The Host protects exact packages physically embedded in the read-only tool Distribution.
-Other selected packages, including independently released official `@hypit/*` extensions,
+Other selected packages, including independently released official `@arckhe-hypit/*` extensions,
 resolve from the project first and use the Distribution installation only as a fallback.
-External Companions compile against `@hypit/studio-companion` and the other public `@hypit/hypit/*`
-subpaths, with `@hypit/hypit` as a development dependency. The active Distribution supplies those APIs
+External Companions compile against `@arckhe-hypit/studio-companion` and the other public `@arckhe-hypit/arckhe-hypit/*`
+subpaths, with `@arckhe-hypit/hypit` as a development dependency. The active Distribution supplies those APIs
 at runtime. Ship the Companion's compiled JavaScript with its component package.
 
 The companion owns what its Track means: matching, required same-Surface values,
@@ -316,7 +316,7 @@ render Endpoint. A separate review Run is useful only when the author wants a
 different Candidate selection. Its path and filename carry no execution
 semantics.
 
-Read [`@hypit/studio-companion`](../studio-companion/README.md) for the Companion ABI,
+Read [`@arckhe-hypit/studio-companion`](../studio-companion/README.md) for the Companion ABI,
 project activation example, value projection and Inspector declarations.
 
 ## Composition audio preview

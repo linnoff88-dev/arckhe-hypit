@@ -1,8 +1,8 @@
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 import { readFile } from "node:fs/promises";
 
-import { blobTypes } from "@hypit/hypit/blob";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 import {
   compositionDependency,
   compositionTypes,
@@ -10,21 +10,21 @@ import {
   visualTextFlowSchema,
   visualTextPaintSchema,
   visualTextTypographySchema,
-} from "@hypit/composition";
-import { mediaDependency, mediaTypes } from "@hypit/media";
+} from "@arckhe-hypit/composition";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
 import {
   visualFrameTreatmentSchema,
   mediaLayerSetSchema,
   visualTrackDependency,
   visualTrackTypes,
-} from "@hypit/visual-track";
+} from "@arckhe-hypit/visual-track";
 
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { spatialDependency, spatialFrameSchema, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { temporalInstantAttributeVocabulary } from "@hypit/temporal/markup";
-import { textDependency, textTypes } from "@hypit/hypit/text";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialDependency, spatialFrameSchema, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { temporalInstantAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",
@@ -32,7 +32,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const depthStackModuleRef = { name: "@hypit/depth-stack", version: "1" } as const;
+export const depthStackModuleRef = { name: "@arckhe-hypit/depth-stack", version: "1" } as const;
 export const depthStackTypes = {
   header: { module: depthStackModuleRef, name: "DepthStackHeader" },
   spec: { module: depthStackModuleRef, name: "DepthStackSpec" },

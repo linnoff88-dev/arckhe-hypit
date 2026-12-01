@@ -1,6 +1,6 @@
-import { compositionTypes } from "@hypit/composition";
-import type { StudioFilmCompanion } from "@hypit/studio-companion";
-import { timelineTypes } from "@hypit/timeline";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioFilmCompanion } from "@arckhe-hypit/studio-companion";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import { filmModuleRef } from "./manifest.js";
 

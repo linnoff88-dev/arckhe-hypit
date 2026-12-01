@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfacePortVocabulary, SurfaceVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfacePortVocabulary, SurfaceVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const minimaxH3ModuleRef = { name: "@hypit/minimax-h3", version: "1" } as const;
+export const minimaxH3ModuleRef = { name: "@arckhe-hypit/minimax-h3", version: "1" } as const;
 
 /**
  * What MiniMax H3 accepts is a property of the trained model, not of whichever

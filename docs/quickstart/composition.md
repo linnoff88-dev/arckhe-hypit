@@ -8,9 +8,9 @@ outputs with one Canvas and one Timeline, producing a Composition. The renderer 
 Composition into a video.
 
 ```svml
-<import as="space" from="@hypit/spatial@1"/>
-<import as="film" from="@hypit/film@1"/>
-<import as="html" from="@hypit/html-video@1"/>
+<import as="space" from="@arckhe-hypit/spatial@1"/>
+<import as="film" from="@arckhe-hypit/film@1"/>
+<import as="html" from="@arckhe-hypit/html-video@1"/>
 ```
 
 ## Assemble the Film
@@ -83,7 +83,7 @@ muxes them into the delivered file. `{final.video}` is an ordinary Resource-back
 the usual Run Target.
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="final.video"/>
@@ -107,7 +107,7 @@ still follows the selected Run, so reuse accepted media and alignment Outputs ex
 Timeline does not require speech or media:
 
 ```svml
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="animation-clock" frame-rate="30"/>
 <time:Timeline id="animation" clock={animation-clock} end="8s">

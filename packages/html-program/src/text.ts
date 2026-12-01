@@ -1,4 +1,4 @@
-import type { FontArtifactRef } from "@hypit/media";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
 import type {
   VisualColorPaint,
   VisualPathTextElement,
@@ -9,8 +9,8 @@ import type {
   VisualTextSequenceAnimation,
   VisualTextTypography,
   VisualVectorPathCommand,
-} from "@hypit/composition";
-import { canonicalStringify } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/composition";
+import { canonicalStringify } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 type TerminalTextElement = VisualTextFlowElement | VisualPathTextElement;
 

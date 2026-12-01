@@ -6,9 +6,9 @@ import {
   MemoryResourceStore,
   Executor,
   EndpointRegistry,
-} from "@hypit/executor";
-import { credentialRef } from "@hypit/runtime";
-import type { WritableCredentialStore } from "@hypit/runtime";
+} from "@arckhe-hypit/executor";
+import { credentialRef } from "@arckhe-hypit/runtime";
+import type { WritableCredentialStore } from "@arckhe-hypit/runtime";
 
 import { capabilities, createGreetingBuild, producers as greetingProducers, types } from "../../kernel/test/greeting-fixture.js";
 

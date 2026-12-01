@@ -1,10 +1,10 @@
-import { narrativeDependency, narrativeTypes } from "@hypit/narrative";
-import { narrativeTemporalDependency, narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import { speechEvidenceDependency, speechEvidenceTypes } from "@hypit/speech-evidence";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import type { ModuleManifest, ProducerRef } from "@hypit/hypit/protocol";
+import { narrativeDependency, narrativeTypes } from "@arckhe-hypit/narrative";
+import { narrativeTemporalDependency, narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import { speechEvidenceDependency, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import type { ModuleManifest, ProducerRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const speechAlignmentModuleRef = { name: "@hypit/narrative-speech-alignment", version: "1" } as const;
+export const speechAlignmentModuleRef = { name: "@arckhe-hypit/narrative-speech-alignment", version: "1" } as const;
 export const speechAlignmentProducers = {
   alignNarrative: { module: speechAlignmentModuleRef, name: "align-narrative" },
 } satisfies Record<string, ProducerRef>;

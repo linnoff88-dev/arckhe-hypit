@@ -96,7 +96,7 @@ Options remain named keyboard-operable choices. Font hints use a family availabl
 document; declaring a hint does not install or load a font or change the composition's font bytes.
 
 Font consumers opt into the referenced font producer's own Parameter Companion. The
-`@hypit/fontsource` Companion exposes the installed package as read-only context and edits only the
+`@arckhe-hypit/fontsource` Companion exposes the installed package as read-only context and edits only the
 weight and style supported by that package; it does not synthesize a global family dropdown. A
 `media:Font` file has no package Companion. Changing a shared font still changes every consumer;
 this is visible Source reuse.

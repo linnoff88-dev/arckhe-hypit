@@ -1,4 +1,4 @@
-# `@hypit/compiler`
+# `@arckhe-hypit/compiler`
 
 Domain-neutral compilation orchestration.
 
@@ -13,7 +13,7 @@ ResolvedSource + registered Frontends + registered manifests
 ```
 
 Every Author Source reaches the compiler as a `ResolvedSource` with an exact Frontend. The default
-filesystem Workspace can obtain that binding through `@hypit/source/text`; another Workspace or
+filesystem Workspace can obtain that binding through `@arckhe-hypit/source/text`; another Workspace or
 package Source export can provide it directly. The compiler has no suffix table, body bootstrap or
 entry-Frontend default. A recursively imported Source may select another Frontend through its own
 resolution authority.
@@ -24,7 +24,7 @@ embedding application must register the manifests and matching Frontend/Surface 
 has chosen to trust.
 
 `Compiler` requires the host-neutral `Workspace` contract. The reference CLI explicitly selects
-`@hypit/workspace/node`, where every recursive Source import is confined to the canonical root
+`@arckhe-hypit/workspace/node`, where every recursive Source import is confined to the canonical root
 that owns the importing SourceUnit, symlink escapes are rejected and each edge is locked to the
 first bytes read for that compilation. The Host may explicitly mount another Source root; the
 Compiler sees only the resulting Workspace units and does not know whether that root came from an

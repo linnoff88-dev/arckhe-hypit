@@ -1,13 +1,13 @@
-import { timelineTypes } from "@hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
-import { blobTypes } from "@hypit/hypit/blob";
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation, GraphFragment } from "@hypit/hypit/author";
-import { mediaTypes } from "@hypit/media";
-import { visualTrackProducers, visualTrackTypes } from "@hypit/visual-track";
-import { spatialTypes } from "@hypit/spatial";
-import { temporalTypes } from "@hypit/temporal";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation, GraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { visualTrackProducers, visualTrackTypes } from "@arckhe-hypit/visual-track";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { depthStackProducers, depthStackTypes } from "./manifest.js";
 

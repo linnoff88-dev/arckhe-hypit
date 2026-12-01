@@ -1,8 +1,8 @@
-# `@hypit/markup`
+# `@arckhe-hypit/markup`
 
 Official XML-like Author Frontend normally used by `.svml` source units. The suffix has no parser
 authority. Hypit's default self-described text adapter selects this Frontend with
-`<?svml using="@hypit/markup@1"?>`; another Workspace can bind it directly. Markup owns only the `<svml>` envelope,
+`<?svml using="@arckhe-hypit/markup@1"?>`; another Workspace can bind it directly. Markup owns only the `<svml>` envelope,
 the leading Import Prologue, namespace binding, generic structured elements and dispatch to
 package-owned Markup Surface facets.
 
@@ -12,9 +12,9 @@ Manifest contains no XML or parser fact. The current registry is for trusted off
 sandbox for third-party parser code.
 
 ```svml
-<?svml using="@hypit/markup@1"?>
+<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import from="@hypit/script@1"/>
+  <import from="@arckhe-hypit/script@1"/>
   <import as="recipes" source="./recipes.svs"/>
 
   <script id="story">
@@ -72,11 +72,11 @@ Markup validates source ranges, duplicate identities, Facet-declared Record type
 Fragment references. It strips diagnostic ranges before sealing one `hypit.author-module@1`, so
 source reflow does not change author semantics. It does not expand Fragments while reading the
 body. Surface handlers can resolve references through the scoped decoder context described above;
-after all drafts are collected, `@hypit/author` resolves their graph wiring and emits the Core
+after all drafts are collected, `@arckhe-hypit/author` resolves their graph wiring and emits the Core
 Graph. That later graph pass does not make future authored Records available to an earlier decoder.
 
 Direct `decodeMarkup()` calls require every source import to be supplied as an already resolved
-namespace. The reference `compileSourceClosure()` orchestration in `@hypit/compiler` recursively
+namespace. The reference `compileSourceClosure()` orchestration in `@arckhe-hypit/compiler` recursively
 discovers those SourceUnits. Each dependency arrives with its own resolved Frontend; Markup never
 chooses a dependency parser. The compiler decodes dependencies first and then calls Markup
 with their locked public exports. Markup itself never reads a file or guesses a Frontend.

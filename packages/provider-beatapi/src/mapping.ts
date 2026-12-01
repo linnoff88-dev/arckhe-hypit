@@ -1,11 +1,11 @@
-import type { ModuleRef } from "@hypit/hypit/protocol";
-import type { GenerationWireMapping } from "@hypit/generation";
+import type { ModuleRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { GenerationWireMapping } from "@arckhe-hypit/generation";
 
-const SEEDANCE: ModuleRef = { name: "@hypit/seedance", version: "1" };
-const MINIMAX: ModuleRef = { name: "@hypit/minimax-h3", version: "1" };
-const GROK: ModuleRef = { name: "@hypit/grok-imagine", version: "1" };
-const GPT_IMAGE: ModuleRef = { name: "@hypit/gpt-image", version: "1" };
-const NANO_BANANA: ModuleRef = { name: "@hypit/nano-banana", version: "1" };
+const SEEDANCE: ModuleRef = { name: "@arckhe-hypit/seedance", version: "1" };
+const MINIMAX: ModuleRef = { name: "@arckhe-hypit/minimax-h3", version: "1" };
+const GROK: ModuleRef = { name: "@arckhe-hypit/grok-imagine", version: "1" };
+const GPT_IMAGE: ModuleRef = { name: "@arckhe-hypit/gpt-image", version: "1" };
+const NANO_BANANA: ModuleRef = { name: "@arckhe-hypit/nano-banana", version: "1" };
 
 /**
  * BeatAPI model aliases and the body fields each one documents. One alias serves every input mode,

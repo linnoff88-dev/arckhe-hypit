@@ -1,5 +1,5 @@
-import type { Facet } from "@hypit/facet";
-import type { ModuleManifest } from "@hypit/protocol";
+import type { Facet } from "@arckhe-hypit/facet";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
 
 /** Semantic Module declaration carried by one physical package. */
 export type ModuleContribution = {

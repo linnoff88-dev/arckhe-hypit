@@ -1,14 +1,14 @@
 import { projectProgramWindow } from "../../../test/temporal-fixture.js";
-import { sealTimeline } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { sealTimeline } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { CaptionProgram, CaptionTiming } from "@hypit/caption";
-import type { FontArtifactRef } from "@hypit/media";
-import { captionDocument, parseScript } from "@hypit/script";
-import type { RegionEvidence } from "@hypit/region-evidence";
-import type { Recipe } from "@hypit/recipe";
+import type { CaptionProgram, CaptionTiming } from "@arckhe-hypit/caption";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { captionDocument, parseScript } from "@arckhe-hypit/script";
+import type { RegionEvidence } from "@arckhe-hypit/region-evidence";
+import type { Recipe } from "@arckhe-hypit/recipe";
 
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import {
@@ -324,7 +324,7 @@ function unevenChineseCaption(properties: Recipe["properties"] = {}) {
   return { track, windows };
 }
 
-function numericStyleAt(element: import("@hypit/composition").VisualElement, frame: number, name: string): number {
+function numericStyleAt(element: import("@arckhe-hypit/composition").VisualElement, frame: number, name: string): number {
   const frames = element.animation!.keyframes;
   const left = [...frames].reverse().find((item) => item.atFrame <= frame)!;
   const right = frames.find((item) => item.atFrame > frame) ?? left;
@@ -442,10 +442,10 @@ test("Caption handoff follows placed time and retains simultaneous spoken envelo
 
 test("Caption Surface wires one Timeline to both ordinary and tracked-region rendering", async () => {
   const { decodeFineCaptionTrackSurface } = await import("../src/surface.js");
-  const { timelineTypes } = await import("@hypit/timeline");
-  const { captionTypes } = await import("@hypit/caption");
-  const { regionEvidenceTypes } = await import("@hypit/region-evidence");
-  const { spatialTypes } = await import("@hypit/spatial");
+  const { timelineTypes } = await import("@arckhe-hypit/timeline");
+  const { captionTypes } = await import("@arckhe-hypit/caption");
+  const { regionEvidenceTypes } = await import("@arckhe-hypit/region-evidence");
+  const { spatialTypes } = await import("@arckhe-hypit/spatial");
   const types = { timeline: timelineTypes.timeline, document: captionTypes.document,
     timing: captionTypes.timing, within: spatialTypes.frame, program: captionTypes.program, regions: regionEvidenceTypes.evidence };
   for (const tracking of [false, true]) {
@@ -517,12 +517,12 @@ test("Caption time windows select presentation, while Role filters preserve simu
 
 test("Caption Uses are either unbounded or consume one declared Window", async () => {
   const { decodeFineCaptionTrackSurface } = await import("../src/surface.js");
-  const { parseStructuredElement } = await import("@hypit/markup");
-  const { timelineTypes } = await import("@hypit/timeline");
-  const { captionTypes } = await import("@hypit/caption");
-  const { temporalTypes } = await import("@hypit/temporal");
-  const { spatialTypes } = await import("@hypit/spatial");
-  const refs: Record<string, import("@hypit/protocol").TypeRef> = { timeline: timelineTypes.timeline, document: captionTypes.document,
+  const { parseStructuredElement } = await import("@arckhe-hypit/markup");
+  const { timelineTypes } = await import("@arckhe-hypit/timeline");
+  const { captionTypes } = await import("@arckhe-hypit/caption");
+  const { temporalTypes } = await import("@arckhe-hypit/temporal");
+  const { spatialTypes } = await import("@arckhe-hypit/spatial");
+  const refs: Record<string, import("@arckhe-hypit/protocol").TypeRef> = { timeline: timelineTypes.timeline, document: captionTypes.document,
     timing: captionTypes.timing, within: spatialTypes.frame,
     style: captionTypes.style, window: temporalTypes.window, instant: temporalTypes.instant };
   const decode = async (body:string,extra="") => decodeFineCaptionTrackSurface({sourceName:"caption.svml",

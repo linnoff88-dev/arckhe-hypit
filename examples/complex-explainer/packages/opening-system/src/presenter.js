@@ -1,18 +1,18 @@
-import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, optionalTextAttribute, textAttribute } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { compositionTypes, sealVisualTrack } from "@hypit/composition";
-import { mediaTypes, verifySynchronizedMedia } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalTypes, assertTemporalWindowFor } from "@hypit/temporal";
+import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, optionalTextAttribute, textAttribute } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes, sealVisualTrack } from "@arckhe-hypit/composition";
+import { mediaTypes, verifySynchronizedMedia } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalTypes, assertTemporalWindowFor } from "@arckhe-hypit/temporal";
 import {
   resolveTemporalWindowReference,
   resolveTemporalContext,
   temporalWindowAttributeNames,
   temporalWindowAttributeVocabulary,
-} from "@hypit/temporal/markup";
-import { timelineTypes } from "@hypit/timeline";
+} from "@arckhe-hypit/temporal/markup";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 import {
   appendVisualClip,
   appendTimedMediaLayer,
@@ -25,7 +25,7 @@ import {
   visualMaterialKeys,
   projectVisualTrack,
   visualTrackTypes,
-} from "@hypit/visual-track";
+} from "@arckhe-hypit/visual-track";
 
 const input = (name) => ({ kind: "fragment-input", name });
 const operation = (id) => ({ kind: "fragment-operation", operation: id });

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { adjustScriptMoment, adjustScriptSelection, captionDocument, narrativeValue, parseScript } from "@hypit/script";
+import { adjustScriptMoment, adjustScriptSelection, captionDocument, narrativeValue, parseScript } from "@arckhe-hypit/script";
 
 const fixtures = [
   '<one><HOST>“Hello,” world{emphasis}! @{beat!}</one>',

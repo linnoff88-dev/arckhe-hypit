@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/credential-store-local",
+  "name": "@arckhe-hypit/credential-store-local",
   "version": "0.1.1",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -16,13 +16,13 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.0",
-    "@hypit/runtime-local": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.0",
+    "@arckhe-hypit/runtime-local": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/atomic-file": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/runtime": "workspace:*",
-    "@hypit/runtime-local": "workspace:*"
+    "@arckhe-hypit/atomic-file": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/runtime": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*"
   }
 }

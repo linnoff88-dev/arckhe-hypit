@@ -1,8 +1,8 @@
 import { terminalSetup } from "./terminal.js";
 import { scene_styles } from "./scene-styles.js";
-import { sealVisualTrack } from "@hypit/composition";
-import { htmlVisual } from "@hypit/html-program";
-import { assertTemporalWindowFor } from "@hypit/temporal";
+import { sealVisualTrack } from "@arckhe-hypit/composition";
+import { htmlVisual } from "@arckhe-hypit/html-program";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
 const styles = (o) => Object.entries(o).map(([name, value]) => ({ name, value }));
 export function scene(t, within, w, font, o, html, css, setup, events, entries, extra = {}) {
   assertTemporalWindowFor(w, { subjectId: o.id, timeline: t });

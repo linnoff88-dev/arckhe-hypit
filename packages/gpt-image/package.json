@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/gpt-image",
+  "name": "@arckhe-hypit/gpt-image",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,28 +15,28 @@
     "README.md"
   ],
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0",
-    "@hypit/image-operations": "workspace:^0.2.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0",
+    "@arckhe-hypit/image-operations": "workspace:^0.2.0"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/generation": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/narrative": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/run": "workspace:*",
-    "@hypit/seedance": "workspace:*",
-    "@hypit/spatial": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/timeline": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/generation": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/narrative": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/run": "workspace:*",
+    "@arckhe-hypit/seedance": "workspace:*",
+    "@arckhe-hypit/spatial": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*"
   }
 }

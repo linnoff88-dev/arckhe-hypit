@@ -3,7 +3,7 @@ import type {
   RuntimeController,
   RuntimeWorkerLaunch,
 } from "./host-api.js";
-import { hypitHostStateRoot } from "@hypit/hypit/cli";
+import { hypitHostStateRoot } from "@arckhe-hypit/arckhe-hypit/cli";
 import { resolve } from "node:path";
 import { superviseBuilds } from "./supervisor.js";
 

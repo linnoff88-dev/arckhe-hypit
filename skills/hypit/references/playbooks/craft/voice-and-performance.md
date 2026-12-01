@@ -162,9 +162,9 @@ B-roll or graphics happen to hide a visible performance. Use Voice Design to est
 reusable voice and Voice Clone to perform the actual Segment; the casting sample and the finished
 delivery have different jobs.
 
-Each vendor's speech models are one package with its own Source import: `@hypit/mimo-speech`
-(Xiaomi MiMo Voice Design and Voice Clone), `@hypit/fishaudio-speech` (Fish Audio Voice Design and
-Voice Clone) and `@hypit/elevenlabs-speech` (ElevenLabs Voice Design). Use `hypit vocabulary` with a
+Each vendor's speech models are one package with its own Source import: `@arckhe-hypit/mimo-speech`
+(Xiaomi MiMo Voice Design and Voice Clone), `@arckhe-hypit/fishaudio-speech` (Fish Audio Voice Design and
+Voice Clone) and `@arckhe-hypit/elevenlabs-speech` (ElevenLabs Voice Design). Use `hypit vocabulary` with a
 package name for its author Surfaces. A voice reference designed by one package is an ordinary audio
 Resource that another package's Voice Clone accepts. The Source chooses those model semantics; the
 Runtime Profile independently chooses the Endpoint that can perform them.

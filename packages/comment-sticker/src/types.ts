@@ -1,7 +1,7 @@
-import type { FrameSpan } from "@hypit/composition";
-import type { FontArtifactRef } from "@hypit/media";
-import type { BlobRef } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
+import type { FrameSpan } from "@arckhe-hypit/composition";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 export type CommentStickerTextStyle = {
   readonly fonts: readonly FontArtifactRef[];

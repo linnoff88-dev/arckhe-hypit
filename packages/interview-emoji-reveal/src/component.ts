@@ -1,10 +1,10 @@
-import type { Timeline } from "@hypit/timeline";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, StoredValue } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 import { emojiRevealProducers, emojiRevealTypes } from "./manifest.js";
 import { appendEmojiRevealItem, appendPresetEmojiRevealItem, assertEmojiRevealProgram, createEmojiRevealSet, finalizeEmojiReveal, renderEmojiReveal } from "./program.js";

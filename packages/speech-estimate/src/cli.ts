@@ -1,9 +1,9 @@
 import { readFile, stat } from "node:fs/promises";
 import { resolve } from "node:path";
 
-import { loadDiscoveredSourcePackages } from "@hypit/hypit/cli";
-import type { CliApplicationContext, CliCommandModule, CliIo } from "@hypit/hypit/cli";
-import { sealText } from "@hypit/hypit/text";
+import { loadDiscoveredSourcePackages } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CliApplicationContext, CliCommandModule, CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
+import { sealText } from "@arckhe-hypit/arckhe-hypit/text";
 
 import {
   countSpeechEstimateUnits,
@@ -74,7 +74,7 @@ async function segmentSpeech(
   const compiled = await compiler.compileResolvedSource(workspace.entry, workspace);
   const suffix = `.segment.${segment}.speech`;
   const record = compiled.program.records.find((item) =>
-    item.type.module.name === "@hypit/text" && item.type.name === "Text" && item.id.endsWith(suffix));
+    item.type.module.name === "@arckhe-hypit/text" && item.type.name === "Text" && item.id.endsWith(suffix));
   assert(record !== undefined, `${source} declares no Segment ${segment} with speech; Segments are named by the Script's <segment id>`);
   assert(record.value.kind === "inline", `Segment ${segment} speech is not an inline Text`);
   const text = (record.value.value as { readonly value?: unknown } | null)?.value;
@@ -139,7 +139,7 @@ export async function runEstimateCli(
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/speech-estimate",
+  id: "@arckhe-hypit/speech-estimate",
   commands: ["estimate"],
   writeRootHelp(io) { io.write("\nSpeech estimation\n  estimate\n  hypit estimate --help for inputs and delivery options\n"); },
   writeHelp(_argv, io) { writeEstimateHelp(io); },

@@ -9,10 +9,10 @@ import {
   planBuild,
   sealCompiledGraph,
   sealRecord,
-} from "@hypit/kernel";
-import { sealGraphFragment } from "@hypit/author";
-import type { CompiledSourceClosure } from "@hypit/author";
-import type { BuildState, ModuleManifest, ProducerRef, TypeRef } from "@hypit/protocol";
+} from "@arckhe-hypit/kernel";
+import { sealGraphFragment } from "@arckhe-hypit/author";
+import type { CompiledSourceClosure } from "@arckhe-hypit/author";
+import type { BuildState, ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/protocol";
 import {
   compileRunSource,
   createRunFragmentFacet,
@@ -20,9 +20,9 @@ import {
   resolveRunDocument,
   RunFragmentRegistry,
   RunFrontendRegistry,
-} from "@hypit/run";
-import { parseRunDocument, runMarkupFrontend } from "@hypit/markup/run";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/run";
+import { parseRunDocument, runMarkupFrontend } from "@arckhe-hypit/markup/run";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 
 const moduleRef = { name: "example.run", version: "1" } as const;
 const promptType = { module: moduleRef, name: "Prompt" } satisfies TypeRef;
@@ -114,7 +114,7 @@ async function compileDocument(body: string) {
   return await compileRunSource(resolveSelfDescribedTextSource({
     id: "/project/build.svrun",
     name: "build.svrun",
-    text: `<?svml using="@hypit/markup/run@1"?>\n${body}`,
+    text: `<?svml using="@arckhe-hypit/markup/run@1"?>\n${body}`,
   }), frontends);
 }
 
@@ -129,7 +129,7 @@ test("Run Markup compilation consumes decode output without repeating package di
   const compiled = await compileRunSource(resolveSelfDescribedTextSource({
     id: "/project/build.svrun",
     name: "build.svrun",
-    text: `<?svml using="@hypit/markup/run@1"?>\n<svrun version="1"><author source="./main.svml"/><target output="left"/></svrun>`,
+    text: `<?svml using="@arckhe-hypit/markup/run@1"?>\n<svrun version="1"><author source="./main.svml"/><target output="left"/></svrun>`,
   }), frontends);
   assert.equal(compiled.document.targets[0]?.output, "left");
 });
@@ -231,7 +231,7 @@ test("a source file is an ordinary Blob Candidate", async () => {
   const compiled = await compileDocument(`<svrun version="1">
     <author source="./main.svml"/>
     <target output="left"/>
-    <file id="approved" type="@hypit/blob@1#Blob" from="./approved.mp4" media-type="video/mp4"/>
+    <file id="approved" type="@arckhe-hypit/blob@1#Blob" from="./approved.mp4" media-type="video/mp4"/>
     <satisfy output="left" candidate="approved"/>
   </svrun>`);
   const compilation = fixture();
@@ -240,7 +240,7 @@ test("a source file is an ordinary Blob Candidate", async () => {
     fragments: new RunFragmentRegistry(),
   });
   assert.equal(run.graph.candidates.length, 1);
-  assert.equal(run.graph.candidates[0]?.type.module.name, "@hypit/blob");
+  assert.equal(run.graph.candidates[0]?.type.module.name, "@arckhe-hypit/blob");
   assert.equal(run.graph.candidates[0]?.type.name, "Blob");
   assert.deepEqual(run.candidateSources[run.graph.candidates[0]!.id], {
     kind: "file",

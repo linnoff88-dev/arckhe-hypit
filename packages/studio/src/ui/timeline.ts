@@ -1,6 +1,6 @@
 import { userText, uiAttribute, uiText, uiAttr } from "./i18n.js";
 import type { StudioSnapshot } from "../shared.js";
-import type { StudioEditHandle } from "@hypit/studio-companion";
+import type { StudioEditHandle } from "@arckhe-hypit/studio-companion";
 import { icon, setIcon } from "./icons.js";
 import { mountMaterialPreview } from "./material-preview.js";
 import type { State, Store } from "./selection.js";

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { GenerationArtifactUrlResolver } from "@hypit/generation";
-import type { EndpointSupport } from "@hypit/endpoint";
-import type { BlobRef, CanonicalValue } from "@hypit/protocol";
+import type { GenerationArtifactUrlResolver } from "@arckhe-hypit/generation";
+import type { EndpointSupport } from "@arckhe-hypit/endpoint";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/protocol";
 
 import { hypiHubRoutes } from "../src/routes.js";
 import type { HypiHubRoute } from "../src/routes.js";
@@ -234,7 +234,7 @@ test("HypiHub MiMo Speech mappings use the public audio speech fields", async ()
 });
 
 test("Seedance person metadata reaches resource transport without changing video request fields", async () => {
-  for (const route of hypiHubRoutes.filter((item) => item.capability.module.name === "@hypit/seedance")) {
+  for (const route of hypiHubRoutes.filter((item) => item.capability.module.name === "@arckhe-hypit/seedance")) {
     for (const port of ["referenceImage", "referenceVideo", "firstFrame", "lastFrame"] as const) {
       for (const flag of [true, false]) {
         const fields = { personReference: flag };

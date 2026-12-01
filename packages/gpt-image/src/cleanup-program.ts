@@ -1,6 +1,6 @@
-import { sealImageTransformProgram } from "@hypit/image-operations";
+import { sealImageTransformProgram } from "@arckhe-hypit/image-operations";
 
-/** The package-owned cleanup recipe used by `@hypit/gpt-image/clean@1`. */
+/** The package-owned cleanup recipe used by `@arckhe-hypit/gpt-image/clean@1`. */
 export const gptImageCleanupProgram = sealImageTransformProgram({
   operations: [{
     kind: "denoise",

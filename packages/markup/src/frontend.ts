@@ -1,10 +1,10 @@
-import { canonicalStringify } from "@hypit/protocol";
-import { decodeSourceText } from "@hypit/source";
+import { canonicalStringify } from "@arckhe-hypit/protocol";
+import { decodeSourceText } from "@arckhe-hypit/source";
 import type {
   ModuleRef,
   ResolvedModule,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   AuthorComponent,
   AuthorElementProvenanceDraft,
@@ -12,7 +12,7 @@ import type {
   AuthorSourceIdentity,
   AuthorValueRef,
   GraphFragment,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 
 import { MarkupFrontendError } from "./error.js";
 import {
@@ -37,7 +37,7 @@ import type {
   MarkupImportRequest,
   StructuredElement,
 } from "./types.js";
-export const markupAuthorFrontendId = "@hypit/markup@1";
+export const markupAuthorFrontendId = "@arckhe-hypit/markup@1";
 
 type BoundSurface = {
   readonly tag: string;
@@ -204,7 +204,7 @@ export async function decodeMarkup(source: MarkupSource, context: MarkupDecodeCo
         name,
         id,
       }))),
-      inputs: Object.entries(element.attributes).flatMap(([name, value]): readonly import("@hypit/author").AuthorInputProvenanceDraft[] => {
+      inputs: Object.entries(element.attributes).flatMap(([name, value]): readonly import("@arckhe-hypit/author").AuthorInputProvenanceDraft[] => {
         const range = element.attributeValueRanges?.[name];
         if (range === undefined) return [];
         if (typeof value === "string") return [{ name, range: { ...range }, kind: "literal" as const }];

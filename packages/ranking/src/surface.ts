@@ -1,13 +1,13 @@
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { assertEmptyElement as empty, assertAttributes as allowed, localName, textAttribute as text, optionalTextAttribute as optionalText, type StructuredElement, type StructuredSurfaceHandler, type SurfaceRecordDraft, type SurfaceResolvedReference, type MarkupAttributeValue } from "@hypit/hypit/markup";
-import { sameType, type CanonicalValue, type TypeRef } from "@hypit/hypit/protocol";
-import { mediaTypes } from "@hypit/media";
-import type { FontArtifactRef, FontStackRef } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { textTypes } from "@hypit/hypit/text";
-import { resolveTemporalInstantReference, resolveTemporalWindowReference, temporalInstantAttributeNames } from "@hypit/temporal/markup";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { assertEmptyElement as empty, assertAttributes as allowed, localName, textAttribute as text, optionalTextAttribute as optionalText, type StructuredElement, type StructuredSurfaceHandler, type SurfaceRecordDraft, type SurfaceResolvedReference, type MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType, type CanonicalValue, type TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { FontArtifactRef, FontStackRef } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import { resolveTemporalInstantReference, resolveTemporalWindowReference, temporalInstantAttributeNames } from "@arckhe-hypit/temporal/markup";
 
 import { createRankingFragment } from "./fragment.js";
 import type { RankingFragmentItem, RankingFragmentSound } from "./fragment.js";

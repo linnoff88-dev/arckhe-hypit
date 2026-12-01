@@ -27,7 +27,7 @@ async function fixture(command = "greet"): Promise<{
   await mkdir(distribution, { recursive: true });
   await mkdir(extension, { recursive: true });
   await writeFile(join(distribution, "package.json"), JSON.stringify({
-    name: "@hypit/hypit", version: "0.3.0", hypit: { cli: { use: [] } },
+    name: "@arckhe-hypit/hypit", version: "0.3.0", hypit: { cli: { use: [] } },
   }));
   await writeFile(join(project, "package.json"), JSON.stringify({
     name: "example", private: true, devDependencies: { "@acme/tools": "1.2.3" },

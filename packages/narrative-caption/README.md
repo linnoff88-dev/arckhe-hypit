@@ -1,6 +1,6 @@
 # Narrative Caption
 
-`@hypit/narrative-caption` is the explicit adapter between source-neutral Caption content and
+`@arckhe-hypit/narrative-caption` is the explicit adapter between source-neutral Caption content and
 Narrative time. It owns `NarrativeCaptionBinding` and projects that relation through one explicit
 `NarrativeProjection` to complete, flat, absolute `CaptionTiming`. Binding joins by Unit and Token
 identities rather than array position. Missing Units, Tokens or Boundaries fail with their complete

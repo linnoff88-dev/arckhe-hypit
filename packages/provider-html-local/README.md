@@ -1,9 +1,9 @@
-# @hypit/provider-html-local
+# @arckhe-hypit/provider-html-local
 
 Trusted local implementation of:
 
-- `@hypit/html-program@1#rasterize-visual` → `TimelineVisual`;
-- `@hypit/html-program@1#rasterize-frames` → ordered PNG BlobRefs.
+- `@arckhe-hypit/html-program@1#rasterize-visual` → `TimelineVisual`;
+- `@arckhe-hypit/html-program@1#rasterize-frames` → ordered PNG BlobRefs.
 
 The Provider consumes the typed `HtmlProgram` directly. It serves the staged
 program to independent Puppeteer/Chrome processes, applies absolute integer
@@ -12,7 +12,7 @@ video frames with FFmpeg, captures PNG pixels through Chrome DevTools Protocol,
 and streams ordered frames into one H.264 encoder. It has no external HTML video
 engine or producer dependency.
 
-Filesystem staging is private to this local Provider. `@hypit/html-program`
+Filesystem staging is private to this local Provider. `@arckhe-hypit/html-program`
 retains only the portable program and its pure materialization function; it
 does not expose a Node project/staging subpath for hypothetical executors.
 Inspection of staged Compositable Surface files and probing the selected media
@@ -32,7 +32,7 @@ The Endpoint facet is `rasterize`. Runtime configuration owns deployment policy:
 - optional process/stage deadlines and byte budgets.
 
 The package recommendation is stored as `hypit.htmlBrowser.version`. Managed
-Chrome defaults to `~/.cache/hypit/html-rasterizer/chrome`; its ManagedProgram
+Chrome defaults to `~/.cache/arckhe-hypit/html-rasterizer/chrome`; its ManagedProgram
 state is stored below `.hypit-html-browser-program`. Browser installation occurs
 only through explicit Runtime preparation:
 
@@ -81,7 +81,7 @@ edits intentionally fall back to whole-document inspection.
 ## Direct use
 
 ```ts
-import { rasterizeHtmlProgram } from "@hypit/provider-html-local";
+import { rasterizeHtmlProgram } from "@arckhe-hypit/provider-html-local";
 
 const visual = await rasterizeHtmlProgram(
   { program, range: { startFrame: 240, endFrameExclusive: 360 } },
@@ -90,5 +90,5 @@ const visual = await rasterizeHtmlProgram(
 ```
 
 Omit `range` for the complete program. Audio is not part of this result;
-`@hypit/media-local` and the author assembly prepare audio and mux the
+`@arckhe-hypit/media-local` and the author assembly prepare audio and mux the
 final artifact.

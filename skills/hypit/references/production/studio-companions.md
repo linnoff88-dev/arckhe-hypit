@@ -170,7 +170,7 @@ all through normal compilation. A separate offset remains a separate local decis
 ## Load it with the project package
 
 Keep the Companion separate from the component's Producers. External packages declare and import
-`@hypit/studio-companion` alongside relevant public `@hypit/hypit/*` APIs, with the Distribution as
+`@arckhe-hypit/studio-companion` alongside relevant public `@arckhe-hypit/arckhe-hypit/*` APIs, with the Distribution as
 their framework development dependency. Add `createStudioTrackCompanionFacet(companions)` to the
 existing activation's `facets`, retaining its author and producer contributions. Ship the compiled
 Companion through the package's normal activation entry.
@@ -178,7 +178,7 @@ Companion through the package's normal activation entry.
 The Source-selected package activates its Companion. Restart Studio after changing package code
 or activation. Ordinary Source and Recipe edits recompile within the current session.
 
-Use the installed `@hypit/studio-companion` package README for the complete minimal Companion and
+Use the installed `@arckhe-hypit/studio-companion` package README for the complete minimal Companion and
 activation example. The Studio and Temporal package documentation own field declarations and exact
 time-form behavior. Caption Fine and Visual Track are default examples of Cue content with Style
 Uses and ordinary visual Clip occurrences. Ranking demonstrates persistent events only when that

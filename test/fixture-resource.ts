@@ -1,4 +1,4 @@
-import type { ResourceId } from "@hypit/protocol";
+import type { ResourceId } from "@arckhe-hypit/protocol";
 
 /** Test-only resource identity. It is readable and intentionally unrelated to byte content. */
 export function fixtureResource(value: unknown): ResourceId {

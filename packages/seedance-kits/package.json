@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/seedance-kits",
+  "name": "@arckhe-hypit/seedance-kits",
   "version": "0.1.1",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -18,7 +18,7 @@
     "README.md"
   ],
   "devDependencies": {
-    "@hypit/recipe": "workspace:*",
-    "@hypit/text": "workspace:*"
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*"
   }
 }

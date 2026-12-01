@@ -1,12 +1,12 @@
-import { mediaTypes, sealSynchronizedMedia } from "@hypit/media";
-import { parseStructuredElement } from "@hypit/markup";
-import type { SurfaceResolvedReference } from "@hypit/markup";
-import { narrativeTypes } from "@hypit/narrative";
-import type { Narrative } from "@hypit/narrative";
-import { narrativeTemporalProducers } from "@hypit/narrative-temporal";
-import { sealSpeechEvidenceAudio } from "@hypit/speech-evidence";
-import type { SpeechEvidenceAudio } from "@hypit/speech-evidence";
-import { temporalTypes } from "@hypit/temporal";
+import { mediaTypes, sealSynchronizedMedia } from "@arckhe-hypit/media";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { narrativeTypes } from "@arckhe-hypit/narrative";
+import type { Narrative } from "@arckhe-hypit/narrative";
+import { narrativeTemporalProducers } from "@arckhe-hypit/narrative-temporal";
+import { sealSpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
+import type { SpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -17,7 +17,7 @@ import {
   whisperXComponent,
   verifyWhisperXAlignmentRequest,
   parseWhisperXLanguage,
-} from "@hypit/whisperx";
+} from "@arckhe-hypit/whisperx";
 
 function evidenceAudio(): SpeechEvidenceAudio {
   return sealSpeechEvidenceAudio({

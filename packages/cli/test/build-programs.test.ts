@@ -4,9 +4,9 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 
-import { FileBuildResultRepository } from "@hypit/result/node";
-import { createRunFrontendFacet } from "@hypit/run";
-import { createProducerPackageFacet } from "@hypit/producer";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
+import { createRunFrontendFacet } from "@arckhe-hypit/run";
+import { createProducerPackageFacet } from "@arckhe-hypit/producer";
 
 import { runCli as runCliEngine } from "../src/main.js";
 import { commandHint } from "../src/command-hint.js";
@@ -37,7 +37,7 @@ function distribution(
       contribution: {
         format: "hypit.package@1",
         facets: [createRunFrontendFacet({
-        id: "@hypit/markup/run@1",
+        id: "@arckhe-hypit/markup/run@1",
         discover: () => ({ author: { source: authorSource }, imports: [] }),
         decode: () => ({ document: {
           format: "hypit.run-document@1",
@@ -59,7 +59,7 @@ function distribution(
       openEntry: async (path: string) => {
         const source = async (name: string) => ({
           unit: { id: name, name, bytes: new TextEncoder().encode(await readFile(name, "utf8")) },
-          frontend: name.endsWith(".svrun") ? "@hypit/markup/run@1" : "@hypit/markup@1",
+          frontend: name.endsWith(".svrun") ? "@arckhe-hypit/markup/run@1" : "@arckhe-hypit/markup@1",
         });
         return {
           entry: await source(path),
@@ -163,7 +163,7 @@ function distribution(
 async function runSource(): Promise<string> {
   const root = await mkdtemp(join(tmpdir(), "hypit-build-programs-"));
   const path = join(root, "build.svrun");
-  await writeFile(path, '<?svml using="@hypit/markup/run@1"?>\n<svrun/>\n', "utf8");
+  await writeFile(path, '<?svml using="@arckhe-hypit/markup/run@1"?>\n<svrun/>\n', "utf8");
   await writeFile(join(root, "main.svml"), "author", "utf8");
   return path;
 }

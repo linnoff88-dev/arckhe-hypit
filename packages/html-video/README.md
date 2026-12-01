@@ -1,6 +1,6 @@
-# @hypit/html-video
+# @arckhe-hypit/html-video
 
-`@hypit/html-video` is the author-facing video assembly that selects Hypit's HTML
+`@arckhe-hypit/html-video` is the author-facing video assembly that selects Hypit's HTML
 visual path:
 
 ```xml
@@ -10,7 +10,7 @@ visual path:
 The package contributes only the `html` author Surface and its orchestration
 Fragment. It:
 
-1. compiles the selected Composition and Timeline with `@hypit/html-program`;
+1. compiles the selected Composition and Timeline with `@arckhe-hypit/html-program`;
 2. requests a `TimelineVisual` through `rasterize-visual`;
 3. prepares Timeline audio through the media path;
 4. muxes the two frame-exact products into the Film artifact.

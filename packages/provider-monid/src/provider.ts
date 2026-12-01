@@ -1,15 +1,15 @@
-import type { AsyncEndpoint, EndpointCredential, EndpointInvocationContext, EndpointOutcome } from "@hypit/hypit/endpoint";
-import { EndpointServiceError, defineEndpoint, wakeAfter } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@hypit/hypit/endpoint/http";
-import type { GenerationArtifactUrlResolver } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CanonicalValue, CapabilityRef } from "@hypit/hypit/protocol";
-import { credentialRef } from "@hypit/hypit/endpoint";
-import type { CredentialRef, ResourceStore } from "@hypit/hypit/endpoint";
+import type { AsyncEndpoint, EndpointCredential, EndpointInvocationContext, EndpointOutcome } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointServiceError, defineEndpoint, wakeAfter } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
+import type { GenerationArtifactUrlResolver } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CanonicalValue, CapabilityRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { credentialRef } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { CredentialRef, ResourceStore } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { monidRouteForCapability, monidRoutes } from "./routes.js";
 import { MonidHttpError, MonidServiceError, monidRunFailure, monidTerminalStatuses } from "./errors.js";
 
-export const monidProviderModuleRef = { name: "@hypit/provider-monid", version: "1" } as const;
+export const monidProviderModuleRef = { name: "@arckhe-hypit/provider-monid", version: "1" } as const;
 
 export type CreateMonidProviderOptions = {
   readonly instance?: string;
@@ -17,7 +17,7 @@ export type CreateMonidProviderOptions = {
   readonly baseUrl?: string;
   readonly apiKey?: CredentialRef;
   readonly defaultConcurrency?: number;
-  readonly actionLimits?: import("@hypit/hypit/endpoint").EndpointActionLimits;
+  readonly actionLimits?: import("@arckhe-hypit/arckhe-hypit/endpoint").EndpointActionLimits;
   readonly pollIntervalMs?: number;
   readonly requestTimeoutMs?: number;
   readonly operationTimeoutMs?: number;
@@ -148,7 +148,7 @@ class MonidClient {
   async publish(artifact: BlobRef, resources: ResourceStore, key: string): Promise<string> {
     const bytes = await resources.get(artifact.resource);
     assert(bytes !== undefined && bytes.byteLength === artifact.size, `Reference Resource ${artifact.resource} is unavailable or has changed`);
-    const path = `hypit/${artifact.resource}.${extensions[artifact.mediaType] ?? artifact.mediaType.split("/")[1] ?? "bin"}`;
+    const path = `arckhe-hypit/${artifact.resource}.${extensions[artifact.mediaType] ?? artifact.mediaType.split("/")[1] ?? "bin"}`;
     const put = await this.completeRun({ provider: "sfs", endpoint: "/put", input: { path, sizeBytes: bytes.byteLength } }, key);
     const uploadUrl = httpsUrl(put.uploadUrl, "Monid sfs /put output");
     await withRequestDeadline(this.timeout, async ({ signal, wait }) => {

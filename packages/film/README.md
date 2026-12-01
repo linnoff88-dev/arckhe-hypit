@@ -1,4 +1,4 @@
-# `@hypit/film`
+# `@arckhe-hypit/film`
 
 The Surface, Fragment and assembly Producers receive the same Timeline through a `timeline` input.
 Partial, overlapping or absent semantic coverage all use that complete range.
@@ -9,7 +9,7 @@ type.
 
 The official video Distribution installs Film as an ordinary default npm dependency. Film owns its
 author Surface, assembly Producers and Studio film companion together; the reusable companion is
-published as `@hypit/film/studio`. Composition remains the shared value below it, so another author
+published as `@arckhe-hypit/film/studio`. Composition remains the shared value below it, so another author
 package can assemble the same public result without importing Film.
 
 The package lowers one concrete Film declaration into a finite `FilmTrackSet` fold, then compiles

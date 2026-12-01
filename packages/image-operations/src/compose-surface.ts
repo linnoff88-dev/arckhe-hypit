@@ -1,7 +1,7 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import { spatialTypes } from "@hypit/spatial";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 import { createImageComposeFragment } from "./compose-fragment.js";
 import { sealImageComposeLayerSpec, sealImageComposeOptions } from "./compose-program.js";

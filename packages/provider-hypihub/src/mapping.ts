@@ -1,17 +1,17 @@
-import type { CapabilityRef, ModuleRef } from "@hypit/hypit/protocol";
-import type { GenerationWireMapping } from "@hypit/generation";
+import type { CapabilityRef, ModuleRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { GenerationWireMapping } from "@arckhe-hypit/generation";
 
 /** HypiHub model IDs and the normalized request fields they accept. */
-const SEEDANCE: ModuleRef = { name: "@hypit/seedance", version: "1" };
-const GPT_IMAGE: ModuleRef = { name: "@hypit/gpt-image", version: "1" };
-const NANO_BANANA: ModuleRef = { name: "@hypit/nano-banana", version: "1" };
-const SEEDREAM: ModuleRef = { name: "@hypit/seedream", version: "1" };
-const MINIMAX: ModuleRef = { name: "@hypit/minimax-h3", version: "1" };
-const GROK: ModuleRef = { name: "@hypit/grok-imagine", version: "1" };
-const PIXVERSE: ModuleRef = { name: "@hypit/pixverse", version: "1" };
-const MIMO_SPEECH: ModuleRef = { name: "@hypit/mimo-speech", version: "1" };
-const FISHAUDIO_SPEECH: ModuleRef = { name: "@hypit/fishaudio-speech", version: "1" };
-const ELEVENLABS_SPEECH: ModuleRef = { name: "@hypit/elevenlabs-speech", version: "1" };
+const SEEDANCE: ModuleRef = { name: "@arckhe-hypit/seedance", version: "1" };
+const GPT_IMAGE: ModuleRef = { name: "@arckhe-hypit/gpt-image", version: "1" };
+const NANO_BANANA: ModuleRef = { name: "@arckhe-hypit/nano-banana", version: "1" };
+const SEEDREAM: ModuleRef = { name: "@arckhe-hypit/seedream", version: "1" };
+const MINIMAX: ModuleRef = { name: "@arckhe-hypit/minimax-h3", version: "1" };
+const GROK: ModuleRef = { name: "@arckhe-hypit/grok-imagine", version: "1" };
+const PIXVERSE: ModuleRef = { name: "@arckhe-hypit/pixverse", version: "1" };
+const MIMO_SPEECH: ModuleRef = { name: "@arckhe-hypit/mimo-speech", version: "1" };
+const FISHAUDIO_SPEECH: ModuleRef = { name: "@arckhe-hypit/fishaudio-speech", version: "1" };
+const ELEVENLABS_SPEECH: ModuleRef = { name: "@arckhe-hypit/elevenlabs-speech", version: "1" };
 
 const seedance = (name: string): GenerationWireMapping => ({
   capability: { module: SEEDANCE, name }, result: "video", routes: [{ model: name }],
@@ -52,7 +52,7 @@ const pixverse = (name: string, model: string): GenerationWireMapping => ({
 
 export const hypiHubMappings: readonly GenerationWireMapping[] = [
   {
-    capability: { module: { name: "@hypit/volcengine-matting", version: "1" }, name: "matte-portrait-video" },
+    capability: { module: { name: "@arckhe-hypit/volcengine-matting", version: "1" }, name: "matte-portrait-video" },
     result: "video", routes: [{ model: "matte-portrait-video" }],
     fields: {
       source: { as: "url", field: "ref_video_url" },

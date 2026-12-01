@@ -1,5 +1,5 @@
-import { assertLocalTemporalDomain } from "@hypit/temporal";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import { assertLocalTemporalDomain } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import type { NarrativeAlignment } from "./types.js";
 

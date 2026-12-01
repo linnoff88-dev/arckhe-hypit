@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assertMappingCoversPorts } from "@hypit/generation";
-import type { BlobRef, CanonicalValue } from "@hypit/protocol";
-import { gptImage2Ports, sealGptImage2Request } from "@hypit/gpt-image";
-import { grokImaginePorts } from "@hypit/grok-imagine";
-import { minimaxH3Ports } from "@hypit/minimax-h3";
-import { nanoBananaPorts } from "@hypit/nano-banana";
-import { seedancePorts, sealSeedanceRequest } from "@hypit/seedance";
-import { seedream5LitePorts, sealSeedreamRequest } from "@hypit/seedream";
+import { assertMappingCoversPorts } from "@arckhe-hypit/generation";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/protocol";
+import { gptImage2Ports, sealGptImage2Request } from "@arckhe-hypit/gpt-image";
+import { grokImaginePorts } from "@arckhe-hypit/grok-imagine";
+import { minimaxH3Ports } from "@arckhe-hypit/minimax-h3";
+import { nanoBananaPorts } from "@arckhe-hypit/nano-banana";
+import { seedancePorts, sealSeedanceRequest } from "@arckhe-hypit/seedance";
+import { seedream5LitePorts, sealSeedreamRequest } from "@arckhe-hypit/seedream";
 
 import { hiApiMappings } from "../src/mapping.js";
 import { hiApiRouteForCapability } from "../src/routes.js";
@@ -29,7 +29,7 @@ test("every HiAPI mapping covers its model's ports", () => {
 });
 
 test("Seedance 2.5 selects the HiAPI model from the request shape", async () => {
-  const seedance = route("@hypit/seedance", "seedance-2.5");
+  const seedance = route("@arckhe-hypit/seedance", "seedance-2.5");
   const base = { prompt: ["go"], resolution: ["720p"], duration: [5], generateAudio: [true], webSearch: [false] };
   const text = seedance.prepare(constraints(sealSeedanceRequest("seedance-2.5", { ...base, aspectRatio: ["16:9"] })));
   assert.equal(text.model, "seedance-2.5/text-to-video");
@@ -51,7 +51,7 @@ test("Seedance 2.5 selects the HiAPI model from the request shape", async () => 
 });
 
 test("Seedream quality becomes the HiAPI resolution tier and 3K is unsupported", async () => {
-  const seedream = route("@hypit/seedream", "seedream-5-lite");
+  const seedream = route("@arckhe-hypit/seedream", "seedream-5-lite");
   const request = sealSeedreamRequest({ prompt: ["a cup"], aspectRatio: ["9:16"], quality: ["ultra"], outputFormat: ["png"], nsfwCheck: [true], images: [{ role: "image", artifact: image }] });
   assert.deepEqual(await seedream.prepare(constraints(request)).compile(resolve), {
     model: "seedream-5.0-lite/image-to-image",
@@ -62,7 +62,7 @@ test("Seedream quality becomes the HiAPI resolution tier and 3K is unsupported",
 });
 
 test("GPT Image 2 background outside 1K is unsupported before references resolve", () => {
-  const gpt = route("@hypit/gpt-image", "gpt-image-2");
+  const gpt = route("@arckhe-hypit/gpt-image", "gpt-image-2");
   const request = sealGptImage2Request({ prompt: ["cut"], aspectRatio: ["1:1"], resolution: ["2K"], background: ["opaque"] });
   assert.equal(gpt.supports({ capability: gpt.capability, returns: gpt.returns, constraints: constraints(request) }).status, "unsupported");
 });

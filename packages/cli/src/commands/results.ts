@@ -1,7 +1,7 @@
 import { realpath } from "node:fs/promises";
 import { basename, dirname, resolve } from "node:path";
 
-import type { BuildResultRepository } from "@hypit/result";
+import type { BuildResultRepository } from "@arckhe-hypit/result";
 
 import type { CliCommand, ProjectResultCommand } from "../command.js";
 import { exportBuildResultOutput } from "../result-export.js";

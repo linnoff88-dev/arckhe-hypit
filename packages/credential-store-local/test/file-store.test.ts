@@ -3,7 +3,7 @@ import { chmod, mkdtemp, readdir, readFile, rm, stat, writeFile } from "node:fs/
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { credentialRef } from "@hypit/runtime";
+import { credentialRef } from "@arckhe-hypit/runtime";
 import { FileCredentialStore } from "../src/file.js";
 
 test("independent credential keys retain concurrent writes and round-trip opaque names", async () => {

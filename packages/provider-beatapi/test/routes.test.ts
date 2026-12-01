@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assertMappingCoversPorts } from "@hypit/generation";
-import type { BlobRef, CanonicalValue } from "@hypit/protocol";
-import { gptImage2Ports } from "@hypit/gpt-image";
-import { grokImaginePorts } from "@hypit/grok-imagine";
-import { minimaxH3Ports, sealMinimaxH3Request } from "@hypit/minimax-h3";
-import { nanoBananaPorts } from "@hypit/nano-banana";
-import { seedancePorts, sealSeedanceRequest } from "@hypit/seedance";
+import { assertMappingCoversPorts } from "@arckhe-hypit/generation";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/protocol";
+import { gptImage2Ports } from "@arckhe-hypit/gpt-image";
+import { grokImaginePorts } from "@arckhe-hypit/grok-imagine";
+import { minimaxH3Ports, sealMinimaxH3Request } from "@arckhe-hypit/minimax-h3";
+import { nanoBananaPorts } from "@arckhe-hypit/nano-banana";
+import { seedancePorts, sealSeedanceRequest } from "@arckhe-hypit/seedance";
 
 import { beatApiMappings } from "../src/mapping.js";
 import { beatApiRouteForCapability } from "../src/routes.js";
@@ -27,7 +27,7 @@ test("every BeatAPI mapping covers its model's ports", () => {
 });
 
 test("frames travel as one ordered images array", async () => {
-  const minimax = route("@hypit/minimax-h3", "minimax-h3");
+  const minimax = route("@arckhe-hypit/minimax-h3", "minimax-h3");
   const request = sealMinimaxH3Request({
     prompt: ["Move smoothly from the opening portrait to the final product reveal."],
     duration: [5], resolution: ["768P"],
@@ -44,7 +44,7 @@ test("frames travel as one ordered images array", async () => {
 });
 
 test("Seedance ports BeatAPI has no field for are dropped when off and refused when on", async () => {
-  const mini = route("@hypit/seedance", "seedance-2-mini");
+  const mini = route("@arckhe-hypit/seedance", "seedance-2-mini");
   const ports = {
     prompt: ["A handheld tracking shot through a crowded neon night market."],
     duration: [5], resolution: ["720p"], aspectRatio: ["adaptive"],

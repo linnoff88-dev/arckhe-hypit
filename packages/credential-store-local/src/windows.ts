@@ -17,7 +17,7 @@ export function assertWindowsLockerSecret(secret: string, account: string): void
     throw new Error(
       `Windows Credential Locker cannot store the ${secret.length}-character secret for ${account}`
       + ` (PasswordVault limit is ${windowsLockerPasswordLimit} characters).`
-      + " Select @hypit/credential-store-local with backend file for OAuth tokens.",
+      + " Select @arckhe-hypit/credential-store-local with backend file for OAuth tokens.",
     );
   }
 }

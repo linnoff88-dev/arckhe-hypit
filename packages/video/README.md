@@ -1,4 +1,4 @@
-# `@hypit/video`
+# `@arckhe-hypit/video`
 
 Assembly for the official Hypit video application. This package chooses the Markup author language,
 the filesystem Workspace, Source-package discovery and the starter Runtime Profile. It also owns the
@@ -17,15 +17,15 @@ packages and contribute their own CLI roots:
 
 | Command | Owner |
 | --- | --- |
-| `capture` | `@hypit/browser-capture/cli` |
-| `media` | `@hypit/media-local/cli` |
-| `measure` | `@hypit/speech-estimate/cli` |
-| `transcribe` | `@hypit/whisperx/cli` |
-| `studio`, `snapshot` | `@hypit/studio/cli` |
-| `vocabulary` | `@hypit/video/cli` |
+| `capture` | `@arckhe-hypit/browser-capture/cli` |
+| `media` | `@arckhe-hypit/media-local/cli` |
+| `measure` | `@arckhe-hypit/speech-estimate/cli` |
+| `transcribe` | `@arckhe-hypit/whisperx/cli` |
+| `studio`, `snapshot` | `@arckhe-hypit/studio/cli` |
+| `vocabulary` | `@arckhe-hypit/video/cli` |
 
 The root executable is the composition root. Its explicit `hypit.cli.use` list installs these command
-contributions under one `hypit` command; `@hypit/video/cli` does not forward or rediscover them.
+contributions under one `hypit` command; `@arckhe-hypit/video/cli` does not forward or rediscover them.
 Installing or importing an arbitrary Source package never grants it CLI or process authority.
 
 ## Application assembly
@@ -48,7 +48,7 @@ reuse the generic compiler and CLI contracts with another Frontend or Workspace.
 
 ```bash
 hypit vocabulary
-hypit vocabulary @hypit/media-operations --tag StillVideo
+hypit vocabulary @arckhe-hypit/media-operations --tag StillVideo
 hypit vocabulary --visual text
 ```
 

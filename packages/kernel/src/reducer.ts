@@ -15,9 +15,9 @@ import type {
   ProducerCompletedEvent,
   StoredValue,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
-import { canonicalize, SvmlError } from "@hypit/protocol";
+import { canonicalize, SvmlError } from "@arckhe-hypit/protocol";
 import { invariant } from "./error.js";
 import { resolveProducer, verifyRecordStructure } from "./link.js";
 import { planBuild, producerStep, verifyBuildPlan } from "./plan.js";

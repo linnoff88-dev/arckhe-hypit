@@ -1,4 +1,4 @@
-# `@hypit/runtime`
+# `@arckhe-hypit/runtime`
 
 Environment neutral execution contracts around Core.
 
@@ -13,8 +13,8 @@ The package defines the small ports used by a runtime:
 
 These contracts do not define historical Build Results or choose a provider or source language. The
 default local implementation, including submission and active-execution stores, lives in
-`@hypit/runtime-local`; component and endpoint command execution lives in the environment-neutral
-`@hypit/executor`.
+`@arckhe-hypit/runtime-local`; component and endpoint command execution lives in the environment-neutral
+`@arckhe-hypit/executor`.
 
 The scheduler never changes graph meaning. Targets and candidates are fixed before execution, and
 resource limits only control when an already selected command may run.

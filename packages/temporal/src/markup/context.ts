@@ -1,6 +1,6 @@
-import type { StructuredElement, SurfaceAttributeVocabulary, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import { sameType } from "@hypit/hypit/protocol";
-import { timelineTypes } from "@hypit/timeline";
+import type { StructuredElement, SurfaceAttributeVocabulary, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 export type TemporalContext = { readonly timeline: SurfaceResolvedReference };
 

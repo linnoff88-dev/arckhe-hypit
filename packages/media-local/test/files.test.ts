@@ -6,7 +6,7 @@ import { join } from "node:path";
 import test from "node:test";
 import sharp from "sharp";
 
-import type { CliIo } from "@hypit/hypit/cli";
+import type { CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
 
 import { cutFrame, probeMedia, runMediaCli, tileFrameCount, tileSampleTimes, visualBoundaries } from "../src/files.js";
 

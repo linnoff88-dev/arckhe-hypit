@@ -198,7 +198,7 @@ setInterval(() => {}, 1000);
 
 test("renderer stdout and stderr diagnostics are drained before reporting success", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-render-diagnostics-"));
-  const messages: import("@hypit/hypit/endpoint").ExecutionDiagnostic[] = [];
+  const messages: import("@arckhe-hypit/arckhe-hypit/endpoint").ExecutionDiagnostic[] = [];
   try {
     const entry = join(root, "report.mjs");
     await writeFile(entry, `import { releaseCaptureExitCleanup } from ${JSON.stringify(exitCleanup)};

@@ -1,4 +1,4 @@
-import type { BlobRef, SourceRange } from "@hypit/protocol";
+import type { BlobRef, SourceRange } from "@arckhe-hypit/protocol";
 
 export type SourceUnit = {
   /** Workspace-canonical identity used only for recursion and diagnostics. */

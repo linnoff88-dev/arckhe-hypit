@@ -1,8 +1,8 @@
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import { compositableSurfaceSchema, fontArtifactSchema, fontStackSchema, mediaInspectionSchema, mediaStreamSelectionSchema, muxedMediaSchema, timelineVisualSchema, synchronizedMediaSchema, timelineAudioSchema } from "./schema.js";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-export const mediaModuleRef = { name: "@hypit/media", version: "1" } as const;
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+export const mediaModuleRef = { name: "@arckhe-hypit/media", version: "1" } as const;
 export const mediaTypes = {
   frameRange: { module: mediaModuleRef, name: "MediaFrameRange" },
   inspection: { module: mediaModuleRef, name: "MediaInspection" },
@@ -12,7 +12,7 @@ export const mediaTypes = {
   muxed: { module: mediaModuleRef, name: "MuxedMedia" }, fontArtifact: { module: mediaModuleRef, name: "FontArtifactRef" },
   fontStack: { module: mediaModuleRef, name: "FontStackRef" },
   compositableSurface: { module: mediaModuleRef, name: "CompositableSurfaceRef" },
-  /** Declared by `@hypit/blob`. A Type is identified by the Module that owns it, not the one that re-exports it. */
+  /** Declared by `@arckhe-hypit/blob`. A Type is identified by the Module that owns it, not the one that re-exports it. */
   blobArtifact: blobTypes.blob,
 } satisfies Record<string, TypeRef>;
 export const mediaProducers = {

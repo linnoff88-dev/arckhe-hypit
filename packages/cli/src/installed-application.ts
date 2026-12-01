@@ -2,8 +2,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { resolveNodePackageModule } from "@hypit/loader/node";
-import { findProjectRoot, resolveProjectRoot } from "@hypit/project";
+import { resolveNodePackageModule } from "@arckhe-hypit/loader/node";
+import { findProjectRoot, resolveProjectRoot } from "@arckhe-hypit/project";
 
 import { indexCliCommandModules, runCliApplication } from "./application.js";
 import type { CliApplication, CliCommandModule } from "./application.js";

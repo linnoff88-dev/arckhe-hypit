@@ -35,7 +35,7 @@ There is no new Build, material generation or video encoding in this call.
 Use `--runtime <profile>` and `--project <project>` when the invocation needs an explicit selection;
 otherwise run in the project that already selected its Profile. The command names the selected
 Endpoint before execution. If several Endpoints offer frame capture, select one with the Profile's
-`@hypit/html-program@1#rasterize-frames` binding. Browser preparation remains with that Provider:
+`@arckhe-hypit/html-program@1#rasterize-frames` binding. Browser preparation remains with that Provider:
 [local tools](../environment/local-tools.md#prepare-the-local-rendering-browser).
 
 ## Read frames at the scale the question needs

@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { blobTypes } from "@hypit/blob";
-import { generationTypes } from "@hypit/generation";
-import { parseStructuredElement } from "@hypit/markup";
-import type { SurfaceResolvedReference } from "@hypit/markup";
-import { sealText, textTypes } from "@hypit/text";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { generationTypes } from "@arckhe-hypit/generation";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { sealText, textTypes } from "@arckhe-hypit/text";
 
 import elevenLabsNodePackage from "../src/activation.js";
 import {

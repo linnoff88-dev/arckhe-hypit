@@ -1,7 +1,7 @@
-import { MemoryResourceStore, Executor } from "@hypit/hypit/executor";
-import type { ResourceStore } from "@hypit/hypit/runtime";
-import type { BuildState } from "@hypit/hypit/protocol";
-import type { CliTransientExecution as RuntimeHostTransientExecution } from "@hypit/hypit/cli";
+import { MemoryResourceStore, Executor } from "@arckhe-hypit/arckhe-hypit/executor";
+import type { ResourceStore } from "@arckhe-hypit/arckhe-hypit/runtime";
+import type { BuildState } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CliTransientExecution as RuntimeHostTransientExecution } from "@arckhe-hypit/arckhe-hypit/cli";
 
 import type { StudioDomain } from "./domain.js";
 

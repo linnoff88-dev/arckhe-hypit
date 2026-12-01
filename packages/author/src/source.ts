@@ -5,7 +5,7 @@ import type {
   ResolvedModuleClosure,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   ResolvedSourceAsset,
   SourceAssetRequest,
@@ -13,7 +13,7 @@ import type {
   SourceImportRequest,
   SourceResolver,
   SourceUnit,
-} from "@hypit/source";
+} from "@arckhe-hypit/source";
 
 import type { AuthorComponent, AuthorValueRef } from "./author.js";
 import type { GraphFragment } from "./fragment.js";
@@ -45,13 +45,13 @@ export type AuthorSourceIdentity = {
 
 export type AuthorInputProvenanceDraft = {
   readonly name: string;
-  readonly range: import("@hypit/protocol").SourceRange;
+  readonly range: import("@arckhe-hypit/protocol").SourceRange;
   readonly kind: "literal" | "reference";
   readonly ref?: AuthorValueRef;
 };
 
 export type AuthorElementProvenanceDraft = {
-  readonly range: import("@hypit/protocol").SourceRange;
+  readonly range: import("@arckhe-hypit/protocol").SourceRange;
   readonly records: readonly string[];
   readonly components: readonly string[];
   readonly outputs: readonly { readonly component: string; readonly name: string; readonly id: string }[];
@@ -135,7 +135,7 @@ export type SourceClosureUnit = {
 export type AuthorInputProvenance = {
   readonly id: string;
   readonly name: string;
-  readonly range: import("@hypit/protocol").SourceRange;
+  readonly range: import("@arckhe-hypit/protocol").SourceRange;
   readonly kind: "literal" | "reference";
   readonly ref?: AuthorValueRef;
 };
@@ -145,7 +145,7 @@ export type AuthorElementProvenance = {
   readonly source: string;
   readonly sourceName: string;
   readonly frontend: string;
-  readonly range: import("@hypit/protocol").SourceRange;
+  readonly range: import("@arckhe-hypit/protocol").SourceRange;
   readonly records: readonly { readonly local: string; readonly id: string }[];
   readonly components: readonly { readonly local: string; readonly id: string }[];
   readonly outputs: readonly {

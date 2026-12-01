@@ -1,4 +1,4 @@
-# `@hypit/run`
+# `@arckhe-hypit/run`
 
 Syntax-neutral Run Source and complete Run Graph compiler.
 
@@ -19,5 +19,5 @@ CLI flags.
 semantic meaning. `RunFragmentRegistry` accepts trusted Fragment packages only through the
 `hypit.run-fragment@1` Facet installer. Package loading does not interpret Fragment code.
 
-The optional official XML-like syntax lives in `@hypit/markup/run`. Another trusted Frontend can emit
+The optional official XML-like syntax lives in `@arckhe-hypit/markup/run`. Another trusted Frontend can emit
 the same `RunDocument` without changing this package or Core.

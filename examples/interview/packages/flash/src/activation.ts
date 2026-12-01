@@ -1,40 +1,40 @@
-import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { ModuleManifest } from "@hypit/hypit/protocol";
-import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
+import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { ModuleManifest } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
 import {
   assertVisualTrackIdentity,
   compositionTypes,
   sealVisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   VisualElement,
   VisualStyleDeclaration,
-} from "@hypit/composition";
-import { assertSpatialFrame, spatialTypes } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
+} from "@arckhe-hypit/composition";
+import { assertSpatialFrame, spatialTypes } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 import {
   assertTemporalWindowFor,
   temporalTypes,
-} from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
+} from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
 import {
   resolveTemporalWindowReference,
   resolveTemporalContext,
   temporalContextAttributeVocabulary,
   temporalWindowAttributeNames,
   temporalWindowAttributeVocabulary,
-} from "@hypit/temporal/markup";
+} from "@arckhe-hypit/temporal/markup";
 import {
   assertTimelineIdentity,
   timelineTypes,
-} from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+} from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 const moduleRef = { name: "@interview/flash", version: "1" } as const;
 const optionsType = { module: moduleRef, name: "FlashOptions" } as const;

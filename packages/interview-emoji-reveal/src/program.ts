@@ -1,13 +1,13 @@
-import { assertTimelineIdentity } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import { assertVisualTrackIdentity, sealVisualTrack } from "@hypit/composition";
-import type { VisualAnimation, VisualElement, VisualTrack } from "@hypit/composition";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
-import { assertSpatialFrame } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
-import { assertTemporalInstantFor, assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import { assertTimelineIdentity } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertVisualTrackIdentity, sealVisualTrack } from "@arckhe-hypit/composition";
+import type { VisualAnimation, VisualElement, VisualTrack } from "@arckhe-hypit/composition";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertSpatialFrame } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { assertTemporalInstantFor, assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 import type { EmojiRevealHeader, EmojiRevealItemSpec, EmojiRevealProgram, EmojiRevealSet, EmojiRevealStyle } from "./types.js";
 

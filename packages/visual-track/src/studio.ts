@@ -1,4 +1,4 @@
-import { compositionTypes } from "@hypit/composition";
+import { compositionTypes } from "@arckhe-hypit/composition";
 import type {
   StudioTrackCompanion,
   StudioTrackCompanionContext,
@@ -6,8 +6,8 @@ import type {
   StudioInspectorFieldDeclaration,
   StudioMaterialPreview,
   StudioSourceBindingDeclaration,
-} from "@hypit/studio-companion";
-import { artifactPreview, authoredItemTitle, childItems, previewLayer, requiredSurfaceValue, temporalLineageFor, temporalDomainSource } from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
+import { artifactPreview, authoredItemTitle, childItems, previewLayer, requiredSurfaceValue, temporalLineageFor, temporalDomainSource } from "@arckhe-hypit/studio-companion";
 import { visualTreatmentDefaults } from "./author.js";
 import { visualTrackMarkupSurfaces, visualTrackModuleRef, visualTrackTypes } from "./manifest.js";
 import type { MediaLayerProgram, VisualTrackProgram } from "./types.js";
@@ -62,7 +62,7 @@ const mediaPercentProperties = new Set(["opacity", "brightness", "contrast", "sa
 const mediaPixelProperties = new Set(["radius", "blur", "border-width"]);
 
 function treatmentRecipe(): {
-  readonly bindings: readonly import("@hypit/studio-companion").StudioRecipeBindingDeclaration[];
+  readonly bindings: readonly import("@arckhe-hypit/studio-companion").StudioRecipeBindingDeclaration[];
   readonly inspector: readonly StudioInspectorFieldDeclaration[];
 } {
   const attribute = visualClipAttributes.find((candidate) => candidate.name === "treatment");

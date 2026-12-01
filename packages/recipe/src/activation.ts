@@ -1,4 +1,4 @@
-import { createAuthorFrontendFacet } from "@hypit/author";
+import { createAuthorFrontendFacet } from "@arckhe-hypit/author";
 
 import { recipeFrontend, recipeManifest } from "./index.js";
 

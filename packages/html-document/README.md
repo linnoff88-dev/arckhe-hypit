@@ -1,16 +1,16 @@
-# @hypit/html-document
+# @arckhe-hypit/html-document
 
 Build a browser-playable document from a Composition and Timeline:
 
 ```xml
-<import as="page" from="@hypit/html-document@1"/>
+<import as="page" from="@arckhe-hypit/html-document@1"/>
 <page:Document id="preview" composition={main.composition} timeline={animation.timeline}/>
 ```
 
 Select the document in the Run:
 
 ```xml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="preview.document"/>
@@ -24,7 +24,7 @@ ordinary resource bindings. Upstream material requirements are handled by the Ru
 Hosts turn the result into HTML by supplying material URLs:
 
 ```ts
-import { materializeHtmlDocument } from "@hypit/html-document";
+import { materializeHtmlDocument } from "@arckhe-hypit/html-document";
 
 const html = materializeHtmlDocument(document, artifact => materialUrl(artifact), {
   autoplay: true,

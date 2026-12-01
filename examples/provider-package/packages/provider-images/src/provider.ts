@@ -1,10 +1,10 @@
-import { canonicalize, defineEndpoint, wakeAfter } from "@hypit/hypit/endpoint";
-import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@hypit/hypit/endpoint";
-import { compileWireRequest, generationTypes, sealGeneratedImageSet, selectWireModelForRequest } from "@hypit/generation";
-import type { GenerationRequest, GenerationWireMapping } from "@hypit/generation";
+import { canonicalize, defineEndpoint, wakeAfter } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { compileWireRequest, generationTypes, sealGeneratedImageSet, selectWireModelForRequest } from "@arckhe-hypit/generation";
+import type { GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
 
 export const providerModule = { name: "@example/provider-images", version: "1" } as const;
-export const capability = { module: { name: "@hypit/gpt-image", version: "1" }, name: "gpt-image-2" } as const;
+export const capability = { module: { name: "@arckhe-hypit/gpt-image", version: "1" }, name: "gpt-image-2" } as const;
 
 // This example service implements only this subset of the model. Its API is described in README.
 const mapping: GenerationWireMapping = {

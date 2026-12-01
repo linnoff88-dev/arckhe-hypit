@@ -4,17 +4,17 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import {
   diagnoseRuntimeExecutable,
-} from "@hypit/runtime-local/node";
+} from "@arckhe-hypit/runtime-local/node";
 
 import { resolveLocalOpenCvDeployment } from "./deployment.js";
 import { createLocalOpenCvImageProvider } from "./provider.js";
 import { localOpenCvProgram } from "./program.js";
 
 const localOpenCvRuntimeAdapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-image-opencv-local",
+  use: "@arckhe-hypit/provider-image-opencv-local",
   activate(context) {
     if (context.pool === undefined) throw new Error("local OpenCV Provider Pool is required");
     const config = runtimeConfigObject(context.config, "local OpenCV image");

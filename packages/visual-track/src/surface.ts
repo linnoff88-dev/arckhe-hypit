@@ -1,16 +1,16 @@
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { assertEmptyElement as empty, assertAttributes as allowed, textAttribute as text, optionalTextAttribute as optionalText, type StructuredElement, type StructuredSurfaceHandler, type SurfaceComponentDraft, type SurfaceRecordDraft, type SurfaceResolvedReference, type MarkupAttributeValue } from "@hypit/hypit/markup";
-import { sameType, type CanonicalValue, type TypeRef } from "@hypit/hypit/protocol";
-import { blobTypes } from "@hypit/hypit/blob";
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import { mediaTypes } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { temporalTypes } from "@hypit/temporal";
-import { resolveTemporalWindowReference, temporalWindowAttributeNames } from "@hypit/temporal/markup";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { assertEmptyElement as empty, assertAttributes as allowed, textAttribute as text, optionalTextAttribute as optionalText, type StructuredElement, type StructuredSurfaceHandler, type SurfaceComponentDraft, type SurfaceRecordDraft, type SurfaceResolvedReference, type MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType, type CanonicalValue, type TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { resolveTemporalWindowReference, temporalWindowAttributeNames } from "@arckhe-hypit/temporal/markup";
 
 import {
   decodeMediaFit,

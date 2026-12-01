@@ -2,11 +2,11 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import type { ManagedProgramCommand } from "@hypit/runtime-local/extension";
+import type { ManagedProgramCommand } from "@arckhe-hypit/runtime-local/extension";
 import {
   pythonEnvironmentExecutable,
   resolveRuntimeExecutable,
-} from "@hypit/runtime-local/node";
+} from "@arckhe-hypit/runtime-local/node";
 
 /** The locked Python project is immutable material owned and shipped by this Provider. */
 export const localOpenCvManagedProject = fileURLToPath(new URL("../runtime", import.meta.url));

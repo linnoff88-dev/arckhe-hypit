@@ -1,15 +1,15 @@
 import { readFile, realpath } from "node:fs/promises";
 import { dirname, isAbsolute, relative, resolve, sep } from "node:path";
 
-import { authorFrontendsFromFacets } from "@hypit/author";
-import type { AuthorFrontend } from "@hypit/author";
-import { physicalPackageName, resolveNodePackageSource } from "@hypit/loader/node";
-import type { LogicalPackageAddress, LoadedPackage } from "@hypit/loader";
-import { modulePackageAbi } from "@hypit/protocol";
-import { runFragmentFacetAbi, runFrontendsFromFacets } from "@hypit/run";
-import type { RunFrontend } from "@hypit/run";
-import { sourceFrontendPackageAbi } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+import { authorFrontendsFromFacets } from "@arckhe-hypit/author";
+import type { AuthorFrontend } from "@arckhe-hypit/author";
+import { physicalPackageName, resolveNodePackageSource } from "@arckhe-hypit/loader/node";
+import type { LogicalPackageAddress, LoadedPackage } from "@arckhe-hypit/loader";
+import { modulePackageAbi } from "@arckhe-hypit/protocol";
+import { runFragmentFacetAbi, runFrontendsFromFacets } from "@arckhe-hypit/run";
+import type { RunFrontend } from "@arckhe-hypit/run";
+import { sourceFrontendPackageAbi } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 
 function isWithin(root: string, path: string): boolean {
   const relation = relative(root, path);

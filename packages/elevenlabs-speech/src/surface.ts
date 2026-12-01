@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { generationPort, sealGenerationMediaBinding } from "@hypit/generation";
-import type { GenerationMediaPort } from "@hypit/generation";
-import { exactModelMediaInputNames, exactModelTextInputName } from "@hypit/generation/model";
-import type { ExactModelEndpoint, ExactModelMediaInput, ExactModelTextInput } from "@hypit/generation/model";
-import { textTypes, verifyText } from "@hypit/hypit/text";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { generationPort, sealGenerationMediaBinding } from "@arckhe-hypit/generation";
+import type { GenerationMediaPort } from "@arckhe-hypit/generation";
+import { exactModelMediaInputNames, exactModelTextInputName } from "@arckhe-hypit/generation/model";
+import type { ExactModelEndpoint, ExactModelMediaInput, ExactModelTextInput } from "@arckhe-hypit/generation/model";
+import { textTypes, verifyText } from "@arckhe-hypit/arckhe-hypit/text";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import { createElevenLabsSpeechAudioFragment } from "./fragment.js";
 import { elevenLabsSpeechEndpoints, sealElevenLabsSpeechRequestDraft } from "./index.js";

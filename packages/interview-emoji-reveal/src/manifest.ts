@@ -1,15 +1,15 @@
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 import { readFile } from "node:fs/promises";
 
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
 
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalDependency, temporalInstantSchema, temporalTypes, temporalWindowSchema } from "@hypit/temporal";
-import { temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalDependency, temporalInstantSchema, temporalTypes, temporalWindowSchema } from "@arckhe-hypit/temporal";
+import { temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",
@@ -17,7 +17,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const emojiRevealModuleRef = { name: "@hypit/interview-emoji-reveal", version: "1" } as const;
+export const emojiRevealModuleRef = { name: "@arckhe-hypit/interview-emoji-reveal", version: "1" } as const;
 
 export const emojiRevealTypes = {
   header: { module: emojiRevealModuleRef, name: "EmojiRevealHeader" },

@@ -4,11 +4,11 @@ import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import sharp from "sharp";
-import { sealComposition, sealVisualTrack } from "@hypit/composition";
-import { sealTimeline } from "@hypit/timeline";
-import { htmlVisual, compileHtmlProgram } from "@hypit/html-program";
-import { verifyHtmlFrameRequest } from "@hypit/html-program";
-import { MemoryResourceStore } from "@hypit/executor";
+import { sealComposition, sealVisualTrack } from "@arckhe-hypit/composition";
+import { sealTimeline } from "@arckhe-hypit/timeline";
+import { htmlVisual, compileHtmlProgram } from "@arckhe-hypit/html-program";
+import { verifyHtmlFrameRequest } from "@arckhe-hypit/html-program";
+import { MemoryResourceStore } from "@arckhe-hypit/executor";
 import { rasterizeHtmlFrames } from "../src/index.js";
 
 const testBrowser = process.env.HYPIT_TEST_CHROME_PATH;

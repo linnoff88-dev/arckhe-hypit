@@ -1,22 +1,22 @@
-import { sealTimeline, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineTypes } from "@arckhe-hypit/timeline";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import { timelineFixture } from "../../../test/timeline-fixture.js";
 import { projectProgramWindow } from "../../../test/temporal-fixture.js";
 
-import { blobTypes } from "@hypit/blob";
-import { compileHtmlProgram } from "@hypit/html-program";
-import type { FontArtifactRef, FontStackRef } from "@hypit/media";
-import { mediaTypes } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/recipe";
-import type { Recipe } from "@hypit/recipe";
-import { parseStructuredElement } from "@hypit/markup";
-import type { SurfaceResolvedReference } from "@hypit/markup";
-import { sealText } from "@hypit/text";
-import { textTypes } from "@hypit/text";
-import { temporalTypes } from "@hypit/temporal";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { compileHtmlProgram } from "@arckhe-hypit/html-program";
+import type { FontArtifactRef, FontStackRef } from "@arckhe-hypit/media";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/recipe";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { sealText } from "@arckhe-hypit/text";
+import { textTypes } from "@arckhe-hypit/text";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import {
   appendProjectedCommentSticker,

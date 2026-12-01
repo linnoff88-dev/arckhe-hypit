@@ -3,7 +3,7 @@ import { realpathSync } from "node:fs";
 import { isAbsolute, join, relative, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { modulePackageAbi } from "@hypit/protocol";
+import { modulePackageAbi } from "@arckhe-hypit/protocol";
 
 import type {
   LoadedPackage,
@@ -133,7 +133,7 @@ async function assertExternalDependencies(
 ): Promise<void> {
   const distributionOwned = embeddedByDistribution(item, distributionRoots);
   for (const [name, required] of Object.entries(item.json.dependencies)) {
-    if (embeddedPackageNamed(name, distributionRoots) || name.startsWith("@hypit/")
+    if (embeddedPackageNamed(name, distributionRoots) || name.startsWith("@arckhe-hypit/")
       || required.startsWith("workspace:")) continue;
     try {
       const resolved = locateNodePackage(name, {

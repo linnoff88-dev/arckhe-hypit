@@ -8,15 +8,15 @@ import {
   createRuntimeCredentialStoreAdapterFacet,
   createRuntimeEndpointAdapterFacet,
   RuntimeAdapterRegistry,
-} from "@hypit/runtime-local/extension";
-import { FileBuildResultRepository } from "@hypit/result/node";
-import { MemoryResourceStore, ProducerRegistry } from "@hypit/executor";
-import { defineEndpoint } from "@hypit/endpoint";
-import { credentialRef } from "@hypit/runtime";
-import type { CanonicalValue, CapabilityRef, TypeRef } from "@hypit/protocol";
-import type { RuntimeHostProviderQuery } from "@hypit/runtime-local";
+} from "@arckhe-hypit/runtime-local/extension";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
+import { MemoryResourceStore, ProducerRegistry } from "@arckhe-hypit/executor";
+import { defineEndpoint } from "@arckhe-hypit/endpoint";
+import { credentialRef } from "@arckhe-hypit/runtime";
+import type { CanonicalValue, CapabilityRef, TypeRef } from "@arckhe-hypit/protocol";
+import type { RuntimeHostProviderQuery } from "@arckhe-hypit/runtime-local";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
-import { TypeValidatorRegistry } from "@hypit/admission";
+import { TypeValidatorRegistry } from "@arckhe-hypit/admission";
 import {
   capabilities as greetingCapabilities,
   createGreetingBuild,
@@ -36,7 +36,7 @@ import {
   parseLocalRuntimeProfile,
   preflightRuntimeConfig,
   readRuntimeConfigPricing,
-} from "@hypit/runtime-local";
+} from "@arckhe-hypit/runtime-local";
 
 function inlineString(value: unknown): string {
   if (typeof value !== "string") throw new Error("expected inline string");
@@ -79,7 +79,7 @@ function profile(config: {
 } = {}) {
   return {
     format: "hypit.runtime-local@1",
-    dataRoot: config.dataRoot ?? ".hypit/runtimes/local",
+    dataRoot: config.dataRoot ?? ".arckhe-hypit/runtimes/local",
     credentials: config.credentials ?? {},
     endpoints: config.endpoints ?? {},
     ...(config.bindings === undefined ? {} : { bindings: config.bindings }),
@@ -100,7 +100,7 @@ test("Local Runtime Profile names credentials and Endpoints, not project result 
     credentials: { secrets: { use: "example.credentials" } },
     endpoints: { generation: { use: "example.provider", pool: "shared" } },
   }));
-  assert.equal(parsed.dataRoot, ".hypit/runtimes/local");
+  assert.equal(parsed.dataRoot, ".arckhe-hypit/runtimes/local");
   assert.deepEqual(parsed.credentials, [{ use: "example.credentials", instance: "secrets" }]);
   assert.deepEqual(parsed.endpoints, [{ use: "example.provider", instance: "generation", pool: "shared" }]);
 });
@@ -119,7 +119,7 @@ test("Build Results belong to the project filesystem without a second selection 
   try {
     const local = await openProjectBuildResultRepository(project);
     assert.ok(local.repository instanceof FileBuildResultRepository);
-    assert.deepEqual(local.location, { root: project, path: ".hypit/results" });
+    assert.deepEqual(local.location, { root: project, path: ".arckhe-hypit/results" });
     const diagnosed = await doctorProjectBuildResultRepository(project);
     assert.deepEqual(diagnosed.diagnostics, []);
     assert.deepEqual(diagnosed.location, local.location);

@@ -5,8 +5,8 @@ import type {
   StudioPlacement,
   StudioTemporalDomainView,
   StudioTemporalLineage,
-} from "@hypit/studio-companion";
-import type { MarkupSurfaceRegistryLike, RegisteredSurface } from "@hypit/markup";
+} from "@arckhe-hypit/studio-companion";
+import type { MarkupSurfaceRegistryLike, RegisteredSurface } from "@arckhe-hypit/markup";
 
 import { inspectorFieldsForBindings, resolveTimelineEditHandles, sourceBindingsForDraft } from "../src/parameters.js";
 import { serializeParameterValue, validateParameterValue } from "../src/parameter-values.js";
@@ -14,8 +14,8 @@ import { serializeParameterValue, validateParameterValue } from "../src/paramete
 const temporalIdentity = { timelineId: "speech", narrativeId: "story" } as const;
 const narrativeSourceIdentity = { ...temporalIdentity,
   domain: { companion: "script", id: "story" },
-  type: { module: { name: "@hypit/narrative", version: "1" }, name: "NarrativeReference" } } as const;
-const timelineSourceType = { module: { name: "@hypit/timeline", version: "1" }, name: "Timeline" } as const;
+  type: { module: { name: "@arckhe-hypit/narrative", version: "1" }, name: "NarrativeReference" } } as const;
+const timelineSourceType = { module: { name: "@arckhe-hypit/timeline", version: "1" }, name: "Timeline" } as const;
 
 const temporalDomain: StudioTemporalDomainView = {
   id: "story", companion: "script", timelineId: "speech",
@@ -277,7 +277,7 @@ test("nested declared references reach the font attribute, not the referring Sty
 
 test("a derived Item follows its actual Style and Companion-owned Recipe presentation", () => {
   const main = "<scene:Track id=\"captions\" layout={baseline-layout}/>";
-  const sheet = `<?svml using="@hypit/recipe@1"?>
+  const sheet = `<?svml using="@arckhe-hypit/recipe@1"?>
 <sheet version="1">
   caption.alt { x: 0.4; handoff: overlap; colors: ["#FF3F56", "#FFA72D"]; }
 </sheet>`;
@@ -302,7 +302,7 @@ test("a derived Item follows its actual Style and Companion-owned Recipe present
     references: Object.values(input.references),
   });
   const track = placement({
-    id: "captions", module: "@hypit/caption-fine", surface: "track",
+    id: "captions", module: "@arckhe-hypit/caption-fine", surface: "track",
     references: { layout: "baseline-layout" },
     resolvedReferences: { layout: "main::record::baseline-layout" },
   });
@@ -311,11 +311,11 @@ test("a derived Item follows its actual Style and Companion-owned Recipe present
     references: {}, outputs: ["main::record::baseline-layout"],
   });
   const style = placement({
-    id: "alternate-caption", module: "@hypit/caption-fine", surface: "style",
+    id: "alternate-caption", module: "@arckhe-hypit/caption-fine", surface: "style",
     references: { recipe: "recipes.caption.alt" },
   });
   const surface = {
-    module: { name: "@hypit/caption-fine", version: "1" },
+    module: { name: "@arckhe-hypit/caption-fine", version: "1" },
     surface: "style", tag: "Style", mode: "structured", outputs: [],
     vocabulary: { summary: "Caption Style", example: "<Style/>", attributes: [{
       name: "recipe", kind: "reference", required: true, summary: "Recipe",

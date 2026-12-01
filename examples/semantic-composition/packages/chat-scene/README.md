@@ -23,7 +23,7 @@ graph. The rendering function receives Timeline, an explicit picture-plane Frame
 Script parsing, speech models or Runtime. The HTML visual evaluates any requested frame directly,
 including frames reached by scrubbing, range rendering or concurrent workers.
 
-Compile with `npm run build`. The package uses the public `@hypit/hypit/*` interfaces and can live in any
+Compile with `npm run build`. The package uses the public `@arckhe-hypit/arckhe-hypit/*` interfaces and can live in any
 video project's `packages/`. It is an example to adapt, not an official component to install for every
 animation. The complete runnable Source is [chat.svml](../../chat.svml); see the surrounding
 example README for commands. `font` receives a generic `media:FontStack`, whose faces may come from

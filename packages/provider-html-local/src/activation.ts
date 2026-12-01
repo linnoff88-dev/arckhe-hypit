@@ -5,11 +5,11 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import {
   diagnoseRuntimeExecutable,
   resolveRuntimeExecutable,
-} from "@hypit/runtime-local/node";
+} from "@arckhe-hypit/runtime-local/node";
 
 import { createLocalHtmlProvider } from "./provider.js";
 import { configuredBrowserPath, browserExecutablePath, selectedBrowserVersion } from "./browser.js";
@@ -17,7 +17,7 @@ import type { HtmlBrowserGpu, HtmlQuality, HtmlWorkers } from "./provider.js";
 import { localHtmlBrowserProgram } from "./program.js";
 
 const localHTMLRuntimeAdapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-html-local",
+  use: "@arckhe-hypit/provider-html-local",
   activate(context) {
     if (context.pool === undefined) throw new Error("local HTML renderer Provider Pool is required");
     const config = runtimeConfigObject(context.config, "local HTML renderer");

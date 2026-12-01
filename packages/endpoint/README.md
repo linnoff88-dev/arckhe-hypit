@@ -1,16 +1,16 @@
-# `@hypit/hypit/endpoint`
+# `@arckhe-hypit/arckhe-hypit/endpoint`
 
 SDK for packages that fulfill exact external capabilities.
 
-External Provider packages import this public subpath from the `@hypit/hypit` Distribution. Use `@hypit/hypit` as
+External Provider packages import this public subpath from the `@arckhe-hypit/hypit` Distribution. Use `@arckhe-hypit/hypit` as
 a development dependency, compile the Provider to JavaScript, and ship its code plus any ordinary
 runtime dependencies. The active Distribution supplies this API when loading the package.
 No Hypit checkout is needed to develop or install the extension.
 
 ```ts
-import { defineEndpoint } from "@hypit/hypit/endpoint";
-import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@hypit/hypit/endpoint";
-import { generationTypes, compileWireRequest, sealGeneratedImageSet } from "@hypit/generation";
+import { defineEndpoint } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { generationTypes, compileWireRequest, sealGeneratedImageSet } from "@arckhe-hypit/generation";
 ```
 
 The shipped [project Provider example](../../examples/provider-package/README.md) follows an image
@@ -21,7 +21,7 @@ This SDK also exports `canonicalize`, `BlobRef`, `ResourceId`, `credentialRef` a
 
 For an existing model, name its exact versioned Capability and expected result Type. Map its request
 ports into the service's wire format; the Provider need not import the model's implementation.
-`@hypit/generation` supplies the common generated-media values and optional wire-mapping helpers.
+`@arckhe-hypit/generation` supplies the common generated-media values and optional wire-mapping helpers.
 One Provider can implement multiple capabilities, and another Provider can implement those same
 capabilities. The Profile selects the implementation used by a project.
 
@@ -94,7 +94,7 @@ depends on no Node filesystem, scheduler implementation or video domain.
 
 HTTP is one optional Provider mechanism, not part of the generic Endpoint protocol. HTTP Providers
 import deadlines, Retry-After parsing and structured transport observations from
-`@hypit/hypit/endpoint/http`. Those helpers report what one request attempt observed; they do not
+`@arckhe-hypit/arckhe-hypit/endpoint/http`. Those helpers report what one request attempt observed; they do not
 choose whether catalogue lookup, submission, polling or collection should retry. The Provider owns
 that phase-specific decision and the meaning of every service response.
 

@@ -1,4 +1,4 @@
-# `@hypit/timeline`
+# `@arckhe-hypit/timeline`
 
 Domain contract for one finite absolute program-time axis.
 
@@ -11,7 +11,7 @@ A completed `Timeline` contains only:
 It contains no media, semantic anchors, Tracks, Canvas, author declarations or central event registry.
 Every consumer that shares program time receives the same Timeline value explicitly.
 
-[`@hypit/timeline-author`](../timeline-author/README.md) constructs this value from an acyclic graph
+[`@arckhe-hypit/timeline-author`](../timeline-author/README.md) constructs this value from an acyclic graph
 of named Instants, Windows and typed Extents with one required exclusive `end`. Each named declaration
 naturally publishes an absolute sibling value after finalization. Local domains and media are never
 fields stored inside Timeline.

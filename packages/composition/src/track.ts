@@ -1,16 +1,16 @@
 import { assertAudioLevelAutomation } from "./audio-level-automation.js";
 import type { AudioLevelAutomation, AudioSampleSpan } from "./audio-level-automation.js";
-import { canonicalStringify, isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef, CanonicalValue } from "@hypit/hypit/protocol";
+import { canonicalStringify, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import {
   assertVisualStyleV1,
   VISUAL_IR_V1,
 } from "./visual.js";
-import { assertTimelineIdentity, timelineFrameCount, timelineSampleFrames } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import { assertCompositableSurfaceRef, assertFontArtifactRef } from "@hypit/media";
-import type { CompositableSurfaceRef, FontArtifactRef } from "@hypit/media";
+import { assertTimelineIdentity, timelineFrameCount, timelineSampleFrames } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertCompositableSurfaceRef, assertFontArtifactRef } from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, FontArtifactRef } from "@arckhe-hypit/media";
 
 export type FrameSpan = {
   readonly startFrame: number;

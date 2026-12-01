@@ -27,15 +27,15 @@ supplied separately in the media archive. Download and extract the archive **at 
 
 ```sh
 mkdir -p .hypit
-curl --fail --location 'https://storage.googleapis.com/hypit-public-assets/assets/examples/complex-explainer/v1/20260914/media.tar.gz' --output .hypit/media.tar.gz
-tar -xzf .hypit/media.tar.gz
+curl --fail --location 'https://storage.googleapis.com/hypit-public-assets/assets/examples/complex-explainer/v1/20260914/media.tar.gz' --output .arckhe-hypit/media.tar.gz
+tar -xzf .arckhe-hypit/media.tar.gz
 ```
 
 The archive contains source assets, one portable Result with 50 accepted Outputs and their resource
 files, and the finished film. It preserves the resource bindings inside composite values. It contains
 accepted material rather than generation history; private review notes, credentials and the original
 reference creator's footage are excluded. Media is hosted on Google Cloud Storage and stays outside Git.
-After extraction, `.hypit/media.tar.gz` can be removed to reclaim the archive's download space.
+After extraction, `.arckhe-hypit/media.tar.gz` can be removed to reclaim the archive's download space.
 
 ```sh
 cd productions/explainer
@@ -93,7 +93,7 @@ possible. Script Moments locate spoken changes; authored durations shape how tho
 Read the [Treatment](productions/explainer/TREATMENT.md) and
 [craft notes](productions/explainer/CRAFT-NOTES.md) for the practical reasoning: recovering behavior
 beyond a list of objects, the style change, scene boundaries, semantic events, framing and review.
-The [presenter-led visual explainer playbook](https://github.com/hypit-ai/hypit/blob/main/skills/hypit/references/playbooks/formats/presenter-led-explainer.md)
+The [presenter-led visual explainer playbook](https://github.com/hypit-ai/arckhe-hypit/blob/main/skills/arckhe-hypit/references/playbooks/formats/presenter-led-explainer.md)
 draws out the whole-work relationship for other productions. Components use public
 Author Package and Companion interfaces; Studio and Core contain no dispatch for this example.
 

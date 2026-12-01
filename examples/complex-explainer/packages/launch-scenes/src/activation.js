@@ -1,15 +1,15 @@
 import { sceneCompanions } from "./studio.js";
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
-import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { compositionTypes } from "@hypit/composition";
-import { mediaTypes } from "@hypit/media";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
-import { temporalTypes, assertTemporalInstantFor } from "@hypit/temporal";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
+import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { temporalTypes, assertTemporalInstantFor } from "@arckhe-hypit/temporal";
 import {
   resolveTemporalContext,
   resolveTemporalWindowReference,
@@ -19,7 +19,7 @@ import {
   temporalContextAttributeVocabulary,
   temporalInstantAttributeNames,
   temporalInstantAttributeVocabulary,
-} from "@hypit/temporal/markup";
+} from "@arckhe-hypit/temporal/markup";
 import { renderPoster } from "./render.js";
 const module = { name: "@explainer/launch-scenes", version: "1" },
   type = (name) => ({ module, name }),

@@ -1,4 +1,4 @@
-# `@hypit/script`
+# `@arckhe-hypit/script`
 
 Official raw Script Surface for the Markup Frontend. It parses prose-first named Segment blocks,
 newline-independent Role Cues, Dual Text, Selection and Moment syntax, and lowers them to a
@@ -10,7 +10,7 @@ The package is an ordinary statically declared Surface module. Core does not imp
 know that Script, Segment or Narrative exist.
 
 The official video Distribution installs this package as an ordinary default npm dependency. Script
-owns its parser, formatter, source inverse and Studio temporal-domain facet; `@hypit/script/studio`
+owns its parser, formatter, source inverse and Studio temporal-domain facet; `@arckhe-hypit/script/studio`
 exposes that facet for reuse. Packages that need Script-specific parsing depend on this package,
 while consumers of the result depend on the public Narrative, Caption and Text values instead.
 
@@ -47,7 +47,7 @@ Segment boundary relation with no word units when another contribution consumes 
 The package exports its Manifest, `parseScript`, semantic/source-map projection helpers, a
 semantic-preserving formatter and the raw `decodeScriptSurface` handler. Source ranges and parser
 state remain private to Script; its authored Narrative Record uses the Frontend-neutral type from
-`@hypit/narrative`, so third-party author surfaces can feed the same WhisperX, locator and caption
+`@arckhe-hypit/narrative`, so third-party author surfaces can feed the same WhisperX, locator and caption
 components without importing Script internals.
 
 The Surface exports one full Narrative plus narrow, immutable views:
@@ -61,7 +61,7 @@ The Surface exports one full Narrative plus narrow, immutable views:
 - `script.selection.<id>` is a reusable explicit Selection;
 - `script.moment.<id>` is a reusable explicit Moment.
 
-`@hypit/narrative-caption` relates the separately exported Caption units to Narrative Tokens and
+`@arckhe-hypit/narrative-caption` relates the separately exported Caption units to Narrative Tokens and
 projects them through explicit Narrative time. Seedance consumes dialogue `Text`,
 Estimate and TTS consume speech `Text`, and optional semantic preparation consumes the Segment excerpt. None imports
 Script's parser AST. Another authoring package may produce the same ordinary Text, Narrative and

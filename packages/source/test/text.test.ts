@@ -5,12 +5,12 @@ import {
   maskSourceHeader,
   parseSourceHeader,
   SourceHeaderError,
-} from "@hypit/source/text";
+} from "@arckhe-hypit/source/text";
 
 test("Source Header explicitly selects one Frontend and masking preserves offsets", () => {
-  const text = '<?svml using="@hypit/markup@1"?>\n\n<svml/>\n';
+  const text = '<?svml using="@arckhe-hypit/markup@1"?>\n\n<svml/>\n';
   const header = parseSourceHeader("main.svml", text);
-  assert.equal(header.using, "@hypit/markup@1");
+  assert.equal(header.using, "@arckhe-hypit/markup@1");
   const masked = maskSourceHeader(text, header);
   assert.equal(masked.length, text.length);
   assert.equal(masked.indexOf("<svml/>"), text.indexOf("<svml/>"));
@@ -28,8 +28,8 @@ test("Header masking preserves UTF-16 offsets for a non-BMP Frontend request", (
 
 test("Source Header accepts a UTF-8 BOM but no implicit or duplicate Frontend", () => {
   assert.equal(
-    parseSourceHeader("bom.svs", '\ufeff<?svml using="@hypit/recipe@1"?>\n<sheet/>').using,
-    "@hypit/recipe@1",
+    parseSourceHeader("bom.svs", '\ufeff<?svml using="@arckhe-hypit/recipe@1"?>\n<sheet/>').using,
+    "@arckhe-hypit/recipe@1",
   );
   assert.throws(
     () => parseSourceHeader("missing.svml", "<svml/>"),

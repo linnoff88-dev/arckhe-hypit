@@ -1,4 +1,4 @@
-import type { CanonicalValue } from "@hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/protocol";
 
 const BARE = /^[^\s;,\[\]{}"']+$/u;
 const NUMBER = /^-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?$/u;

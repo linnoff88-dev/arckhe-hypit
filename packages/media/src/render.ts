@@ -1,5 +1,5 @@
-import { isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import { isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 const FONT_MEDIA_TYPES = new Set([
   "font/otf",

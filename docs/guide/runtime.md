@@ -29,7 +29,7 @@ hypit runtime init
 ```
 
 `runtime init` writes an editable starter `hypit.runtime.json` and selects it through the project's
-`.hypit/runtime` file. It preserves an existing Profile and performs no installation, login or execution.
+`.arckhe-hypit/runtime` file. It preserves an existing Profile and performs no installation, login or execution.
 The starter offers HypiHub for hosted generation and WhisperX, with local media processing and rendering.
 Choose the services that fit the work before preparing them. Local inference and project Providers can
 use the same setup, including alongside HypiHub.
@@ -45,16 +45,16 @@ A small local-processing Profile looks like this:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {},
   "endpoints": {
-    "media.local": { "use": "@hypit/media-local" }
+    "media.local": { "use": "@arckhe-hypit/media-local" }
   },
   "bindings": {}
 }
 ```
 
-`dataRoot` locates active execution data and working files, separately from the `.hypit/runtime`
+`dataRoot` locates active execution data and working files, separately from the `.arckhe-hypit/runtime`
 selection file. Each `endpoints` entry selects an installed Provider and its configuration. Credentials
 use references into a selected store; secret values stay outside the Profile and Sources.
 
@@ -63,7 +63,7 @@ binding states which instance to use. For example, with an explicitly configured
 
 ```json
 "bindings": {
-  "@hypit/whisperx@1#whisperx-alignment": "whisperx.local"
+  "@arckhe-hypit/whisperx@1#whisperx-alignment": "whisperx.local"
 }
 ```
 
@@ -145,7 +145,7 @@ of files a component reads later.
 
 ## Keep products with the project
 
-Results live with the project in `.hypit/results` on the machine running Hypit. A local workstation,
+Results live with the project in `.arckhe-hypit/results` on the machine running Hypit. A local workstation,
 an SSH Linux host and the official WebUI backend use the same rule: the whole Runtime moves to that
 host instead of splitting its queue, working files and Result storage across services. Archive or
 migrate completed Results explicitly after a Build when needed.
@@ -157,5 +157,5 @@ future reuse. `get` creates a separate export when a person or another tool need
 
 `builds`, `history`, `inspect` and `get` read project Results without requiring the original Runtime.
 For exact storage and execution interfaces, see the
-[Result package](https://github.com/hypit-ai/hypit/blob/main/packages/result/README.md) and
-[local Runtime package](https://github.com/hypit-ai/hypit/blob/main/packages/runtime-local/README.md).
+[Result package](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/result/README.md) and
+[local Runtime package](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/runtime-local/README.md).

@@ -1,7 +1,7 @@
-import { compositionTypes } from "@hypit/composition";
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { sameType } from "@hypit/hypit/protocol";
-import type { StructuredSurfaceHandler } from "@hypit/hypit/markup";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StructuredSurfaceHandler } from "@arckhe-hypit/arckhe-hypit/markup";
 import { htmlDocumentFragment } from "./fragment.js";
 
 export const decodeHtmlDocumentSurface: StructuredSurfaceHandler = ({ element, resolveReference }) => {

@@ -1,9 +1,9 @@
-import { captionFineStudioTrackCompanions } from "@hypit/caption-fine/studio";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
-import { createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { canonicalize } from "@hypit/hypit/protocol";
+import { captionFineStudioTrackCompanions } from "@arckhe-hypit/caption-fine/studio";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
+import { createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   captionFARCKHÉnifest,
   captionFineModuleRef,
@@ -12,7 +12,7 @@ import {
   decodeFineCaptionTrackSurface,
   scheduleFineCaption,
   assertFineCaptionSchedule,
-} from "@hypit/caption-fine";
+} from "@arckhe-hypit/caption-fine";
 const module = { name: "@explainer/single-line-captions", version: "1" },
   producer = { module, name: "schedule" };
 const manifest = {

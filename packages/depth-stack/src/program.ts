@@ -1,19 +1,19 @@
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   assertFontArtifactRef,
-} from "@hypit/media";
+} from "@arckhe-hypit/media";
 import {
   assertVisualFrameTreatment,
   assertMediaLayerSet,
-} from "@hypit/visual-track";
-import { canonicalize } from "@hypit/hypit/protocol";
-import { verifyText } from "@hypit/hypit/text";
-import type { Text } from "@hypit/hypit/text";
-import { assertSpatialFrame } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
-import { assertTemporalInstantFor } from "@hypit/temporal";
-import type { TemporalInstant } from "@hypit/temporal";
+} from "@arckhe-hypit/visual-track";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { verifyText } from "@arckhe-hypit/arckhe-hypit/text";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
+import { assertSpatialFrame } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { assertTemporalInstantFor } from "@arckhe-hypit/temporal";
+import type { TemporalInstant } from "@arckhe-hypit/temporal";
 
 import type {
   DeckCardTone,

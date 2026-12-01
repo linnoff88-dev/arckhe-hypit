@@ -3,18 +3,18 @@ import type {
   BuildCommand,
   TypeRef,
   CapabilityRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   ProducerHandler,
-} from "@hypit/producer";
-import type { EndpointRegistrationOptions, EndpointScheduling, ImmediateEndpointHandler, AsyncEndpoint } from "@hypit/endpoint";
+} from "@arckhe-hypit/producer";
+import type { EndpointRegistrationOptions, EndpointScheduling, ImmediateEndpointHandler, AsyncEndpoint } from "@arckhe-hypit/endpoint";
 
 export type {
   ProducerHandler,
   ProducerHandlerContext,
   ProducerHandlerResult,
   ProducerRegistrar,
-} from "@hypit/producer";
+} from "@arckhe-hypit/producer";
 
 export type ExecutorExecutionOutcome = {
   readonly command: string;

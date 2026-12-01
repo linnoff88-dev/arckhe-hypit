@@ -1,4 +1,4 @@
-import type { ModuleRef } from "@hypit/protocol";
+import type { ModuleRef } from "@arckhe-hypit/protocol";
 
 import type {
   RawSurfaceDeclaration,

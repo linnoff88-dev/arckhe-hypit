@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/studio",
+  "name": "@arckhe-hypit/studio",
   "version": "0.2.0",
   "private": true,
   "type": "module",
@@ -17,34 +17,34 @@
     "LOCALIZATION.md"
   ],
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/html-program": "workspace:^0.1.0",
-    "@hypit/media-local": "workspace:^0.2.0",
-    "@hypit/media-operations": "workspace:^0.2.0",
-    "@hypit/studio-companion": "workspace:^0.1.1",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0",
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/html-program": "workspace:^0.1.0",
+    "@arckhe-hypit/media-local": "workspace:^0.2.0",
+    "@arckhe-hypit/media-operations": "workspace:^0.2.0",
+    "@arckhe-hypit/studio-companion": "workspace:^0.1.1",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0",
     "vite": "8.2.2"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/audio-track": "workspace:*",
-    "@hypit/caption": "workspace:*",
-    "@hypit/cli": "workspace:*",
-    "@hypit/compiler": "workspace:*",
-    "@hypit/composition": "workspace:*",
-    "@hypit/html-program": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/result": "workspace:*",
-    "@hypit/script": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/timeline": "workspace:*",
-    "@hypit/video": "workspace:*",
-    "@hypit/visual-track": "workspace:*",
+    "@arckhe-hypit/audio-track": "workspace:*",
+    "@arckhe-hypit/caption": "workspace:*",
+    "@arckhe-hypit/cli": "workspace:*",
+    "@arckhe-hypit/compiler": "workspace:*",
+    "@arckhe-hypit/composition": "workspace:*",
+    "@arckhe-hypit/html-program": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/result": "workspace:*",
+    "@arckhe-hypit/script": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
+    "@arckhe-hypit/video": "workspace:*",
+    "@arckhe-hypit/visual-track": "workspace:*",
     "sharp": "0.35.4"
   }
 }

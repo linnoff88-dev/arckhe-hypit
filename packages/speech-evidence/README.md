@@ -1,9 +1,9 @@
-# `@hypit/speech-evidence`
+# `@arckhe-hypit/speech-evidence`
 
 Provider-neutral acoustic and word-alignment observations. Evidence is not the authored semantic truth.
 
-External package authors import these contracts from `@hypit/speech-evidence`; their logical
-Module identity remains `@hypit/speech-evidence@1`.
+External package authors import these contracts from `@arckhe-hypit/speech-evidence`; their logical
+Module identity remains `@arckhe-hypit/speech-evidence@1`.
 
 `SpeechEvidenceAudio` carries canonical 16 kHz mono WAV bytes, their exact sample count and the
 `LocalTemporalDomain` identity from which they were projected. `AlignedTranscriptEvidence` preserves

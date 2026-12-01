@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/media-operations",
+  "name": "@arckhe-hypit/media-operations",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,26 +15,26 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/composition": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/run": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/timeline": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/composition": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/run": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   }
 }

@@ -1,9 +1,9 @@
-import type { CaptionStyleIntent } from "@hypit/caption";
-import { sealCaptionStyle } from "@hypit/caption";
-import { assertFontArtifactRef } from "@hypit/media";
-import type { FontArtifactRef } from "@hypit/media";
-import { canonicalStringify } from "@hypit/hypit/protocol";
-import type { Recipe } from "@hypit/hypit/recipe";
+import type { CaptionStyleIntent } from "@arckhe-hypit/caption";
+import { sealCaptionStyle } from "@arckhe-hypit/caption";
+import { assertFontArtifactRef } from "@arckhe-hypit/media";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { canonicalStringify } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import type { FineCaptionGlyphPaint, FineCaptionParameters } from "./types.js";
 import {
@@ -13,7 +13,7 @@ import {
   fineCaptionRequiredRecipeProperties,
 } from "./recipe.js";
 
-export const FINE_CAPTION_FAMILY = "@hypit/caption-fine@1";
+export const FINE_CAPTION_FAMILY = "@arckhe-hypit/caption-fine@1";
 
 const ALLOWED_PROPERTIES = new Set<string>([
   ...fineCaptionRequiredRecipeProperties,

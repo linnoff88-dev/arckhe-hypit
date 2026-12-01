@@ -1,6 +1,6 @@
-import { assertCaptionDocumentIdentity, assertCaptionTimingForDocument } from "@hypit/caption";
-import type { CaptionDocument, CaptionTiming, CaptionTimingUnit } from "@hypit/caption";
-import type { NarrativeProjection } from "@hypit/narrative-temporal";
+import { assertCaptionDocumentIdentity, assertCaptionTimingForDocument } from "@arckhe-hypit/caption";
+import type { CaptionDocument, CaptionTiming, CaptionTimingUnit } from "@arckhe-hypit/caption";
+import type { NarrativeProjection } from "@arckhe-hypit/narrative-temporal";
 
 import type { NarrativeCaptionBinding } from "./types.js";
 import { NarrativeCaptionTimingError } from "./error.js";

@@ -1,4 +1,4 @@
-# `@hypit/caption-fine`
+# `@arckhe-hypit/caption-fine`
 
 The fine-grained, uniform-flow Caption family. Recipes control placement, typography, Paint,
 active-word treatment and motion. It renders authored Cues whose tokens all obey the same layout,
@@ -20,7 +20,7 @@ Style's placement without regions. Region Evidence is authored numeric input map
 evidence to the composition that consumes it; it is not a face-tracking request:
 
 ```xml
-<import as="region" from="@hypit/region-evidence@1"/>
+<import as="region" from="@arckhe-hypit/region-evidence@1"/>
 <region:Evidence id="heads" within={vertical.bounds} timeline={speech.timeline}
   recipe={tracking.heads.default}/>
 <caption-fine:Caption id="captions-track" document={story.caption} timing={story-captions}
@@ -147,9 +147,9 @@ The Hypit Skill's Caption craft page owns grouping and visual direction.
 `font` accepts an exact face or ordered stack. A local file declared through `media:Font` can be the
 primary face or a `<caption-fine:Fallback font={...}/>` child, just like a bundled face. See
 [Media font assets](../media/README.md#font-files) and the independently installed
-[`@hypit/fontsource` adapter](../fontsource/README.md).
+[`@arckhe-hypit/fontsource` adapter](../fontsource/README.md).
 
-The package's Studio facet, published as `@hypit/caption-fine/studio`, reads the same schedule and
+The package's Studio facet, published as `@arckhe-hypit/caption-fine/studio`, reads the same schedule and
 authored Use Style references. It presents the actual Cue timing and exposes Use timing and supported
 Style edits in the Inspector. Runtime and authoring support therefore ship as one versioned capability
 rather than as independently versioned packages.

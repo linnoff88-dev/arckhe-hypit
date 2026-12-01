@@ -2,12 +2,12 @@ import {
   createRuntimeCredentialStoreAdapterFacet,
   runtimeConfigExact,
   runtimeConfigObject,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { EnvironmentCredentialStore } from "./index.js";
 
 const environmentCredentialStoreAdapter = createRuntimeCredentialStoreAdapterFacet({
-  use: "@hypit/credential-store-env",
+  use: "@arckhe-hypit/credential-store-env",
   validate(context) {
     const config = runtimeConfigObject(context.config, "environment CredentialStore");
     runtimeConfigExact(config, [], "environment CredentialStore");

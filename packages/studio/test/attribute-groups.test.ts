@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { parseStructuredElement } from "@hypit/markup";
-import { audioTrackModuleRef } from "@hypit/audio-track";
-import type { StudioPlacement, StudioItemDraft, StudioTrackCompanion } from "@hypit/studio-companion";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import { audioTrackModuleRef } from "@arckhe-hypit/audio-track";
+import type { StudioPlacement, StudioItemDraft, StudioTrackCompanion } from "@arckhe-hypit/studio-companion";
 import { audioTrackStudioTrackCompanions } from "../../audio-track/src/studio.js";
 import { sourceBindingsForDraft, inspectorFieldsForBindings } from "../src/parameters.js";
 import { serializeAttributeGroup, validateParameterValue } from "../src/parameter-values.js";

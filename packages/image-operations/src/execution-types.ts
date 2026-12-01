@@ -1,5 +1,5 @@
-import type { BlobRef } from "@hypit/hypit/protocol";
-import type { Canvas, SpatialFrame } from "@hypit/spatial";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Canvas, SpatialFrame } from "@arckhe-hypit/spatial";
 
 export type ImageInterpolation = "nearest" | "linear" | "cubic" | "area" | "lanczos";
 export type ImageFit = "contain" | "cover" | "stretch";

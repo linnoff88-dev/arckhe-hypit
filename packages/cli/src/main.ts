@@ -1,8 +1,8 @@
 import { randomBytes } from "node:crypto";
 import { resolve } from "node:path";
 
-import { orderedBuildId } from "@hypit/protocol";
-import { parseSourceHeader } from "@hypit/source/text";
+import { orderedBuildId } from "@arckhe-hypit/protocol";
+import { parseSourceHeader } from "@arckhe-hypit/source/text";
 
 import { unreachedGenerations } from "./reachability.js";
 import { checkRunFile, collectRunFrontends, loadRunFile } from "./run-file.js";
@@ -21,7 +21,7 @@ import { isProjectResultCommand, runProjectResultCommand } from "./commands/resu
 import { isEnvironmentCommand, runEnvironmentCommand } from "./commands/environment.js";
 import { isExecutionCommand, runExecutionCommand } from "./commands/execution.js";
 import { inlineValuePreview } from "./runtime-view.js";
-import { resolveProjectRoot } from "@hypit/project";
+import { resolveProjectRoot } from "@arckhe-hypit/project";
 import { loadDiscoveredSourcePackages } from "./source-packages.js";
 import {
   buildStatusView,

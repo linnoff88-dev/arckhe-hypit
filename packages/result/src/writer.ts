@@ -1,4 +1,4 @@
-import type { BlobRef, CanonicalValue, TypeRef, TypedRecord } from "@hypit/protocol";
+import type { BlobRef, CanonicalValue, TypeRef, TypedRecord } from "@arckhe-hypit/protocol";
 
 import type {
   BuildResultFileRef,

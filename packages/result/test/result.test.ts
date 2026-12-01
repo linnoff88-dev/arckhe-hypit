@@ -5,8 +5,8 @@ import { join } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import test from "node:test";
 
-import { buildResultDirectory, FileBuildResult, FileBuildResultRepository, syncBuildResultOutputs } from "@hypit/result/node";
-import type { BlobRef, BuildState, TypeRef } from "@hypit/protocol";
+import { buildResultDirectory, FileBuildResult, FileBuildResultRepository, syncBuildResultOutputs } from "@arckhe-hypit/result/node";
+import type { BlobRef, BuildState, TypeRef } from "@arckhe-hypit/protocol";
 
 const videoType: TypeRef = {
   module: { name: "example.media", version: "1" },
@@ -534,7 +534,7 @@ test("Result writer bounds resource writes and drains started work before a fail
     kind: "blob", resource: `res_${String(index).padStart(2, "0")}`,
     size: 1, mediaType: "image/png",
   }));
-  const input = (target: import("@hypit/result").BuildResultWriteTarget) => syncBuildResultOutputs({
+  const input = (target: import("@arckhe-hypit/result").BuildResultWriteTarget) => syncBuildResultOutputs({
     manifest: {
       format: "hypit.build-result@1" as const,
       id: "bld_20260924T110000001Z_0000000001",

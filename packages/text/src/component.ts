@@ -1,6 +1,6 @@
-import type { AdmissionPackage } from "@hypit/admission";
-import type { ProducerPackage, ProducerHandlerContext } from "@hypit/producer";
-import type { StoredValue } from "@hypit/protocol";
+import type { AdmissionPackage } from "@arckhe-hypit/admission";
+import type { ProducerPackage, ProducerHandlerContext } from "@arckhe-hypit/producer";
+import type { StoredValue } from "@arckhe-hypit/protocol";
 
 import {
   textProducers,

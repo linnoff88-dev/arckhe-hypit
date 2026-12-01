@@ -1,4 +1,4 @@
-# `@hypit/wan`
+# `@arckhe-hypit/wan`
 
 Exact author/compute contracts and package-owned author Surfaces for Wan 2.7 Image and Wan 2.7 Image
 Pro.

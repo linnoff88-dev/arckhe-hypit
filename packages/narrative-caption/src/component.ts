@@ -1,9 +1,9 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { CaptionDocument, CaptionTiming } from "@hypit/caption";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { NarrativeProjection } from "@hypit/narrative-temporal";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { CaptionDocument, CaptionTiming } from "@arckhe-hypit/caption";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { NarrativeProjection } from "@arckhe-hypit/narrative-temporal";
 
 import { assertNarrativeCaptionBindingIdentity } from "./identity.js";
 import { narrativeCaptionProducers, narrativeCaptionTypes } from "./manifest.js";

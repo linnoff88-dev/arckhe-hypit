@@ -1,16 +1,16 @@
 # Example component fixture
 
 A small complete package for learning Manifest, Surface, Fragment, Producer and activation wiring. Framework-facing imports come from
-the narrow `@hypit/hypit/author`, `producer`, `admission` and `markup` subpaths; video-domain imports
-use their owning packages, such as `@hypit/composition` and `@hypit/temporal`. Declare these libraries
+the narrow `@arckhe-hypit/arckhe-hypit/author`, `producer`, `admission` and `markup` subpaths; video-domain imports
+use their owning packages, such as `@arckhe-hypit/composition` and `@arckhe-hypit/temporal`. Declare these libraries
 as ordinary dependencies and the language Host as a compatible peer. TypeScript and Node types are
 build tooling. Dependencies are installed by the package manager, not bundled into the tarball.
 
 It contains a Module Manifest with nominal Types and deterministic Producers, validators, a structured
 Surface decoder returning `records`, `components`, `fragments` and `exports`, and sealed Fragments with
 literal `fragment-input`, `fragment-operation` and `output` references. `src/temporal.ts` shows the
-Surface-side `@hypit/temporal/markup` Window/Instant reference resolvers; that package is distinct from the
-graph-side `@hypit/temporal` Producers.
+Surface-side `@arckhe-hypit/temporal/markup` Window/Instant reference resolvers; that package is distinct from the
+graph-side `@arckhe-hypit/temporal` Producers.
 
 The Surfaces demonstrate a box, a text surface, an image slot and a Style decoder. The slot is a graph
 input; it is not a file bundled by the package. `preview/Box.png` is a real catalogue frame supplied
@@ -35,8 +35,8 @@ name. The fixture's `workspace:` ranges connect it to the repository during Hypi
 copied package, replace them with the selected installed releases before using npm. For example:
 
 ```bash
-npm install --save-dev @hypit/hypit@<selected-release>
-npm install @hypit/composition@<version> @hypit/media@<version> @hypit/spatial@<version> @hypit/temporal@<version> @hypit/timeline@<version>
+npm install --save-dev @arckhe-hypit/hypit@<selected-release>
+npm install @arckhe-hypit/composition@<version> @arckhe-hypit/media@<version> @arckhe-hypit/spatial@<version> @arckhe-hypit/temporal@<version> @arckhe-hypit/timeline@<version>
 npm run build
 npm pack
 ```

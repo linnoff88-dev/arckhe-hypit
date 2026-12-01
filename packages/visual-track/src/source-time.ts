@@ -2,9 +2,9 @@ import type {
   VisualSourceTimeMap,
   VisualSourceTimePiece,
   VisualSourceTimeRational,
-} from "@hypit/composition";
-import { assertTimelineIdentity } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+} from "@arckhe-hypit/composition";
+import { assertTimelineIdentity } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import type {
   VisualSourceTimeBounds,

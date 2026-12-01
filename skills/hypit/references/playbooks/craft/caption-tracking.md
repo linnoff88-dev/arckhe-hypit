@@ -102,7 +102,7 @@ heads.default {
 ## Connect the placement to Caption
 
 ```svml
-<import as="region" from="@hypit/region-evidence@1"/>
+<import as="region" from="@arckhe-hypit/region-evidence@1"/>
 <region:Evidence id="heads" within={vertical.bounds} timeline={speech.timeline}
   recipe={tracking.heads.default}/>
 <caption-fine:Caption id="captions" document={story.caption} timing={story-captions}
@@ -115,7 +115,7 @@ The Region Evidence series ids match Script Roles. Fine places a single-Role Cue
 center; `anchor-x: center` and `anchor-y: bottom` put the Cue above it. The Style still owns its width,
 font and motion. Supplying `regions` requires every Cue on that Track to have one Script Role, even
 when that particular Role uses fixed placement. Author the relevant Role Cues in Script. The
-`@hypit/region-evidence` and `@hypit/caption-fine` READMEs own the exact data behavior.
+`@arckhe-hypit/region-evidence` and `@arckhe-hypit/caption-fine` READMEs own the exact data behavior.
 
 ## Inspect the actual placement
 

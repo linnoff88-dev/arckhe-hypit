@@ -17,12 +17,12 @@ Choose a Kit whose fixed assumptions serve that intention:
 
 | Direction needed | Where to look |
 | --- | --- |
-| The fixed phone-video capture wording, followed by Person, Shot and Setting | The installed `@hypit/gpt-image-kits` README and its `phone-ugc-v1` template |
-| A speaking performer, podcast, street encounter, video call, silent B-roll, or motion/camera transfer | The installed `@hypit/seedance-kits` README and its corresponding exported template |
+| The fixed phone-video capture wording, followed by Person, Shot and Setting | The installed `@arckhe-hypit/gpt-image-kits` README and its `phone-ugc-v1` template |
+| A speaking performer, podcast, street encounter, video call, silent B-roll, or motion/camera transfer | The installed `@arckhe-hypit/seedance-kits` README and its corresponding exported template |
 
 These are packaged Sources, so their README and exported `.svs` files supply the template names,
 Text slots, defaults and Recipe choices. A package's Surface vocabulary serves a different role:
-`hypit vocabulary @hypit/text --tag Render` describes assembly, and the selected model's vocabulary
+`hypit vocabulary @arckhe-hypit/text --tag Render` describes assembly, and the selected model's vocabulary
 describes generation. Read the chosen template when its fixed text or a choice's exact wording matters.
 
 For an ordinary speaking passage, connect the Segment's `.dialogue` and this passage's action;
@@ -42,7 +42,7 @@ one fixed capture direction, requires the current shot and direction, offers a r
 and includes a screen note only when the render selects it:
 
 ```svs
-<?svml using="@hypit/text/svs@1"?>
+<?svml using="@arckhe-hypit/text/svs@1"?>
 
 <sheet version="1" id="phone-shot">
   text-template.phone-shot {
@@ -115,9 +115,9 @@ produced elsewhere remains a graph edge rather than being copied into a scalar b
 ## Render it in an Author Source
 
 ```svml
-<?svml using="@hypit/markup@1"?>
+<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import as="text" from="@hypit/text@1"/>
+  <import as="text" from="@arckhe-hypit/text@1"/>
   <import as="kit" source="./phone-shot.svs"/>
   <import as="recipes" source="./look.svs"/>
 
@@ -138,7 +138,7 @@ produced elsewhere remains a graph edge rather than being copied into a scalar b
 Save the template above as `phone-shot.svs`. For this example, `look.svs` can be:
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 <sheet version="1">
   prompt.main { camera: handheld; }
 </sheet>

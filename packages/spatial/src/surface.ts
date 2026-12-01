@@ -1,11 +1,11 @@
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import type { AuthorValueRef } from "@hypit/hypit/author";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { AuthorValueRef } from "@arckhe-hypit/arckhe-hypit/author";
 import type {
   StructuredElement,
   StructuredSurfaceHandler,
   SurfaceResolvedReference,
   MarkupAttributeValue,
-} from "@hypit/hypit/markup";
+} from "@arckhe-hypit/arckhe-hypit/markup";
 
 import {
   anchoredFrameFragment,

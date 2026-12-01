@@ -1,7 +1,7 @@
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { timelineTypes } from "@hypit/timeline";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import { regionEvidenceFragment } from "./fragment.js";
 

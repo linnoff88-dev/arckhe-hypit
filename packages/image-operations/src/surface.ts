@@ -1,6 +1,6 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/hypit/markup";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { imageTransformFragment } from "./fragment.js";
 import { imageTransformTypes } from "./manifest.js";

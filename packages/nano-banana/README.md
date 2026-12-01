@@ -1,4 +1,4 @@
-# `@hypit/nano-banana`
+# `@arckhe-hypit/nano-banana`
 
 Exact author/compute contracts and package-owned author Surfaces for Nano Banana 2 and Nano Banana Pro.
 

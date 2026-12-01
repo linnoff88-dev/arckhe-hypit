@@ -1,6 +1,6 @@
-import type { ModuleManifest, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import type { ModuleManifest, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const timelineModuleRef = { name: "@hypit/timeline", version: "1" } as const;
+export const timelineModuleRef = { name: "@arckhe-hypit/timeline", version: "1" } as const;
 export const timelineTypes = {
   timeline: { module: timelineModuleRef, name: "Timeline" },
   clock: { module: timelineModuleRef, name: "Clock" },

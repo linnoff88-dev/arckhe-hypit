@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import { captionDocument, decodeScriptSurface, parseScript } from "@hypit/script";
-import { scriptStudioTemporalDomains } from "@hypit/script/studio";
-import type { ScriptStudioObservation } from "@hypit/script/studio";
+import { narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import { captionDocument, decodeScriptSurface, parseScript } from "@arckhe-hypit/script";
+import { scriptStudioTemporalDomains } from "@arckhe-hypit/script/studio";
+import type { ScriptStudioObservation } from "@arckhe-hypit/script/studio";
 
 test("Studio observes and edits the compiler's Script body without changing its prose", () => {
   const companion = scriptStudioTemporalDomains[0]!;

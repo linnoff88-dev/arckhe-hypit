@@ -1,6 +1,6 @@
-import type { CaptionDocument, CaptionProgram, CaptionTiming } from "@hypit/caption";
-import { captionTypes } from "@hypit/caption";
-import { compositionTypes } from "@hypit/composition";
+import type { CaptionDocument, CaptionProgram, CaptionTiming } from "@arckhe-hypit/caption";
+import { captionTypes } from "@arckhe-hypit/caption";
+import { compositionTypes } from "@arckhe-hypit/composition";
 import { fineCaptionEditableDefaults } from "./recipe.js";
 import { captionFARCKHÉrkupSurfaces, captionFineModuleRef } from "./manifest.js";
 import type { FineCaptionSchedule } from "./types.js";
@@ -10,8 +10,8 @@ import type {
   StudioItemDraft,
   StudioInspectorObjectDraft,
   StudioInspectorFieldDeclaration,
-} from "@hypit/studio-companion";
-import { authoredChildFor, requiredReferencedValue, requiredSurfaceValue } from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
+import { authoredChildFor, requiredReferencedValue, requiredSurfaceValue } from "@arckhe-hypit/studio-companion";
 
 const styleSurface = captionFARCKHÉrkupSurfaces.find((surface) => surface.name === "style");
 
@@ -185,7 +185,7 @@ export const captionFineStudioTrackCompanions: readonly StudioTrackCompanion[] =
   },
 ];
 
-export const captionFineStudioParameterCompanions: readonly import("@hypit/studio-companion").StudioParameterCompanion[] = [{
+export const captionFineStudioParameterCompanions: readonly import("@arckhe-hypit/studio-companion").StudioParameterCompanion[] = [{
   id: "style", match: { module: captionFineModuleRef, surface: "style" },
   bindings: [{ name: "font", companion: true }, { name: "recipe", recipe: { bindings: recipeVocabulary.map(({ name }) => ({ name,
     ...(Object.hasOwn(fineCaptionEditableDefaults, name) ? { fallback: fineCaptionEditableDefaults[name as keyof typeof fineCaptionEditableDefaults] } : {}),

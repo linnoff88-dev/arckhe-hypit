@@ -14,7 +14,7 @@ or [updates](#let-the-installation-channel-own-updates) for the current question
 | Part | What it supplies | Where changes belong |
 | --- | --- | --- |
 | Hypit Skill | Production judgment and navigation | The Skill's own installation channel |
-| Executable Distribution, `@hypit/hypit` | CLI, embedded Core and product-selected default packages | Its npm/release installation |
+| Executable Distribution, `@arckhe-hypit/hypit` | CLI, embedded Core and product-selected default packages | Its npm/release installation |
 | Video project | Sources, Runs, assets, project packages, selected Profile and Results | The project's files and package lock |
 
 An installed Skill does not install the executable. Installing the executable does not connect an
@@ -43,8 +43,8 @@ is a configuration question, not evidence that Hypit needs reinstalling.
 If the shell cannot find the executable, inspect existing package records:
 
 ```bash
-npm ls @hypit/hypit --depth=0
-npm ls --global @hypit/hypit --depth=0
+npm ls @arckhe-hypit/hypit --depth=0
+npm ls --global @arckhe-hypit/hypit --depth=0
 npm prefix --global
 ```
 
@@ -59,13 +59,13 @@ releases. Record the useful command and location in project notes when resuming 
 For a machine-wide published installation:
 
 ```bash
-npm install --global @hypit/hypit
+npm install --global @arckhe-hypit/hypit
 ```
 
 For a project that deliberately keeps the executable in its dependencies:
 
 ```bash
-npm install --save-dev @hypit/hypit
+npm install --save-dev @arckhe-hypit/hypit
 npm exec --no -- hypit version
 ```
 
@@ -115,10 +115,10 @@ hypit version --check
 This read-only query reports npm release information and its source. `--registry <url>` selects a
 registry for the check; `--json` gives structured output. Local `hypit version` and `--version`
 do not contact a registry. With an older executable lacking the command, use
-`npm view @hypit/hypit@latest version` through the project's configured registry.
+`npm view @arckhe-hypit/hypit@latest version` through the project's configured registry.
 
 A failed query leaves the remote release unknown. A different version can mean a newer checkout or
-a stale mirror. Read the relevant [release notes](https://github.com/hypit-ai/hypit/releases) and
+a stale mirror. Read the relevant [release notes](https://github.com/hypit-ai/arckhe-hypit/releases) and
 explain which installation and behavior would change.
 
 ## Check and update the relevant installation
@@ -126,13 +126,13 @@ explain which installation and behavior would change.
 When the chosen target is the latest published release, update the selected installation only:
 
 ```bash
-npm install --global @hypit/hypit@latest
+npm install --global @arckhe-hypit/hypit@latest
 ```
 
 For the project-local development dependency shown above, run instead from that project:
 
 ```bash
-npm install --save-dev @hypit/hypit@latest
+npm install --save-dev @arckhe-hypit/hypit@latest
 npm exec --no -- hypit version
 ```
 

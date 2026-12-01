@@ -1,13 +1,13 @@
 import {
   sealCompiledGraph,
   verifyCompiledGraph,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   CompiledGraph,
   GraphValueRef,
   LinkedProgram,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import {
   bindAuthorFragment,

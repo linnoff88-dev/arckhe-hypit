@@ -1,17 +1,17 @@
-import type { BlobAttachment } from "@hypit/hypit/workspace";
-import type { BuildResultForward } from "@hypit/hypit/result";
-import type { ExecutorRunResult, ExecutorOptions, ProducerRegistry } from "@hypit/hypit/executor";
-import type { BuildDefinition, BuildState, CanonicalValue, CapabilityRef, Need, StoredValue } from "@hypit/hypit/protocol";
+import type { BlobAttachment } from "@arckhe-hypit/arckhe-hypit/workspace";
+import type { BuildResultForward } from "@arckhe-hypit/arckhe-hypit/result";
+import type { ExecutorRunResult, ExecutorOptions, ProducerRegistry } from "@arckhe-hypit/arckhe-hypit/executor";
+import type { BuildDefinition, BuildState, CanonicalValue, CapabilityRef, Need, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   CapacityReservation,
   CredentialAcquisition,
   CredentialRef,
   OperationSnapshot,
   ResourceStore,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { BuildCatalogDescriptor } from "./catalog.js";
 import type { BuildCompletion, BuildExecutionStop, BuildResultRepositoryLocation } from "./execution.js";
-import type { RuntimeDoctorDiagnostic } from "@hypit/runtime-local/extension";
+import type { RuntimeDoctorDiagnostic } from "@arckhe-hypit/runtime-local/extension";
 
 export type RuntimeHostActiveBuildSubmission = {
   readonly id: string;
@@ -31,7 +31,7 @@ export type BuildActivity = "submitting" | "ready" | "running" | "waiting" | "sa
 
 export type BuildOperationView = {
   readonly id?: string;
-  readonly receipt?: import("@hypit/hypit/runtime").OperationReceipt;
+  readonly receipt?: import("@arckhe-hypit/arckhe-hypit/runtime").OperationReceipt;
   readonly wakeAt?: number;
   readonly endpoint: string;
   readonly status: OperationSnapshot["status"];
@@ -80,7 +80,7 @@ export type RuntimeHostCredentialStatus = RuntimeHostCredentialDescription & {
 
 export type RuntimeHostControl = {
   /** Build evidence while active. Finished evidence is read through its Result Repository. */
-  logs?(build: string, lines: number): Promise<import("@hypit/hypit/runtime").ExecutionLogView | undefined>;
+  logs?(build: string, lines: number): Promise<import("@arckhe-hypit/arckhe-hypit/runtime").ExecutionLogView | undefined>;
   inspect(build: string): Promise<BuildView | undefined>;
   activity(): Promise<{
     readonly builds: readonly BuildView[];
@@ -125,7 +125,7 @@ export type RuntimeHostExecution = RuntimeHostControl & RuntimeHostCredentialCon
       readonly repository: BuildResultRepositoryLocation;
       readonly title?: string;
       readonly forwards?: readonly BuildResultForward[];
-      readonly resourceReferences?: Readonly<Record<string, import("@hypit/hypit/result").BuildResultFileRef>>;
+      readonly resourceReferences?: Readonly<Record<string, import("@arckhe-hypit/arckhe-hypit/result").BuildResultFileRef>>;
     };
   }, options?: {
     readonly follow?: boolean;
@@ -189,9 +189,9 @@ export type RuntimeHostCapabilityPricing = RuntimeHostCapabilityProvider & {
 export type RuntimeHostProviderQuery = {
   readonly request: string;
   readonly capability: CapabilityRef;
-  readonly returns: import("@hypit/hypit/protocol").TypeRef;
+  readonly returns: import("@arckhe-hypit/arckhe-hypit/protocol").TypeRef;
   /** Complete support-relevant parameters available before the Build. */
-  readonly constraints: import("@hypit/hypit/protocol").CanonicalValue;
+  readonly constraints: import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue;
   /** Future graph inputs described by the package that owns this request. */
   readonly pendingInputs?: readonly {
     readonly input: string;
@@ -285,6 +285,6 @@ export type LocalRuntimeHost = {
 
 /** Progress stays with the selected Provider; immediate calls need no synthetic Build. */
 export type RuntimeInvocationObservation = {
-  readonly reportProgress?: (progress: import("@hypit/hypit/runtime").OperationProgress) => Promise<void>;
-  readonly reportDiagnostic?: (diagnostic: import("@hypit/hypit/runtime").ExecutionDiagnostic) => Promise<void>;
+  readonly reportProgress?: (progress: import("@arckhe-hypit/arckhe-hypit/runtime").OperationProgress) => Promise<void>;
+  readonly reportDiagnostic?: (diagnostic: import("@arckhe-hypit/arckhe-hypit/runtime").ExecutionDiagnostic) => Promise<void>;
 };

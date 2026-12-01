@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { parseStructuredElement } from "@hypit/markup";
-import type { SurfaceResolvedReference } from "@hypit/markup";
-import { formatRecipeValue, parseRecipe, recipeType } from "@hypit/recipe";
+import { parseStructuredElement } from "@arckhe-hypit/markup";
+import type { SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { formatRecipeValue, parseRecipe, recipeType } from "@arckhe-hypit/recipe";
 
 import {
   bindText,
@@ -17,7 +17,7 @@ import {
   textTypes,
   textTemplateFromRecipes,
   verifyTextTemplate,
-} from "@hypit/text";
+} from "@arckhe-hypit/text";
 
 test("Text Templates keep sheet closing text inside authored prompt text", () => {
   const prompt = "Show the literal </sheet> tag in the video";

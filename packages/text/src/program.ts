@@ -1,4 +1,4 @@
-import { canonicalize } from "@hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/protocol";
 
 import type {
   Text,

@@ -1,6 +1,6 @@
-import type { CapabilityRef, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
+import type { CapabilityRef, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const imageOperationsModuleRef = { name: "@hypit/image-operations", version: "1" } as const;
+export const imageOperationsModuleRef = { name: "@arckhe-hypit/image-operations", version: "1" } as const;
 
 export const imageOperationsCapabilities = {
   transform: { module: imageOperationsModuleRef, name: "transform-image" },

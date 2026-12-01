@@ -55,7 +55,7 @@ When a role first leads to an installed Surface in the current work, query its a
 before writing the element:
 
 ```bash
-hypit vocabulary @hypit/gpt-image --tag Image
+hypit vocabulary @arckhe-hypit/gpt-image --tag Image
 ```
 
 Use the logical Module import, tag, attributes, children, ports, and output paths that this project's

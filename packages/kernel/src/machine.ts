@@ -6,7 +6,7 @@ import type {
   CommandResult,
   Need,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import { invariant } from "./error.js";
 import { producerStep } from "./plan.js";

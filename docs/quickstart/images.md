@@ -8,7 +8,7 @@ is an image you reference downstream — as a Seedance reference frame, as a Vis
 source of another operation.
 
 Transform and Compose ask for separate image capabilities. The default
-`@hypit/provider-image-opencv-local` Endpoint implements both by running OpenCV in bounded Python
+`@arckhe-hypit/provider-image-opencv-local` Endpoint implements both by running OpenCV in bounded Python
 processes on your own machine.
 
 ## Composing layers
@@ -16,7 +16,7 @@ processes on your own machine.
 `image:Compose` paints layers onto one canvas, in the order they are written, and hands back a PNG.
 
 ```svml
-<import as="image" from="@hypit/image-operations@1"/>
+<import as="image" from="@arckhe-hypit/image-operations@1"/>
 ```
 
 The element takes `id` and `canvas`, and optionally `background` — which must carry alpha, as
@@ -46,7 +46,7 @@ An `image:Program` is a named list of operations; an `image:Transform` runs one 
 split is deliberate: a program written once is applied to every shot that needs the same treatment.
 
 ```svml
-<import as="image" from="@hypit/image-operations@1"/>
+<import as="image" from="@arckhe-hypit/image-operations@1"/>
 ```
 
 `image:Program` takes only `id`, and holds its operations as children, applied in the order written:
@@ -84,11 +84,11 @@ naming it in a `Transform` is what runs it.
 ## Matting a moving person
 
 For a presenter over another picture, process the generated or supplied video with
-[`@hypit/volcengine-matting`](https://github.com/hypit-ai/hypit/blob/main/packages/volcengine-matting/README.md),
+[`@arckhe-hypit/volcengine-matting`](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/volcengine-matting/README.md),
 served by a supporting HypiHub Endpoint:
 
 ```svml
-<import as="matte" from="@hypit/volcengine-matting@1"/>
+<import as="matte" from="@arckhe-hypit/volcengine-matting@1"/>
 <matte:Portrait id="cutout" source={performance.video}/>
 ```
 

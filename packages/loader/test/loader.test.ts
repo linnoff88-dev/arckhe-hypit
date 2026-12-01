@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { loadNodePackageSelection } from "@hypit/loader/node";
+import { loadNodePackageSelection } from "@arckhe-hypit/loader/node";
 
 async function installedPackage(
   root: string,
@@ -67,7 +67,7 @@ test("an embedded Distribution package resolves a dependency installed with its 
   const project = await mkdtemp(join(tmpdir(), "hypit-cli-only-project-"));
   const distribution = await mkdtemp(join(tmpdir(), "hypit-cli-only-distribution-"));
   try {
-    await projectPackage(distribution, "@hypit/provider-example", `{
+    await projectPackage(distribution, "@arckhe-hypit/provider-example", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.provider@1", offers: ["example"] }]
     }`, { "cli-only": "1.2.3" });
@@ -80,10 +80,10 @@ test("an embedded Distribution package resolves a dependency installed with its 
       bin: { "cli-only": "./bin/cli.mjs" },
     }), "utf8");
     await writeFile(join(cli, "bin", "cli.mjs"), "export {};\n", "utf8");
-    const loaded = await loadNodePackageSelection(["@hypit/provider-example"], project, {
+    const loaded = await loadNodePackageSelection(["@arckhe-hypit/provider-example"], project, {
       fallbackRoots: [distribution],
     });
-    assert.deepEqual(loaded.map((item) => item.specifier), ["@hypit/provider-example"]);
+    assert.deepEqual(loaded.map((item) => item.specifier), ["@arckhe-hypit/provider-example"]);
   } finally {
     await rm(project, { recursive: true, force: true });
     await rm(distribution, { recursive: true, force: true });
@@ -125,14 +125,14 @@ test("falls back to an explicit read-only Distribution root", async () => {
   const project = await mkdtemp(join(tmpdir(), "hypit-project-root-"));
   const distribution = await mkdtemp(join(tmpdir(), "hypit-distribution-root-"));
   try {
-    await installedPackage(distribution, "@hypit/cards", `{
+    await installedPackage(distribution, "@arckhe-hypit/cards", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.cards@1", offers: ["cards"] }]
     }`);
-    const loaded = await loadNodePackageSelection(["@hypit/cards"], project, {
+    const loaded = await loadNodePackageSelection(["@arckhe-hypit/cards"], project, {
       fallbackRoots: [distribution],
     });
-    assert.deepEqual(loaded.map((item) => item.specifier), ["@hypit/cards"]);
+    assert.deepEqual(loaded.map((item) => item.specifier), ["@arckhe-hypit/cards"]);
   } finally {
     await rm(project, { recursive: true, force: true });
     await rm(distribution, { recursive: true, force: true });
@@ -143,18 +143,18 @@ test("a project-installed official extension wins over the Distribution fallback
   const project = await mkdtemp(join(tmpdir(), "hypit-project-root-"));
   const distribution = await mkdtemp(join(tmpdir(), "hypit-distribution-root-"));
   try {
-    await installedPackage(project, "@hypit/cards", `{
+    await installedPackage(project, "@arckhe-hypit/cards", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.cards@1", offers: ["project-shadow"] }]
     }`);
-    await installedPackage(distribution, "@hypit/cards", `{
+    await installedPackage(distribution, "@arckhe-hypit/cards", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.cards@1", offers: ["distribution"] }]
     }`);
-    const loaded = await loadNodePackageSelection(["@hypit/cards"], project, {
+    const loaded = await loadNodePackageSelection(["@arckhe-hypit/cards"], project, {
       fallbackRoots: [distribution],
     });
-    assert.deepEqual(loaded.map((item) => item.specifier), ["@hypit/cards"]);
+    assert.deepEqual(loaded.map((item) => item.specifier), ["@arckhe-hypit/cards"]);
     assert.deepEqual(loaded[0]!.contribution.facets?.[0]?.offers, ["project-shadow"]);
   } finally {
     await rm(project, { recursive: true, force: true });
@@ -166,16 +166,16 @@ test("an exact package embedded by the active Distribution cannot be shadowed", 
   const project = await mkdtemp(join(tmpdir(), "hypit-project-root-"));
   const distribution = await mkdtemp(join(tmpdir(), "hypit-distribution-root-"));
   try {
-    await installedPackage(project, "@hypit/cards", `{
+    await installedPackage(project, "@arckhe-hypit/cards", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.cards@1", offers: ["project-shadow"] }]
     }`);
-    await projectPackage(distribution, "@hypit/cards", `{
+    await projectPackage(distribution, "@arckhe-hypit/cards", `{
       format: "hypit.package@1",
       facets: [{ abi: "example.cards@1", offers: ["embedded-host"] }]
     }`);
-    await exposeEmbeddedPackage(distribution, "@hypit/cards");
-    const loaded = await loadNodePackageSelection(["@hypit/cards"], project, {
+    await exposeEmbeddedPackage(distribution, "@arckhe-hypit/cards");
+    const loaded = await loadNodePackageSelection(["@arckhe-hypit/cards"], project, {
       fallbackRoots: [distribution],
     });
     assert.deepEqual(loaded[0]!.contribution.facets?.[0]?.offers, ["embedded-host"]);
@@ -189,19 +189,19 @@ test("official extensions use the Build module scope while embedded host package
   const project = await mkdtemp(join(tmpdir(), "hypit-project-root-"));
   const distribution = await mkdtemp(join(tmpdir(), "hypit-distribution-root-"));
   try {
-    await installedPackage(distribution, "@hypit/cards", `{ format: "hypit.package@1" }`);
-    await projectPackage(distribution, "@hypit/facet-cards", `{ format: "hypit.package@1" }`);
-    await exposeEmbeddedPackage(distribution, "@hypit/facet-cards");
+    await installedPackage(distribution, "@arckhe-hypit/cards", `{ format: "hypit.package@1" }`);
+    await projectPackage(distribution, "@arckhe-hypit/facet-cards", `{ format: "hypit.package@1" }`);
+    await exposeEmbeddedPackage(distribution, "@arckhe-hypit/facet-cards");
     const scoped: string[] = [];
     const importModule = async (url: string): Promise<unknown> => {
       scoped.push(url);
       return await import(url);
     };
-    await loadNodePackageSelection(["@hypit/cards"], project, {
+    await loadNodePackageSelection(["@arckhe-hypit/cards"], project, {
       fallbackRoots: [distribution], importModule,
     });
     assert.equal(scoped.length, 1);
-    await loadNodePackageSelection(["@hypit/facet-cards"], project, {
+    await loadNodePackageSelection(["@arckhe-hypit/facet-cards"], project, {
       fallbackRoots: [distribution], importModule,
     });
     assert.equal(scoped.length, 1);

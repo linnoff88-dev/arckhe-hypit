@@ -7,12 +7,12 @@ import {
   createCliScratchResources,
   openCliRuntimeHost,
   selectCliProvider,
-} from "@hypit/hypit/cli";
-import type { CliApplicationContext, CliCommandModule, CliIo, CliRuntimeHost } from "@hypit/hypit/cli";
-import { speechEvidenceFile } from "@hypit/media-local";
-import type { Need } from "@hypit/hypit/protocol";
-import { sealSpeechEvidenceAudio, speechEvidenceTypes, transcriptDocumentFromEvidence } from "@hypit/speech-evidence";
-import type { AlignedTranscriptEvidence } from "@hypit/speech-evidence";
+} from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CliApplicationContext, CliCommandModule, CliIo, CliRuntimeHost } from "@arckhe-hypit/arckhe-hypit/cli";
+import { speechEvidenceFile } from "@arckhe-hypit/media-local";
+import type { Need } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealSpeechEvidenceAudio, speechEvidenceTypes, transcriptDocumentFromEvidence } from "@arckhe-hypit/speech-evidence";
+import type { AlignedTranscriptEvidence } from "@arckhe-hypit/speech-evidence";
 
 import { whisperXRequestForEvidenceAudio } from "./evidence.js";
 import { whisperXCapabilities } from "./manifest.js";
@@ -139,7 +139,7 @@ export async function runTranscribeCli(
 
 export const cliCommandModules = [{
   format: "hypit.cli-command@1",
-  id: "@hypit/whisperx",
+  id: "@arckhe-hypit/whisperx",
   commands: ["transcribe"],
   writeRootHelp(io) { io.write("\nSpeech alignment\n  transcribe\n  hypit transcribe --help for inputs and Runtime selection\n"); },
   writeHelp(_argv, io) { writeTranscribeHelp(io); },

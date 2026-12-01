@@ -5,12 +5,12 @@ import {
   compileHtmlProgram,
   htmlProgramTime,
   materializeHtmlProgram,
-} from "@hypit/html-program";
-import type { FontArtifactRef } from "@hypit/media";
-import { sealTimeline } from "@hypit/timeline";
-import { sealAudioTrack, sealComposition, sealVisualTrack } from "@hypit/composition";
-import type { Track } from "@hypit/composition";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+} from "@arckhe-hypit/html-program";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { sealTimeline } from "@arckhe-hypit/timeline";
+import { sealAudioTrack, sealComposition, sealVisualTrack } from "@arckhe-hypit/composition";
+import type { Track } from "@arckhe-hypit/composition";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";

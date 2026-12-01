@@ -7,8 +7,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { setTimeout as pause } from "node:timers/promises";
 import test from "node:test";
-import { defineBuild } from "@hypit/kernel";
-import { FileBuildResultRepository } from "@hypit/result/node";
+import { defineBuild } from "@arckhe-hypit/kernel";
+import { FileBuildResultRepository } from "@arckhe-hypit/result/node";
 import { SqliteRuntimeState } from "../src/sqlite-state.js";
 import { createGreetingBuild, manifest, capabilities, producers, types } from "../../kernel/test/greeting-fixture.js";
 import { statePath } from "../src/config.js";
@@ -47,8 +47,8 @@ test("a draining carrier finishes its existing Build while a new carrier shares 
     await writeFile(join(root,'package.json'),'{"private":true,"hypit":{"project":true}}');
     await writeFile(join(pkg,'package.json'),JSON.stringify({name:'fixture-rotation',version:'1.0.0',type:'module',hypit:{activation:'./activation.mjs'}}));
     await writeFile(join(pkg,'activation.mjs'),`
-      import {createRuntimeEndpointAdapterFacet} from '@hypit/runtime-local/extension';
-      import {defineEndpoint} from '@hypit/endpoint';
+      import {createRuntimeEndpointAdapterFacet} from '@arckhe-hypit/runtime-local/extension';
+      import {defineEndpoint} from '@arckhe-hypit/endpoint';
       const server=${JSON.stringify(endpoint)};
       async function call(path,name){return (await fetch(server+path,{method:'POST',body:JSON.stringify({name,pid:process.pid})})).json();}
       let calls=0;

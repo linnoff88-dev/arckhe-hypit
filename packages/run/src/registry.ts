@@ -1,4 +1,4 @@
-import type { GraphFragment } from "@hypit/author";
+import type { GraphFragment } from "@arckhe-hypit/author";
 
 import type { RunFragmentPackage, RunFragmentRegistryLike } from "./types.js";
 

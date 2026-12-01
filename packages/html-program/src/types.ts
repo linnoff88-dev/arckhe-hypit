@@ -1,7 +1,7 @@
 
-import type { BlobRef, ResourceId } from "@hypit/hypit/protocol";
-import type { CompositableSurfaceRef } from "@hypit/media";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+import type { BlobRef, ResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CompositableSurfaceRef } from "@arckhe-hypit/media";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 
 export type HtmlFrameDomain = {
   readonly frameRate: {

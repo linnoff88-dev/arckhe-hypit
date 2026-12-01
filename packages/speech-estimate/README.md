@@ -1,4 +1,4 @@
-# `@hypit/speech-estimate`
+# `@arckhe-hypit/speech-estimate`
 
 Provider-free speech-duration estimation, used at creation time. The `hypit estimate` command performs
 this deterministic calculation; it does not observe generated audio.
@@ -76,7 +76,7 @@ The calculation produces a duration estimate for authoring; actual word position
 performed media's semantic preparation when downstream relationships need those positions.
 
 ```ts
-import { estimateSpeechDuration, sealSpeechEstimatePolicy, speechEstimatePolicyFromRecipe } from "@hypit/speech-estimate";
+import { estimateSpeechDuration, sealSpeechEstimatePolicy, speechEstimatePolicyFromRecipe } from "@arckhe-hypit/speech-estimate";
 ```
 
 ## Research basis and limits

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { compositionTypes } from "@hypit/composition";
-import { temporalTypes } from "@hypit/temporal";
-import type { StudioPlacement, StudioTemporalDeclarationCompanion } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import type { StudioPlacement, StudioTemporalDeclarationCompanion } from "@arckhe-hypit/studio-companion";
 import { snapshot } from "../src/snapshot.js";
 import type { StudioProjection } from "../src/projection.js";
 import { observedTemporalValues } from "../src/temporal-declarations.js";

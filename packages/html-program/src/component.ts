@@ -1,13 +1,13 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { plannedNeedInputs } from "@hypit/hypit/producer";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { Composition } from "@hypit/composition";
-import type { Timeline } from "@hypit/timeline";
-import type { CanonicalValue, StoredValue } from "@hypit/hypit/protocol";
-import { canonicalize } from "@hypit/hypit/protocol";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { plannedNeedInputs } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { Composition } from "@arckhe-hypit/composition";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { CanonicalValue, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { compileHtmlProgram } from "./document.js";
-import type { MediaFrameRange } from "@hypit/media";
+import type { MediaFrameRange } from "@arckhe-hypit/media";
 import { htmlRasterRequest } from "./execution.js";
 import type { HtmlRasterRequest } from "./execution.js";
 import { htmlProgramCapabilities, htmlProgramProducers } from "./manifest.js";

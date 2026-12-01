@@ -1,4 +1,4 @@
-# `@hypit/elevenlabs-speech`
+# `@arckhe-hypit/elevenlabs-speech`
 
 Exact model contract and author Surface for ElevenLabs Voice Design.
 
@@ -8,10 +8,10 @@ several candidate previews; the Surface exposes the primary member of the shared
 as `<id>.reference`.
 
 It contains no API URL, credential, retry, queue or ElevenLabs wire encoding. Those belong to a
-Runtime Endpoint such as `@hypit/provider-hypihub`.
+Runtime Endpoint such as `@arckhe-hypit/provider-hypihub`.
 
 ```xml
-<import as="eleven" from="@hypit/elevenlabs-speech@1"/>
+<import as="eleven" from="@arckhe-hypit/elevenlabs-speech@1"/>
 
 <eleven:VoiceDesign id="host" speech={story.segment.voiceSample.speech}>
   A clear young woman with a grounded, confident conversational delivery.

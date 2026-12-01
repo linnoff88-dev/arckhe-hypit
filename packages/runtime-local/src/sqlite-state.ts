@@ -2,14 +2,14 @@ import { existsSync, mkdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 
-import { materializeBuild } from "@hypit/hypit/kernel";
+import { materializeBuild } from "@arckhe-hypit/arckhe-hypit/kernel";
 import type {
   BuildDefinition,
   BuildFact,
   CommandResult,
-} from "@hypit/hypit/protocol";
-import { assertBuildId } from "@hypit/hypit/protocol";
-import { capacityUnits } from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertBuildId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { capacityUnits } from "@arckhe-hypit/arckhe-hypit/runtime";
 import type {
   BuildSnapshot,
   BuildStore,
@@ -25,7 +25,7 @@ import type {
   OperationSnapshot,
   OperationStore,
   OperationUpdate,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { BuildCatalog, BuildCatalogDescriptor, BuildCatalogEntry } from "./catalog.js";
 import type { PendingBuildCommit, PendingBuildSubmission, PendingBuildStore } from "./submission.js";
 import type {

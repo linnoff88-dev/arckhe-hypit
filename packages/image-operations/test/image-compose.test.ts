@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 
-import { blobTypes } from "@hypit/blob";
+import { blobTypes } from "@arckhe-hypit/blob";
 import {
   createImageComposeFragment,
   decodeImageComposeSurface,
@@ -12,9 +12,9 @@ import {
   imageComposeTypes,
   sealImageComposeLayerSpec,
   sealImageComposeOptions,
-} from "@hypit/image-operations";
-import type { CanonicalValue, StoredValue, TypeRef, TypedRecord } from "@hypit/protocol";
-import { sealCanvas, sealSpatialFrame, spatialTypes } from "@hypit/spatial";
+} from "@arckhe-hypit/image-operations";
+import type { CanonicalValue, StoredValue, TypeRef, TypedRecord } from "@arckhe-hypit/protocol";
+import { sealCanvas, sealSpatialFrame, spatialTypes } from "@arckhe-hypit/spatial";
 
 const canvas = sealCanvas({
   widthPx: 1080, heightPx: 1920,

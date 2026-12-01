@@ -1,7 +1,7 @@
-import { sealTimeline } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import { createNarrativeProjection, projectNarrativeAlignment } from "@hypit/narrative-temporal";
-import type { NarrativeProjection } from "@hypit/narrative-temporal";
+import { sealTimeline } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { createNarrativeProjection, projectNarrativeAlignment } from "@arckhe-hypit/narrative-temporal";
+import type { NarrativeProjection } from "@arckhe-hypit/narrative-temporal";
 
 type FixtureSegment = { readonly id: string; readonly frameCount: number };
 type FixtureAnchor = { readonly identity: string; readonly frame: number };

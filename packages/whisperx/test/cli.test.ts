@@ -4,11 +4,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { Need } from "@hypit/hypit/protocol";
-import { sealAlignedTranscriptEvidence } from "@hypit/speech-evidence";
-import { interpretWhisperXTranscript } from "@hypit/whisperx";
-import type { WhisperXAlignmentRequest } from "@hypit/whisperx";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { Need } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealAlignedTranscriptEvidence } from "@arckhe-hypit/speech-evidence";
+import { interpretWhisperXTranscript } from "@arckhe-hypit/whisperx";
+import type { WhisperXAlignmentRequest } from "@arckhe-hypit/whisperx";
 
 import { runTranscribeCli } from "../src/cli.js";
 import type { TranscribeEnvironment } from "../src/cli.js";
@@ -37,7 +37,7 @@ function host(seen: Need[]): Awaited<ReturnType<TranscribeEnvironment["openHost"
       capability: request.capability,
       status: "resolved" as const,
       endpoint: "paid.default",
-      use: "@hypit/provider-example",
+      use: "@arckhe-hypit/provider-example",
       pricing: page,
     })),
     invoke: async (need, resources, observation) => {

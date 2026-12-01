@@ -1,6 +1,6 @@
-# @hypit/html-program
+# @arckhe-hypit/html-program
 
-`@hypit/html-program` owns Hypit's portable, frame-addressed HTML visual program.
+`@arckhe-hypit/html-program` owns Hypit's portable, frame-addressed HTML visual program.
 It compiles a `Composition` and its absolute `Timeline` into one `HtmlProgram`.
 It does not launch a browser, encode video, mix audio, or select a local Provider.
 
@@ -36,13 +36,13 @@ parsing generated markup. Resource URLs in the HTML remain inert
 This package also owns the method-neutral requests and result types for executing
 an `HtmlProgram`:
 
-- `@hypit/html-program@1#rasterize-visual` accepts a program and an optional
+- `@arckhe-hypit/html-program@1#rasterize-visual` accepts a program and an optional
   absolute half-open frame range, and returns `TimelineVisual`;
-- `@hypit/html-program@1#rasterize-frames` accepts any strictly increasing set
+- `@arckhe-hypit/html-program@1#rasterize-frames` accepts any strictly increasing set
   of absolute frames, and returns PNG BlobRefs in request order.
 
 These Capabilities describe demanded results, not a browser, FFmpeg, a machine,
-or a particular Provider. `@hypit/provider-html-local` is one implementation.
+or a particular Provider. `@arckhe-hypit/provider-html-local` is one implementation.
 
 ## HTML visuals
 
@@ -71,7 +71,7 @@ source language.
 
 ## Browser playback
 
-Hosts import `injectRuntimeShim` from `@hypit/html-program/playback` to add
+Hosts import `injectRuntimeShim` from `@arckhe-hypit/html-program/playback` to add
 frame playback to materialized HTML. The script provides `__hypitSeekFrame`,
 `__hypitPlayFrame` and `__hypitSetMuted`; the host supplies playback controls
 and serves the referenced materials.

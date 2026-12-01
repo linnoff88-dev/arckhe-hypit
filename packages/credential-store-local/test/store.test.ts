@@ -3,10 +3,10 @@ import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { credentialRef } from "@hypit/runtime";
-import { FileCredentialStore } from "@hypit/credential-store-local";
-import { OsCredentialStore } from "@hypit/credential-store-local";
-import { LocalCredentialStore } from "@hypit/credential-store-local";
+import { credentialRef } from "@arckhe-hypit/runtime";
+import { FileCredentialStore } from "@arckhe-hypit/credential-store-local";
+import { OsCredentialStore } from "@arckhe-hypit/credential-store-local";
+import { LocalCredentialStore } from "@arckhe-hypit/credential-store-local";
 
 /** A locker that keeps entries in memory, so a platform's locker is exercised without touching one. */
 function memoryLocker(entries: Readonly<Record<string, string>> = {}) {

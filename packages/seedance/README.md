@@ -1,14 +1,14 @@
-# `@hypit/seedance`
+# `@arckhe-hypit/seedance`
 
 Exact Seedance author model module. It owns the request schema and exactly three invocation Surfaces;
 it does not contain service credentials, HTTP code, queues, runtime routing or usage-specific Prompt assembly.
 
-Its implementation uses the public Hypit author APIs and the `@hypit/generation` model APIs. The repository keeps
+Its implementation uses the public Hypit author APIs and the `@arckhe-hypit/generation` model APIs. The repository keeps
 TypeScript source entry points for joint development; `npm run pack:independent -- packages/seedance`
 builds the owner package into a temporary release directory whose exports and activation point at compiled
 JavaScript. The resulting tarball contains no private Hypit workspace dependency or second copy of the Host.
 The npm version selects those package bytes; Source continues to address the logical Module as
-`@hypit/seedance@1`.
+`@arckhe-hypit/seedance@1`.
 
 The official Hypit Distribution currently declares this package as a default npm dependency rather
 than embedding its source. A project may explicitly install another compatible version; the ordinary

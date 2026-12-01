@@ -1,11 +1,11 @@
 import {
   canonicalize,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   Candidate,
   StoredValue,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 export type ProvidedCandidateInput = {
   readonly id: string;

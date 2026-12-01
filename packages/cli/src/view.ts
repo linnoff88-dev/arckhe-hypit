@@ -4,9 +4,9 @@ import type {
   BuildResultManifest,
   BuildResultRepository,
   RepositoryBuildResultOutputDescription,
-} from "@hypit/result";
-import { buildIdCreatedAt } from "@hypit/protocol";
-import type { TypeRef } from "@hypit/protocol";
+} from "@arckhe-hypit/result";
+import { buildIdCreatedAt } from "@arckhe-hypit/protocol";
+import type { TypeRef } from "@arckhe-hypit/protocol";
 import type { CliBuildView as BuildView } from "./runtime-port.js";
 import { commandHint } from "./command-hint.js";
 import type { CommandScope } from "./command-hint.js";

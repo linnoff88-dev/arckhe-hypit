@@ -1,4 +1,4 @@
-# `@hypit/text-fine`
+# `@arckhe-hypit/text-fine`
 
 This package is the fine-text family for independently authored titles, labels and short editorial
 copy. Its preferred author surfaces are occurrences rather than an aggregate text Track:
@@ -13,8 +13,8 @@ Timeline, Narrative or semantic projection. A semantic, beat or other upstream d
 its evidence into an ordinary Window and pass that Window through `during`.
 
 ```svml
-<import as="copy" from="@hypit/text@1"/>
-<import as="typo" from="@hypit/text-fine@1"/>
+<import as="copy" from="@arckhe-hypit/text@1"/>
+<import as="typo" from="@arckhe-hypit/text-fine@1"/>
 
 <copy:Value id="headline-copy">A useful idea, clearly shown.</copy:Value>
 
@@ -56,8 +56,8 @@ source mapping only where a real source plane exists.
 Content has two explicit author forms:
 
 ```svml
-<import as="copy" from="@hypit/text@1"/>
-<import as="typo" from="@hypit/text-fine@1"/>
+<import as="copy" from="@arckhe-hypit/text@1"/>
+<import as="typo" from="@arckhe-hypit/text-fine@1"/>
 
 <copy:Value id="headline-copy">A useful idea, clearly shown.</copy:Value>
 
@@ -86,6 +86,6 @@ There is no aggregate Typography Track or Typography-owned collection Program. S
 occurrences remain several explicit `.visual` contributions; a coordinated text-led visual role is
 one project component rather than an accidental collection of unrelated strings.
 
-The package also publishes `@hypit/text-fine/studio`. That subpath describes the same Flow, Point and
+The package also publishes `@arckhe-hypit/text-fine/studio`. That subpath describes the same Flow, Point and
 Path surfaces to Studio; it is part of this rendering family's release rather than a separately
 versioned companion package.

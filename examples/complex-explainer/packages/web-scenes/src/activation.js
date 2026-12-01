@@ -1,21 +1,21 @@
 import { renderComponentWorkshop } from "./scenes/components/index.js";
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
 import { renderSemanticWorkshop } from "./scenes/semantic-time/index.js";
 import { renderDeliveryWorkshop } from "./scenes/delivery/index.js";
 import { renderCodeJourney } from "./scenes/code-route/index.js";
 import { renderOutro } from "./scenes/outro/index.js";
 import { sceneCompanions } from "./studio.js";
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
 import { renderRoad } from "./scenes/editor-route/index.js";
-import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { compositionTypes } from "@hypit/composition";
-import { mediaTypes } from "@hypit/media";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
-import { temporalTypes, assertTemporalInstantFor } from "@hypit/temporal";
+import { assertAttributes, assertEmptyElement, textAttribute, createMarkupSurfaceFacet } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { temporalTypes, assertTemporalInstantFor } from "@arckhe-hypit/temporal";
 import {
   resolveTemporalContext,
   resolveTemporalWindowReference,
@@ -25,7 +25,7 @@ import {
   temporalContextAttributeVocabulary,
   temporalInstantAttributeNames,
   temporalInstantAttributeVocabulary,
-} from "@hypit/temporal/markup";
+} from "@arckhe-hypit/temporal/markup";
 import { renderIntro, renderComparison } from "./render.js";
 const module = { name: "@explainer/web-scenes", version: "1" },
   type = (name) => ({ module, name }),

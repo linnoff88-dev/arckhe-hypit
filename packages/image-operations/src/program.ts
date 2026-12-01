@@ -1,4 +1,4 @@
-import { canonicalize } from "@hypit/hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 import { assertImageTransformOperations } from "./execution.js";
 
 import type { ImageTransformProgram } from "./types.js";

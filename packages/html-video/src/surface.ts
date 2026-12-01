@@ -1,7 +1,7 @@
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { compositionTypes } from "@hypit/composition";
-import { mediaTypes, verifyMediaFrameRange } from "@hypit/media";
-import type { StructuredElement, StructuredSurfaceHandler, MarkupAttributeValue } from "@hypit/hypit/markup";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { mediaTypes, verifyMediaFrameRange } from "@arckhe-hypit/media";
+import type { StructuredElement, StructuredSurfaceHandler, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import { createHtmlVideoFragment } from "./fragment.js";
 

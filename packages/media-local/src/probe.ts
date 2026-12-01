@@ -1,6 +1,6 @@
-import { sealMediaInspection } from "@hypit/media";
-import type { MediaAudioStream, MediaInspection, MediaOtherStream, MediaRational, MediaStream, MediaTimestamp, MediaVideoStream } from "@hypit/media";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import { sealMediaInspection } from "@arckhe-hypit/media";
+import type { MediaAudioStream, MediaInspection, MediaOtherStream, MediaRational, MediaStream, MediaTimestamp, MediaVideoStream } from "@arckhe-hypit/media";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 type JsonObject = Record<string, unknown>;
 

@@ -1,5 +1,5 @@
 import { MarkupFrontendError } from "./error.js";
-import type { SourceRange } from "@hypit/protocol";
+import type { SourceRange } from "@arckhe-hypit/protocol";
 import type {
   MarkupSource,
   StructuredElement,

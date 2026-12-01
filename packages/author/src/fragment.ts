@@ -1,6 +1,6 @@
 import {
   resolveProducer,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   Candidate,
   Satisfaction,
@@ -12,7 +12,7 @@ import type {
   OperationNode,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 export type FragmentInputRef = {
   readonly kind: "fragment-input";

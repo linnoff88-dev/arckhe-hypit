@@ -1,24 +1,24 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
-import type { CliIo } from "@hypit/hypit/cli";
+import type { CliIo } from "@arckhe-hypit/arckhe-hypit/cli";
 import {
   animatableLocalStyles,
   visualCompositionVocabulary,
-} from "@hypit/composition";
-import { markupSurfaceFacetAbi } from "@hypit/hypit/markup";
+} from "@arckhe-hypit/composition";
+import { markupSurfaceFacetAbi } from "@arckhe-hypit/arckhe-hypit/markup";
 import type {
   RegisteredSurface,
   SurfaceAttributeVocabulary,
   SurfacePortVocabulary,
   SurfaceVocabulary,
-} from "@hypit/hypit/markup";
-import { exactModelFacetAbi } from "@hypit/generation/model";
-import { loadNodePackageSelection, locateNodePackage, distributionPackageRoots } from "@hypit/hypit/loader/node";
-import type { NodePackageLoadOptions } from "@hypit/hypit/loader/node";
-import type { ValueSchema } from "@hypit/hypit/protocol";
-import { findProjectRoot } from "@hypit/hypit/project";
-import { VISUAL_STYLE_ENUM_VALUES_V1, VISUAL_STYLE_NAMES_V1 } from "@hypit/composition";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import { exactModelFacetAbi } from "@arckhe-hypit/generation/model";
+import { loadNodePackageSelection, locateNodePackage, distributionPackageRoots } from "@arckhe-hypit/arckhe-hypit/loader/node";
+import type { NodePackageLoadOptions } from "@arckhe-hypit/arckhe-hypit/loader/node";
+import type { ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { findProjectRoot } from "@arckhe-hypit/arckhe-hypit/project";
+import { VISUAL_STYLE_ENUM_VALUES_V1, VISUAL_STYLE_NAMES_V1 } from "@arckhe-hypit/composition";
 
 /**
  * What a Source may write: the installed packages, and the Surfaces each one declares.

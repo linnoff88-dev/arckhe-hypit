@@ -1,9 +1,9 @@
-import type { ResourceStore } from "@hypit/hypit/runtime";
-import type { BuildState, Candidate } from "@hypit/hypit/protocol";
-import { sameType } from "@hypit/hypit/protocol";
-import { temporalTypes } from "@hypit/temporal";
-import type { StudioObservedValue } from "@hypit/studio-companion";
-import type { CliTransientExecution } from "@hypit/hypit/cli";
+import type { ResourceStore } from "@arckhe-hypit/arckhe-hypit/runtime";
+import type { BuildState, Candidate } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import type { StudioObservedValue } from "@arckhe-hypit/studio-companion";
+import type { CliTransientExecution } from "@arckhe-hypit/arckhe-hypit/cli";
 import type { StudioDomain } from "./domain.js";
 import { executeStudioProjection } from "./execute.js";
 import type { RunPlan } from "./run.js";

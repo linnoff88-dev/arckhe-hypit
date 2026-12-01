@@ -1,4 +1,4 @@
-# `@hypit/loader`
+# `@arckhe-hypit/loader`
 
 ## Installed ownership
 
@@ -17,7 +17,7 @@ the selected declarations without interpreting executable Facets.
 
 ## Node Host
 
-`@hypit/loader/node` loads installed Hypit packages selected by Source discovery or a Runtime
+`@arckhe-hypit/loader/node` loads installed Hypit packages selected by Source discovery or a Runtime
 Profile.
 
 The user's package manager owns installation, versions and package bytes. This loader resolves only
@@ -42,7 +42,7 @@ Syntax, components and Runtime facets remain inert until a matching Facet ABI co
 Physical lookup distinguishes package identity, ESM imports, package resources and npm executables.
 It does not use a CommonJS root export as evidence that a package is installed: CLI-only,
 import-only and resource-only packages are valid. The active Distribution protects the exact embedded
-packages it owns. Independently published `@hypit/*` packages and third-party dependencies remain
+packages it owns. Independently published `@arckhe-hypit/*` packages and third-party dependencies remain
 ordinary npm dependencies: project packages resolve from the project, and embedded Distribution code
 resolves from the Distribution installation. The loader reports absent dependencies and never installs
 or upgrades them.

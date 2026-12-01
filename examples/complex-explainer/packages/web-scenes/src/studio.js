@@ -1,5 +1,5 @@
-import { compositionTypes } from "@hypit/composition";
-import { textLayer, temporalLineageFor } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { textLayer, temporalLineageFor } from "@arckhe-hypit/studio-companion";
 const scenes = {
   ComponentWorkshop: ["Components in use", "Motion → components → library → another video"],
   SemanticWorkshop: ["Words drive motion", "Selection → reveal → revised words → following motion"],

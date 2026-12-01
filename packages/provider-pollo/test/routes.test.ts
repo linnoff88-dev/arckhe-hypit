@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assertMappingCoversPorts } from "@hypit/generation";
-import type { BlobRef, CanonicalValue } from "@hypit/protocol";
-import { gptImage2Ports } from "@hypit/gpt-image";
-import { grokImaginePorts, sealGrokImagineRequest } from "@hypit/grok-imagine";
-import { minimaxH3Ports, sealMinimaxH3Request } from "@hypit/minimax-h3";
-import { nanoBananaPorts } from "@hypit/nano-banana";
+import { assertMappingCoversPorts } from "@arckhe-hypit/generation";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/protocol";
+import { gptImage2Ports } from "@arckhe-hypit/gpt-image";
+import { grokImaginePorts, sealGrokImagineRequest } from "@arckhe-hypit/grok-imagine";
+import { minimaxH3Ports, sealMinimaxH3Request } from "@arckhe-hypit/minimax-h3";
+import { nanoBananaPorts } from "@arckhe-hypit/nano-banana";
 
 import { polloMappings } from "../src/mapping.js";
 import { polloRouteForCapability } from "../src/routes.js";
@@ -24,7 +24,7 @@ test("every Pollo mapping covers its model's ports", () => {
 });
 
 test("MiniMax H3 references become Pollo typed refs", async () => {
-  const minimax = route("@hypit/minimax-h3", "minimax-h3");
+  const minimax = route("@arckhe-hypit/minimax-h3", "minimax-h3");
   const request = sealMinimaxH3Request({
     prompt: ["walk"], duration: [6], resolution: ["2K"], aspectRatio: ["9:16"],
     referenceImage: [{ role: "image", artifact: image }], referenceAudio: [{ role: "audio", artifact: audio }],
@@ -38,7 +38,7 @@ test("MiniMax H3 references become Pollo typed refs", async () => {
 });
 
 test("Grok Imagine 1.5 sends its single image and takes only aspect-ratio auto", async () => {
-  const grok = route("@hypit/grok-imagine", "grok-imagine-video-1.5-preview");
+  const grok = route("@arckhe-hypit/grok-imagine", "grok-imagine-video-1.5-preview");
   const request = sealGrokImagineRequest("grok-imagine-video-1.5-preview", {
     prompt: ["spin"], aspectRatio: ["auto"], resolution: ["720p"], duration: [8], images: [{ role: "image", artifact: image }],
   });

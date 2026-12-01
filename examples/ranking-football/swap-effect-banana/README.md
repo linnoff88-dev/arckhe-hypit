@@ -3,7 +3,7 @@
 An independent effect-swap variant built from the banana presenter. Read the SVML source, local SVS
 recipes, and `reuse.svrun` together.
 
-Run `npm ci` here to install the locked Hypit, `@hypit/ranking` and font dependencies.
+Run `npm ci` here to install the locked Hypit, `@arckhe-hypit/ranking` and font dependencies.
 
 From this directory, download the two existing performances before using `reuse.svrun`:
 

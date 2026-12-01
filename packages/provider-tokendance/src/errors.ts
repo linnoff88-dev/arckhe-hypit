@@ -1,5 +1,5 @@
-import { EndpointServiceError } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, retryAfterMs } from "@hypit/hypit/endpoint/http";
+import { EndpointServiceError } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, retryAfterMs } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 
 /** TokenDance relays each protocol's own error body; keep the code, the message and the HTTP facts. */
 function record(value: unknown): Record<string, unknown> | undefined {

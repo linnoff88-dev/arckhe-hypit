@@ -4,9 +4,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { createVideoDistribution, videoCommandModules } from "@hypit/video";
-import { runCli as runCommand, runCliApplication } from "@hypit/cli";
-import { installDistributionPackageResolution } from "@hypit/loader/node";
+import { createVideoDistribution, videoCommandModules } from "@arckhe-hypit/video";
+import { runCli as runCommand, runCliApplication } from "@arckhe-hypit/cli";
+import { installDistributionPackageResolution } from "@arckhe-hypit/loader/node";
 
 import { videoTestPackages } from "./packages.js";
 
@@ -27,15 +27,15 @@ const runCli = (
 test("source package selection follows Run and Author imports", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-cli-package-selection-"));
   try {
-    await writeFile(join(root, "style.svs"), `<?svml using="@hypit/recipe@1"?>\n<sheet version="1"/>`, "utf8");
-    await writeFile(join(root, "main.svml"), `<?svml using="@hypit/markup@1"?>
+    await writeFile(join(root, "style.svs"), `<?svml using="@arckhe-hypit/recipe@1"?>\n<sheet version="1"/>`, "utf8");
+    await writeFile(join(root, "main.svml"), `<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import from="@hypit/script@1"/>
+  <import from="@arckhe-hypit/script@1"/>
   <import as="style" source="./style.svs"/>
   <script id="story"><line><HOST>Hello.</line></script>
 </svml>`, "utf8");
     const run = join(root, "build.svrun");
-    await writeFile(run, `<?svml using="@hypit/markup/run@1"?>
+    await writeFile(run, `<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="story"/>
@@ -44,7 +44,7 @@ test("source package selection follows Run and Author imports", async () => {
       workspaceRoot: root,
       packages: videoTestPackages,
     });
-    assert.deepEqual(discovered.selected, ["@hypit/markup", "@hypit/recipe", "@hypit/script"]);
+    assert.deepEqual(discovered.selected, ["@arckhe-hypit/markup", "@arckhe-hypit/recipe", "@arckhe-hypit/script"]);
   } finally {
     await rm(root, { recursive: true, force: true });
   }
@@ -84,15 +84,15 @@ test("check compiles a data-only package Source export without a project copy", 
       type: "module",
       exports: { "./ugc-v1": "./kits/ugc-v1.svs" },
     }), "utf8");
-    await writeFile(join(kitRoot, "kits", "ugc-v1.svs"), `<?svml using="@hypit/text/svs@1"?>
+    await writeFile(join(kitRoot, "kits", "ugc-v1.svs"), `<?svml using="@arckhe-hypit/text/svs@1"?>
 <sheet version="1" id="ugc-v1">
   text-template.ugc-v1 { separator: paragraph; }
   text-template.ugc-v1.block.direction { kind: slot; order: 10; slot: direction; optional: false; }
 </sheet>`, "utf8");
     const source = join(root, "main.svml");
-    await writeFile(source, `<?svml using="@hypit/markup@1"?>
+    await writeFile(source, `<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import as="text" from="@hypit/text@1"/>
+  <import as="text" from="@arckhe-hypit/text@1"/>
   <import as="kit" source="@acme/image-kits/ugc-v1"/>
   <text:Value id="direction">A useful photographed scene.</text:Value>
   <text:Render id="prompt" template={kit.ugc-v1}>
@@ -115,15 +115,15 @@ test("pricing keeps every planned generation after the old 20-request cutoff and
   const root = await mkdtemp(join(tmpdir(), "hypit-pricing-"));
   try {
     const ids = Array.from({ length: 25 }, (_, index) => `portrait-${index}`);
-    await writeFile(join(root, "main.svml"), `<?svml using="@hypit/markup@1"?>
+    await writeFile(join(root, "main.svml"), `<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import as="copy" from="@hypit/text@1"/>
-  <import as="gpt" from="@hypit/gpt-image@1"/>
+  <import as="copy" from="@arckhe-hypit/text@1"/>
+  <import as="gpt" from="@arckhe-hypit/gpt-image@1"/>
   ${ids.map((id) => `<copy:Value id="${id}-prompt">An original ${id}.</copy:Value>
   <gpt:Image id="${id}" prompt={${id}-prompt} aspect-ratio="9:16" resolution="2K"/>`).join("\n")}
 </svml>`);
     const source = join(root, "build.svrun");
-    await writeFile(source, `<?svml using="@hypit/markup/run@1"?>
+    await writeFile(source, `<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1"><author source="./main.svml"/>
   ${ids.map((id) => `<target output="${id}.image"/>`).join("\n")}
 </svrun>`);

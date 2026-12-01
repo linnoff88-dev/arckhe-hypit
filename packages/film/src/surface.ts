@@ -1,10 +1,10 @@
-import { compositionTypes } from "@hypit/composition";
-import type { AudioTrack, Track, VisualTrack } from "@hypit/composition";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/hypit/markup";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { AudioTrack, Track, VisualTrack } from "@arckhe-hypit/composition";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import { createFilmAssemblyFragment } from "./fragment.js";
 import { filmTypes } from "./manifest.js";
@@ -118,7 +118,7 @@ export const decodeFilmSurface: StructuredSurfaceHandler = ({ element, resolveRe
   if (new Set(sourceKeys).size !== tracks.length) {
     throw new Error(`${element.name} cannot include the same Track more than once`);
   }
-  const fragment = createFilmAssemblyFragment({ name: "@hypit/film/surface-assembly@1", tracks });
+  const fragment = createFilmAssemblyFragment({ name: "@arckhe-hypit/film/surface-assembly@1", tracks });
 
   return {
     records: [{

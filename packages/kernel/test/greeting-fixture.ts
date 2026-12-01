@@ -5,7 +5,7 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   BuildState,
   CapabilityRef,
@@ -13,7 +13,7 @@ import type {
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 export const moduleRef = { name: "example.greeting", version: "0.0.0" } as const;
 
 export const types = {

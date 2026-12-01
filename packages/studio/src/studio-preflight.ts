@@ -1,7 +1,7 @@
-import type { Candidate } from "@hypit/hypit/protocol";
-import { sameType } from "@hypit/hypit/protocol";
-import type { StudioFilmCompanion } from "@hypit/studio-companion";
-import { timelineTypes } from "@hypit/timeline";
+import type { Candidate } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StudioFilmCompanion } from "@arckhe-hypit/studio-companion";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import type { CompiledSource } from "./compile.js";
 import type { Placement } from "./observe.js";

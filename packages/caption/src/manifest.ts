@@ -1,7 +1,7 @@
-import { temporalDependency, temporalTypes, temporalWindowSchema } from "@hypit/temporal";
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import { temporalDependency, temporalTypes, temporalWindowSchema } from "@arckhe-hypit/temporal";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const captionModuleRef = { name: "@hypit/caption", version: "1" } as const;
+export const captionModuleRef = { name: "@arckhe-hypit/caption", version: "1" } as const;
 export const captionProducers = {
   create: { module: captionModuleRef, name: "create-caption-uses" },
   append: { module: captionModuleRef, name: "append-caption-use" },

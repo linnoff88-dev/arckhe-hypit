@@ -1,18 +1,18 @@
-import { blobTypes } from "@hypit/hypit/blob";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 import {
   generationPort,
   sealGenerationMediaBinding,
-} from "@hypit/generation";
-import type { GenerationMediaPort } from "@hypit/generation";
-import { imageTransformTypes } from "@hypit/image-operations";
+} from "@arckhe-hypit/generation";
+import type { GenerationMediaPort } from "@arckhe-hypit/generation";
+import { imageTransformTypes } from "@arckhe-hypit/image-operations";
 import {
   exactModelMediaInputNames,
   exactModelTextInputName,
   createExactModelPrimaryGenerationFragment,
-} from "@hypit/generation/model";
-import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import type { CanonicalValue, TypeRef } from "@hypit/hypit/protocol";
-import { textTypes, verifyText } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation/model";
+import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import type { CanonicalValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { textTypes, verifyText } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { createGptImageCleanFragment } from "./fragment.js";
 import { gptImageCleanupProgram } from "./cleanup-program.js";

@@ -1,9 +1,9 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import { plannedNeedInputs } from "@hypit/hypit/producer";
-import type { CanonicalValue, StoredValue } from "@hypit/hypit/protocol";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { SpeechEvidenceAudio } from "@hypit/speech-evidence";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { plannedNeedInputs } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { CanonicalValue, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { SpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
 
 import { whisperXRequestForEvidenceAudio } from "./evidence.js";
 import { whisperXCapabilities, whisperXProducers } from "./manifest.js";

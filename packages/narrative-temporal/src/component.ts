@@ -1,10 +1,10 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { Narrative, NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@hypit/narrative";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { ProducerRef, StoredValue } from "@hypit/hypit/protocol";
-import type { LocalTemporalDomain, TemporalWindow } from "@hypit/temporal";
-import type { Timeline } from "@hypit/timeline";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { Narrative, NarrativeSegmentRef, NarrativeMomentRef, NarrativeSelectionRef } from "@arckhe-hypit/narrative";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerRef, StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { LocalTemporalDomain, TemporalWindow } from "@arckhe-hypit/temporal";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { assertNarrativeAlignmentIdentity } from "./identity.js";
 import { materializeSegmentBoundaryAlignment } from "./materialize.js";

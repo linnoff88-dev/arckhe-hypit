@@ -1,5 +1,5 @@
-import { assertSpatialFrame } from "@hypit/spatial";
-import { canonicalize, isResourceId } from "@hypit/hypit/protocol";
+import { assertSpatialFrame } from "@arckhe-hypit/spatial";
+import { canonicalize, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type {
   ImageComposeLayer,

@@ -1,18 +1,18 @@
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@hypit/hypit/markup";
-import { temporalContextAttributeVocabulary, temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { temporalContextAttributeVocabulary, temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import { readFile } from "node:fs/promises";
 
-import { captionModuleRef, captionTypes } from "@hypit/caption";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { mediaDependency, mediaTypes } from "@hypit/media";
+import { captionModuleRef, captionTypes } from "@arckhe-hypit/caption";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
 
-import type { ModuleManifest, ProducerRef } from "@hypit/hypit/protocol";
-import { regionEvidenceDependency, regionEvidenceTypes } from "@hypit/region-evidence";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
+import type { ModuleManifest, ProducerRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { regionEvidenceDependency, regionEvidenceTypes } from "@arckhe-hypit/region-evidence";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
 
 import { fineCaptionOneShotMotions } from "./recipe.js";
 
@@ -22,7 +22,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const captionFineModuleRef = { name: "@hypit/caption-fine", version: "1" } as const;
+export const captionFineModuleRef = { name: "@arckhe-hypit/caption-fine", version: "1" } as const;
 export const captionFineTypes = {
   schedule: { module: captionFineModuleRef, name: "FineCaptionSchedule" },
 } as const;

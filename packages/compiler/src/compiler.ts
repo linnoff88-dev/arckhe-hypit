@@ -1,18 +1,18 @@
-import { link } from "@hypit/kernel";
+import { link } from "@arckhe-hypit/kernel";
 import type {
   AuthorFrontendRegistryLike,
   AuthorSourceDiscovery,
   CompiledSourceClosure,
   AuthorRecordAdmitter,
-} from "@hypit/author";
-import type { ResolvedSource, SourceUnit } from "@hypit/source";
-import type { BlobAttachment, Workspace, WorkspaceSession } from "@hypit/workspace";
-import type { BlobRef, LinkedProgram } from "@hypit/protocol";
+} from "@arckhe-hypit/author";
+import type { ResolvedSource, SourceUnit } from "@arckhe-hypit/source";
+import type { BlobAttachment, Workspace, WorkspaceSession } from "@arckhe-hypit/workspace";
+import type { BlobRef, LinkedProgram } from "@arckhe-hypit/protocol";
 import {
   TypeValidatorRegistry,
   createRecordAdmitter,
-} from "@hypit/admission";
-import type { TypeValidatorRegistryLike } from "@hypit/admission";
+} from "@arckhe-hypit/admission";
+import type { TypeValidatorRegistryLike } from "@arckhe-hypit/admission";
 
 import { CompilerError } from "./error.js";
 import type { ModulePackageRegistryLike } from "./modules.js";
@@ -171,7 +171,7 @@ export class Compiler {
   }
 
   /** Admit one selected Run value through the same Type-owner boundary as authored Records. */
-  async admitRecord(program: LinkedProgram, record: import("@hypit/protocol").TypedRecord): Promise<void> {
+  async admitRecord(program: LinkedProgram, record: import("@arckhe-hypit/protocol").TypedRecord): Promise<void> {
     await this.#admitRecord(program.closure, record);
   }
 

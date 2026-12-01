@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationRequestDraft, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationRequestDraft, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfacePortVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const fishAudioSpeechModuleRef = { name: "@hypit/fishaudio-speech", version: "1" } as const;
+export const fishAudioSpeechModuleRef = { name: "@arckhe-hypit/fishaudio-speech", version: "1" } as const;
 export const fishAudioSpeechModels = [
   "voice-design-1",
   "voice-clone",

@@ -1,4 +1,4 @@
-import type { AudioProgramClip } from "@hypit/media-operations";
+import type { AudioProgramClip } from "@arckhe-hypit/media-operations";
 
 /** Per-sample level automation after source playback/fades, before any requested render-range crop. */
 export function audioLevelAutomationFilter(clip: AudioProgramClip): string[] {

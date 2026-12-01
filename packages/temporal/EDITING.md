@@ -28,7 +28,7 @@ exact arithmetic and whole frame boundaries. Unedited values retain their author
 
 ## Domain-produced values
 
-A domain package owns its own declared inverse. `@hypit/narrative-temporal`, for example, knows that
+A domain package owns its own declared inverse. `@arckhe-hypit/narrative-temporal`, for example, knows that
 one Instant came from a Moment or a particular Selection boundary. Music analysis could instead
 trace an Instant to a beat. Both publish the same `TemporalInstant`, but their editing rules remain
 with their projection declarations.
@@ -40,9 +40,9 @@ recompilation.
 
 This division is intentional:
 
-- `@hypit/temporal/markup` owns absolute literal/reference construction;
+- `@arckhe-hypit/temporal/markup` owns absolute literal/reference construction;
 - a domain package owns projection and domain-specific writeback;
-- `@hypit/temporal` validates resolved absolute values;
+- `@arckhe-hypit/temporal` validates resolved absolute values;
 - the component owns only what the value means for its behavior.
 
 There is no automatic inverse, hidden compatibility fallback, or central registry of temporal

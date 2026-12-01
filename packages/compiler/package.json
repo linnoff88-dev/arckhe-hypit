@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/compiler",
+  "name": "@arckhe-hypit/compiler",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,17 +8,17 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/kernel": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/workspace": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/run": "workspace:*",
-    "@hypit/source": "workspace:*",
-    "@hypit/admission": "workspace:*"
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/workspace": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/run": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*"
   },
   "devDependencies": {
-    "@hypit/markup": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/workspace": "workspace:*"
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/workspace": "workspace:*"
   }
 }

@@ -1,4 +1,4 @@
-# `@hypit/mimo-speech`
+# `@arckhe-hypit/mimo-speech`
 
 Exact model contracts and author Surfaces for Xiaomi MiMo V2.5 Voice Design and Voice Clone.
 
@@ -13,7 +13,7 @@ Endpoint implementing the selected speech capability. Both models return the sha
 the author Surfaces expose its primary member as an ordinary audio Resource.
 
 ```xml
-<import as="mimo" from="@hypit/mimo-speech@1"/>
+<import as="mimo" from="@arckhe-hypit/mimo-speech@1"/>
 
 <mimo:VoiceDesign id="host" speech={story.segment.voiceSample.speech}>
   A clear young woman with a grounded, confident conversational delivery.

@@ -1,9 +1,9 @@
-import { captionDependency, captionTypes } from "@hypit/caption";
-import { narrativeDependency } from "@hypit/narrative";
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
-import { narrativeTemporalDependency, narrativeTemporalTypes } from "@hypit/narrative-temporal";
+import { captionDependency, captionTypes } from "@arckhe-hypit/caption";
+import { narrativeDependency } from "@arckhe-hypit/narrative";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { narrativeTemporalDependency, narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
 
-export const narrativeCaptionModuleRef = { name: "@hypit/narrative-caption", version: "1" } as const;
+export const narrativeCaptionModuleRef = { name: "@arckhe-hypit/narrative-caption", version: "1" } as const;
 export const narrativeCaptionTypes = {
   binding: { module: narrativeCaptionModuleRef, name: "NarrativeCaptionBinding" },
 } satisfies Record<string, TypeRef>;

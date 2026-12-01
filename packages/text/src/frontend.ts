@@ -1,14 +1,14 @@
 import {
   sealRecord,
-} from "@hypit/kernel";
-import type { AuthorFrontend, AuthorSourceExport } from "@hypit/author";
-import { parseRecipe } from "@hypit/recipe";
-import { decodeSourceText } from "@hypit/source";
+} from "@arckhe-hypit/kernel";
+import type { AuthorFrontend, AuthorSourceExport } from "@arckhe-hypit/author";
+import { parseRecipe } from "@arckhe-hypit/recipe";
+import { decodeSourceText } from "@arckhe-hypit/source";
 
 import { textModuleRef, textTypes } from "./manifest.js";
 import { textTemplateFromRecipes } from "./recipe.js";
 
-export const textRecipeFrontendId = "@hypit/text/svs@1";
+export const textRecipeFrontendId = "@arckhe-hypit/text/svs@1";
 
 export const textRecipeFrontend: AuthorFrontend = {
   id: textRecipeFrontendId,
@@ -27,7 +27,7 @@ export const textRecipeFrontend: AuthorFrontend = {
     const record = sealRecord({
       id,
       type: textTypes.template,
-      value: { kind: "inline", value: template as unknown as import("@hypit/protocol").CanonicalValue },
+      value: { kind: "inline", value: template as unknown as import("@arckhe-hypit/protocol").CanonicalValue },
     });
     const exports: AuthorSourceExport[] = [{ name: id, ref: { kind: "record", id }, type: textTypes.template }];
     return {

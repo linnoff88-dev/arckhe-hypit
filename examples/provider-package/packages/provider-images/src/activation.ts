@@ -1,7 +1,7 @@
 import {
   createRuntimeEndpointAdapterFacet, runtimeConfigCredentialRef, runtimeConfigExact,
   runtimeConfigObject, runtimeConfigPositiveInteger, runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import { createImageProvider, providerModule } from "./provider.js";
 
 export default {

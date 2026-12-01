@@ -1,9 +1,9 @@
-import { assertClockIdentity } from "@hypit/timeline";
-import type { Clock } from "@hypit/timeline";
+import { assertClockIdentity } from "@arckhe-hypit/timeline";
+import type { Clock } from "@arckhe-hypit/timeline";
 
 import type { LocalTemporalDomain, TemporalDuration, TemporalExtent } from "./types.js";
-import type { Timeline } from "@hypit/timeline";
-import { assertTimelineIdentity } from "@hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertTimelineIdentity } from "@arckhe-hypit/timeline";
 import { durationInFrames } from "./rational.js";
 
 function assert(condition: unknown, message: string): asserts condition {

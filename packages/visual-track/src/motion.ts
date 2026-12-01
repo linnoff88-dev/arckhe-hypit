@@ -1,8 +1,8 @@
 import type {
   VisualAnimation,
   VisualStyleDeclaration,
-} from "@hypit/composition";
-import { canonicalize } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/composition";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type {
   MediaSamplingMotion,

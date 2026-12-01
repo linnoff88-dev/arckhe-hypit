@@ -1,19 +1,19 @@
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
-import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@hypit/hypit/markup";
-import type { Timeline } from "@hypit/timeline";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
-import { visualSourceTimeMapSchema } from "@hypit/composition";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
+import type { StructuredSurfaceDeclaration, SurfaceVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { visualSourceTimeMapSchema } from "@arckhe-hypit/composition";
 import { readFile } from "node:fs/promises";
 
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
 import {
   compositableSurfaceSchema,
   mediaDependency,
   mediaTypes,
-} from "@hypit/media";
+} from "@arckhe-hypit/media";
 
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   contentFitSchema,
   intrinsicExtentSchema,
@@ -21,10 +21,10 @@ import {
   spatialFrameSchema,
   spatialMap2DSchema,
   spatialTypes,
-} from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
+} from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",
@@ -32,7 +32,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const visualTrackModuleRef = { name: "@hypit/visual-track", version: "1" } as const;
+export const visualTrackModuleRef = { name: "@arckhe-hypit/visual-track", version: "1" } as const;
 export const visualTrackTypes = {
   header: { module: visualTrackModuleRef, name: "VisualTrackHeader" },
   motion: { module: visualTrackModuleRef, name: "VisualClipMotion" },

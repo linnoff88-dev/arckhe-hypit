@@ -1,9 +1,9 @@
 import {
   resolveType,
   verifyRecordStructure,
-} from "@hypit/kernel";
-import type { Facet } from "@hypit/facet";
-import type { ResolvedModuleClosure, StoredValue, TypeRef, TypedRecord } from "@hypit/protocol";
+} from "@arckhe-hypit/kernel";
+import type { Facet } from "@arckhe-hypit/facet";
+import type { ResolvedModuleClosure, StoredValue, TypeRef, TypedRecord } from "@arckhe-hypit/protocol";
 
 function typeKey(type: TypeRef): string {
   return `${type.module.name}@${type.module.version}#${type.name}`;

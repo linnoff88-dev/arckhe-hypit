@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { createResolvedClosure, link } from "@hypit/kernel";
-import { verifyGraphFragment } from "@hypit/author";
-import { temporalExtentFromDomain } from "@hypit/temporal";
+import { createResolvedClosure, link } from "@arckhe-hypit/kernel";
+import { verifyGraphFragment } from "@arckhe-hypit/author";
+import { temporalExtentFromDomain } from "@arckhe-hypit/temporal";
 import { videoContractManifests } from "../../../test/support/video-domain.js";
 
 import {
@@ -20,7 +20,7 @@ import {
   materializeInstant,
   materializeWindow,
   timelineAuthorManifest,
-} from "@hypit/timeline-author";
+} from "@arckhe-hypit/timeline-author";
 
 const clock = { frameRate: { numerator: 30, denominator: 1 } };
 const domain = { id: "voice", frameRate: clock.frameRate, frameCount: 90 };

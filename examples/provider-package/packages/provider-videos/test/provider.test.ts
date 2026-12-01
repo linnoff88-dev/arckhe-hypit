@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { EndpointRegistry, MemoryResourceStore } from "@hypit/executor";
-import { sealSeedanceRequest } from "@hypit/seedance";
-import type { BlobRef, EndpointStartContext } from "@hypit/hypit/endpoint";
-import { canonicalize } from "@hypit/hypit/endpoint";
-import { generationTypes } from "@hypit/generation";
-import { assertMappingCoversPorts } from "@hypit/generation";
-import { seedancePorts } from "@hypit/seedance";
+import { EndpointRegistry, MemoryResourceStore } from "@arckhe-hypit/executor";
+import { sealSeedanceRequest } from "@arckhe-hypit/seedance";
+import type { BlobRef, EndpointStartContext } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { generationTypes } from "@arckhe-hypit/generation";
+import { assertMappingCoversPorts } from "@arckhe-hypit/generation";
+import { seedancePorts } from "@arckhe-hypit/seedance";
 import { capability, createVideoProvider, mapping } from "../src/provider.js";
 
 test("project video Provider accounts for every port the Seedance Model declares", () => {

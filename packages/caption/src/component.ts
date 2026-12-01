@@ -1,8 +1,8 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { TemporalWindow } from "@hypit/temporal";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import { canonicalize } from "@hypit/hypit/protocol";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import { captionProducers, captionTypes } from "./manifest.js";
 import { appendCaptionUse, assertCaptionProgram, assertCaptionStyle } from "./style.js";

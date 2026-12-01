@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { EndpointRegistry, MemoryResourceStore } from "@hypit/executor";
-import { sealGptImage2Request } from "@hypit/gpt-image";
-import type { BlobRef, EndpointStartContext } from "@hypit/hypit/endpoint";
-import { canonicalize } from "@hypit/hypit/endpoint";
-import { generationTypes } from "@hypit/generation";
+import { EndpointRegistry, MemoryResourceStore } from "@arckhe-hypit/executor";
+import { sealGptImage2Request } from "@arckhe-hypit/gpt-image";
+import type { BlobRef, EndpointStartContext } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { generationTypes } from "@arckhe-hypit/generation";
 import { capability, createImageProvider } from "../src/provider.js";
 
 test("project Provider maps a reference, retains its receipt and collects through the public resource port", async () => {

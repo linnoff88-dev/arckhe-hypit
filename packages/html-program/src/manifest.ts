@@ -1,9 +1,9 @@
-import { compositionDependency, compositionTypes, VISUAL_IR_V1 } from "@hypit/composition";
-import { compositableSurfaceSchema, mediaDependency, mediaTypes } from "@hypit/media";
-import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+import { compositionDependency, compositionTypes, VISUAL_IR_V1 } from "@arckhe-hypit/composition";
+import { compositableSurfaceSchema, mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
-export const htmlProgramModuleRef = { name: "@hypit/html-program", version: "1" } as const;
+export const htmlProgramModuleRef = { name: "@arckhe-hypit/html-program", version: "1" } as const;
 export const htmlProgramTypes = {
   program: { module: htmlProgramModuleRef, name: "HtmlProgram" },
   frameImages: { module: htmlProgramModuleRef, name: "FrameImages" },

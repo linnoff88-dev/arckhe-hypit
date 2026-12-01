@@ -8,7 +8,7 @@ import type { CliDistribution } from "../src/distribution.js";
 import { runCliApplication } from "../src/application.js";
 import type { CliIo } from "../src/output.js";
 import type { CliCredentialControl, CliRuntimeControl } from "../src/runtime-port.js";
-import { createLocalCredentialControl } from "@hypit/runtime-local";
+import { createLocalCredentialControl } from "@arckhe-hypit/runtime-local";
 import { cliCommandModules } from "../../runtime-local/src/cli.js";
 import { commandHint } from "../src/command-hint.js";
 
@@ -112,7 +112,7 @@ test("status --watch follows active execution, then reads its finished Result", 
   const calls: string[] = [];
   const resultLocation = {
     root: "/project",
-    path: ".hypit/results",
+    path: ".arckhe-hypit/results",
   } as const;
   const view = () => ({
     id: "build-watch",

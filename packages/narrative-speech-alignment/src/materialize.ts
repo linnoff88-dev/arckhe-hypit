@@ -1,8 +1,8 @@
-import type { Narrative, NarrativeSegmentRef } from "@hypit/narrative";
-import { sealNarrativeAlignment } from "@hypit/narrative-temporal";
-import type { NarrativeAlignment } from "@hypit/narrative-temporal";
-import { assertLocalTemporalDomain } from "@hypit/temporal";
-import type { LocalTemporalDomain } from "@hypit/temporal";
+import type { Narrative, NarrativeSegmentRef } from "@arckhe-hypit/narrative";
+import { sealNarrativeAlignment } from "@arckhe-hypit/narrative-temporal";
+import type { NarrativeAlignment } from "@arckhe-hypit/narrative-temporal";
+import { assertLocalTemporalDomain } from "@arckhe-hypit/temporal";
+import type { LocalTemporalDomain } from "@arckhe-hypit/temporal";
 
 import type { NarrativeAlignmentTiming } from "./types.js";
 

@@ -1,12 +1,12 @@
 import {
   loadNodePackageSelection,
-} from "@hypit/loader/node";
+} from "@arckhe-hypit/loader/node";
 import type {
   LoadedPackage,
   LogicalPackageAddress,
-} from "@hypit/loader";
-import type { NodePackageSelectionRequest } from "@hypit/loader/node";
-import { modulePackageAbi } from "@hypit/protocol";
+} from "@arckhe-hypit/loader";
+import type { NodePackageSelectionRequest } from "@arckhe-hypit/loader/node";
+import { modulePackageAbi } from "@arckhe-hypit/protocol";
 
 import type { CliDistribution } from "./distribution.js";
 

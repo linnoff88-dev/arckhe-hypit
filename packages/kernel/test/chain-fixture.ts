@@ -3,7 +3,7 @@ import {
   defineBuild,
   link,
   sealRecord,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   BuildDefinition,
   CommandResult,
@@ -11,7 +11,7 @@ import type {
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 const moduleRef = { name: "example.core-chain", version: "0.0.0" } as const;
 const valueType: TypeRef = { module: moduleRef, name: "Value" };

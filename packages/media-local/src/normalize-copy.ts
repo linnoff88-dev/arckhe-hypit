@@ -1,4 +1,4 @@
-import type { MediaRational, MediaVideoStream } from "@hypit/media";
+import type { MediaRational, MediaVideoStream } from "@arckhe-hypit/media";
 
 type VideoFrame = {
   readonly pts?: number | string;

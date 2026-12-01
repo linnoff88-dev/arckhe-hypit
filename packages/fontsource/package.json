@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/fontsource",
+  "name": "@arckhe-hypit/fontsource",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,14 +15,14 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/studio-companion": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/studio-companion": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/studio-companion": "workspace:*"
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/studio-companion": "workspace:*"
   },
   "dependencies": {
-    "@hypit/media": "workspace:^0.1.0"
+    "@arckhe-hypit/media": "workspace:^0.1.0"
   }
 }

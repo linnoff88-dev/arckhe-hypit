@@ -18,17 +18,17 @@ import type {
   StudioTemporalDomainSourceMap,
   StudioSourceBindingDeclaration,
   StudioSpan,
-} from "@hypit/studio-companion";
-import { studioParameterControls } from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
+import { studioParameterControls } from "@arckhe-hypit/studio-companion";
 import { parameterOption } from "./parameter-values.js";
-import { compositionTypes } from "@hypit/composition";
-import { sameModule, sameType } from "@hypit/hypit/protocol";
-import type { ModuleRef, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sameModule, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ModuleRef, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { Placement } from "./observe.js";
 import type { StudioItem, StudioTrackBinding } from "./shared.js";
 
-export type { StudioItemDraft, StudioViewRole, StudioSpan } from "@hypit/studio-companion";
+export type { StudioItemDraft, StudioViewRole, StudioSpan } from "@arckhe-hypit/studio-companion";
 
 const flatLane = {
   heightPx: 52,

@@ -1,8 +1,8 @@
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "endpoints": {
-    "media.local": { "use": "@hypit/media-local", "config": { "defaultConcurrency": 2 } },
-    "html.local": { "use": "@hypit/provider-html-local", "config": { "workers": 2, "defaultConcurrency": 1, "chromePath": "/home/nmaldaner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux-arm64/chrome-headless-shell" } }
+    "media.local": { "use": "@arckhe-hypit/media-local", "config": { "defaultConcurrency": 2 } },
+    "html.local": { "use": "@arckhe-hypit/provider-html-local", "config": { "workers": 2, "defaultConcurrency": 1, "chromePath": "/home/nmaldaner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux-arm64/chrome-headless-shell" } }
   }
 }

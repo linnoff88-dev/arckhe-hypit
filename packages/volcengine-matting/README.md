@@ -1,10 +1,10 @@
-# `@hypit/volcengine-matting`
+# `@arckhe-hypit/volcengine-matting`
 
 Remove the background of a moving portrait when the composition needs the person's silhouette
 over another picture. The source video determines the performance, duration and dimensions.
 
 ```svml
-<import as="matte" from="@hypit/volcengine-matting@1"/>
+<import as="matte" from="@arckhe-hypit/volcengine-matting@1"/>
 <matte:Portrait id="cutout" source={performance.video}/>
 ```
 
@@ -16,10 +16,10 @@ formats. The service's flat-background MP4 option is a different output treatmen
 ## Prepare the processed clip for its role
 
 ```svml
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="whisperx" from="@hypit/whisperx@1"/>
-<import as="semantic" from="@hypit/narrative-temporal@1"/>
-<import as="media" from="@hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="whisperx" from="@arckhe-hypit/whisperx@1"/>
+<import as="semantic" from="@arckhe-hypit/narrative-temporal@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 <mediaop:Normalize id="cutout-media" source={cutout.video} clock={clock}
@@ -49,7 +49,7 @@ alignment is needed for that overlay. Existing transparency can enter Normalize 
 For example, this alternative uses the existing program's Timeline and an authored Selection:
 
 ```svml
-<import as="visual" from="@hypit/visual-track@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
 <mediaop:Normalize id="overlay-media" source={cutout.video} clock={clock}
   video="primary-moving" audio="none" span-authority="video"/>
 <visual:Track id="overlay" timeline={speech.timeline}>
@@ -72,7 +72,7 @@ captions or graphics.
 
 ## Model and Provider
 
-The capability is `@hypit/volcengine-matting@1#matte-portrait-video`, returning a GeneratedVideoSet.
+The capability is `@arckhe-hypit/volcengine-matting@1#matte-portrait-video`, returning a GeneratedVideoSet.
 The Portrait Surface publishes its first video as `.video`. Its model ports are `source`
 (one video) and optional `format` (`WEBM` or `MOV`). It takes no generation prompt or duration.
 
@@ -87,7 +87,7 @@ HypiHub Endpoint:
 ```json
 {
   "bindings": {
-    "@hypit/volcengine-matting@1#matte-portrait-video": "hypihub.default"
+    "@arckhe-hypit/volcengine-matting@1#matte-portrait-video": "hypihub.default"
   }
 }
 ```

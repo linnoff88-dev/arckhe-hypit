@@ -1,12 +1,12 @@
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { audioTrackSchema, compositionDependency, compositionTypes, visualTrackSchema } from "@hypit/composition";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import { recipeManifest, recipeModuleRef, recipeType } from "@hypit/hypit/recipe";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { audioTrackSchema, compositionDependency, compositionTypes, visualTrackSchema } from "@arckhe-hypit/composition";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeManifest, recipeModuleRef, recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
-export const filmModuleRef = { name: "@hypit/film", version: "1" } as const;
+export const filmModuleRef = { name: "@arckhe-hypit/film", version: "1" } as const;
 export const filmTypes = {
   program: { module: filmModuleRef, name: "FilmProgram" },
   trackSet: { module: filmModuleRef, name: "FilmTrackSet" },

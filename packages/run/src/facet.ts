@@ -1,5 +1,5 @@
-import type { GraphFragment } from "@hypit/author";
-import type { Facet } from "@hypit/facet";
+import type { GraphFragment } from "@arckhe-hypit/author";
+import type { Facet } from "@arckhe-hypit/facet";
 
 import type {
   RunFragmentPackage,

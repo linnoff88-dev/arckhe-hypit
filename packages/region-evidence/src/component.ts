@@ -1,10 +1,10 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { Recipe } from "@hypit/hypit/recipe";
-import type { Timeline } from "@hypit/timeline";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { regionEvidenceProducers, regionEvidenceTypes } from "./manifest.js";
 import { assertRegionEvidence, resolveRegionEvidence } from "./evidence.js";

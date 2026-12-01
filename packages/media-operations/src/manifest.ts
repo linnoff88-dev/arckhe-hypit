@@ -1,13 +1,13 @@
-import { blobDependency } from "@hypit/hypit/blob";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
-import { recipeModuleRef, recipeType } from "@hypit/hypit/recipe";
-import { compositionDependency, compositionTypes, audioSampleSpanSchema, audioGainEnvelopeSchema } from "@hypit/composition";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { blobTypes } from "@hypit/hypit/blob";
-import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import { blobDependency } from "@arckhe-hypit/arckhe-hypit/blob";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
+import { recipeModuleRef, recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { compositionDependency, compositionTypes, audioSampleSpanSchema, audioGainEnvelopeSchema } from "@arckhe-hypit/composition";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import type { CapabilityRef, ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const mediaOperationsModuleRef = { name: "@hypit/media-operations", version: "1" } as const;
+export const mediaOperationsModuleRef = { name: "@arckhe-hypit/media-operations", version: "1" } as const;
 export const mediaOperationsTypes = {
   selectionRequest: { module: mediaOperationsModuleRef, name: "MediaSelectionRequest" },
   audioProgramPlan: { module: mediaOperationsModuleRef, name: "AudioProgramPlan" },

@@ -1,13 +1,13 @@
-import { narrativeTypes } from "@hypit/narrative";
-import { narrativeTemporalTypes } from "@hypit/narrative-temporal";
-import type { NarrativeProjection } from "@hypit/narrative-temporal";
-import { sameType } from "@hypit/hypit/protocol";
+import { narrativeTypes } from "@arckhe-hypit/narrative";
+import { narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
+import type { NarrativeProjection } from "@arckhe-hypit/narrative-temporal";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   Range,
   StudioTemporalDomainCompanion,
   StudioTemporalDomainProjection,
   StudioTemporalDomainProjectionInput,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 import { adjustScriptMoment, adjustScriptSelection } from "./edit.js";
 import { scriptModuleRef } from "./manifest.js";

@@ -14,10 +14,10 @@ is the convention used to recognize its role.
 This small Author Source produces Text and Script values; it makes no media request:
 
 ```svml
-<?svml using="@hypit/markup@1"?>
+<?svml using="@arckhe-hypit/markup@1"?>
 <svml>
-  <import from="@hypit/script@1"/>
-  <import as="copy" from="@hypit/text@1"/>
+  <import from="@arckhe-hypit/script@1"/>
+  <import as="copy" from="@arckhe-hypit/text@1"/>
   <import as="kit" source="./direction.svs"/>
 
   <script id="story">
@@ -33,9 +33,9 @@ This small Author Source produces Text and Script values; it makes no media requ
 
 Package imports expose vocabulary under a local alias. Source imports expose a document's public
 values: `<import as="look" source="./look.svs"/>`. A data package can expose the same kind of Source,
-for example `<import as="ugc" source="@hypit/gpt-image-kits/phone-ugc-v1"/>`; its own relative imports
+for example `<import as="ugc" source="@arckhe-hypit/gpt-image-kits/phone-ugc-v1"/>`; its own relative imports
 and assets stay inside that package. Put imports in the leading prologue, before body declarations.
-Use a package's logical Module ABI, such as `@hypit/text@1`, in `from`; installed package versions
+Use a package's logical Module ABI, such as `@arckhe-hypit/text@1`, in `from`; installed package versions
 belong to ordinary package management. Reading a packaged Source does not activate its JavaScript.
 
 A Source alias qualifies public bindings; it does not rename a Narrative's authored identity.
@@ -81,7 +81,7 @@ inside its raw body, as described in [Script syntax](script-syntax.md).
 ## Recipes are named values
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 <sheet version="1">
   media.cover {
     fit: cover;
@@ -121,7 +121,7 @@ The `direction.svs` used above selects Text's own Recipe Frontend to produce a T
 than ordinary Recipes. This is the same file-extension convention with a different explicit Header:
 
 ```svs
-<?svml using="@hypit/text/svs@1"?>
+<?svml using="@arckhe-hypit/text/svs@1"?>
 <sheet version="1" id="performance">
   text-template.performance { separator: paragraph; }
   text-template.performance.block.dialogue {
@@ -138,14 +138,14 @@ than ordinary Recipes. This is the same file-extension convention with a differe
 ```
 
 This small Kit just joins two Text inputs. It does not generate a video. Fixed blocks and variable
-axes can be added when they express reusable direction; `@hypit/text` owns that template grammar.
+axes can be added when they express reusable direction; `@arckhe-hypit/text` owns that template grammar.
 
 ## Runs demand Outputs and choose Candidates
 
 For the Text example saved as `main.svml`, beside `direction.svs`:
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="prompt"/>

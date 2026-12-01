@@ -1,6 +1,6 @@
-import { sameType } from "@hypit/hypit/protocol";
-import type { BuildState, ProducerRef, ProducerStep, StoredValue, TypeRef, TypedRecord } from "@hypit/hypit/protocol";
-import { temporalTypes } from "@hypit/temporal";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BuildState, ProducerRef, ProducerStep, StoredValue, TypeRef, TypedRecord } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 import type {
   StudioTemporalBinding,
   StudioTemporalInstantProjection,
@@ -8,7 +8,7 @@ import type {
   StudioTemporalRelationCompanion,
   StudioTemporalRelationTrace,
   StudioTemporalRelationValue,
-} from "@hypit/studio-companion";
+} from "@arckhe-hypit/studio-companion";
 
 export type IdentifyTemporalSource = (type: TypeRef, value: unknown) => {
   readonly companion: string;
@@ -65,9 +65,9 @@ function fixedWindow(record: TypedRecord): StudioTemporalProjection | undefined 
     readonly span?: { readonly startFrame?: unknown; readonly endFrameExclusive?: unknown };
   } | undefined;
   const startRecord: TypedRecord = { ...record, id: `${record.id}:start`,
-    value: { kind: "inline", value: held?.start as import("@hypit/hypit/protocol").CanonicalValue } };
+    value: { kind: "inline", value: held?.start as import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue } };
   const endRecord: TypedRecord = { ...record, id: `${record.id}:end`,
-    value: { kind: "inline", value: held?.end as import("@hypit/hypit/protocol").CanonicalValue } };
+    value: { kind: "inline", value: held?.end as import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue } };
   const start = fixedInstant(startRecord);
   const end = fixedInstant(endRecord);
   return start === undefined || end === undefined || !Number.isSafeInteger(held?.span?.startFrame)

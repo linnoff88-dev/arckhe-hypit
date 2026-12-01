@@ -26,7 +26,7 @@ requested port is 5179; `--port` selects another, and an occupied port can cause
 different one. Reuse an existing session when it serves the intended project and Run.
 
 The startup output identifies the project, absolute Run path, Runtime Profile and selection source.
-An explicit `--runtime` applies to this session; the project's default comes from `.hypit/runtime`.
+An explicit `--runtime` applies to this session; the project's default comes from `.arckhe-hypit/runtime`.
 When launching from another directory, use `--project` to select the project and supply the Run
 path from the current directory, as shown in [project boundaries](../creation/project-files.md#establish-the-project-boundary).
 
@@ -52,7 +52,7 @@ hypit studio --check-locale ./studio-ja.json
 hypit studio --run build.svrun --locale-pack ./studio-ja.json
 ```
 
-For a new translation, copy `locales/en.json` from the installed `@hypit/studio` package.
+For a new translation, copy `locales/en.json` from the installed `@arckhe-hypit/studio` package.
 Set `locale`, the native language `name`, and `direction` (`ltr` or `rtl`); translate `messages`
 while keeping their IDs and named variables such as `{count}`. Missing entries use English.
 The check command reports missing entries, unknown IDs and invalid variables without opening a Run.
@@ -60,7 +60,7 @@ Relative file paths start at the command's working directory. Repeat `--locale-p
 languages, or pass an installed package's JSON export instead, such as
 `--locale-pack @your-scope/studio-ja/locale.json`. A local file is enough; sharing it as a package
 is optional. Restart Studio to load changed language files. The installed
-`@hypit/studio` package's `LOCALIZATION.md` covers plural forms and JSON package exports.
+`@arckhe-hypit/studio` package's `LOCALIZATION.md` covers plural forms and JSON package exports.
 
 ## Discuss the work while composing
 

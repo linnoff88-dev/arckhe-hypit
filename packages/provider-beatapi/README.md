@@ -1,9 +1,9 @@
-# `@hypit/provider-beatapi`
+# `@arckhe-hypit/provider-beatapi`
 
 Optional Provider, not installed with Hypit. Install in the video project:
 
 ```bash
-npm install @hypit/provider-beatapi
+npm install @arckhe-hypit/provider-beatapi
 ```
 
 Hypit Runtime Provider for a [BeatAPI](https://docs.beatapi.io/quick-guide) account. Each capability
@@ -13,15 +13,15 @@ current Build.
 
 | Capability | BeatAPI model | Task path |
 | --- | --- | --- |
-| `@hypit/seedance@1#seedance-2` | `seedance-2` | `/v1/videos/tasks` |
-| `@hypit/seedance@1#seedance-2-fast` | `seedance-2-fast` | `/v1/videos/tasks` |
-| `@hypit/seedance@1#seedance-2-mini` | `seedance-2-mini` | `/v1/videos/tasks` |
-| `@hypit/seedance@1#seedance-2.5` | `seedance-2.5` | `/v1/videos/tasks` |
-| `@hypit/minimax-h3@1#minimax-h3` | `minimax-h3` | `/v1/videos/tasks` |
-| `@hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `grok-imagine-video-1.5` | `/v1/videos/tasks` |
-| `@hypit/gpt-image@1#gpt-image-2` | `gpt-image-2` | `/v1/images/tasks` |
-| `@hypit/nano-banana@1#nano-banana-2` | `nano-banana-2` | `/v1/images/tasks` |
-| `@hypit/nano-banana@1#nano-banana-pro` | `nano-banana-pro` | `/v1/images/tasks` |
+| `@arckhe-hypit/seedance@1#seedance-2` | `seedance-2` | `/v1/videos/tasks` |
+| `@arckhe-hypit/seedance@1#seedance-2-fast` | `seedance-2-fast` | `/v1/videos/tasks` |
+| `@arckhe-hypit/seedance@1#seedance-2-mini` | `seedance-2-mini` | `/v1/videos/tasks` |
+| `@arckhe-hypit/seedance@1#seedance-2.5` | `seedance-2.5` | `/v1/videos/tasks` |
+| `@arckhe-hypit/minimax-h3@1#minimax-h3` | `minimax-h3` | `/v1/videos/tasks` |
+| `@arckhe-hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `grok-imagine-video-1.5` | `/v1/videos/tasks` |
+| `@arckhe-hypit/gpt-image@1#gpt-image-2` | `gpt-image-2` | `/v1/images/tasks` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-2` | `nano-banana-2` | `/v1/images/tasks` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-pro` | `nano-banana-pro` | `/v1/images/tasks` |
 
 BeatAPI documents further models, including Veo, Kling, Wan 3.0 and HappyHorse; this Provider maps
 only the models the Distribution already describes.
@@ -58,15 +58,15 @@ Runtime Profile example:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "local": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "beatapi.default": {
-      "use": "@hypit/provider-beatapi",
+      "use": "@arckhe-hypit/provider-beatapi",
       "pool": "beatapi.default",
       "config": {
         "apiKey": { "store": "local", "key": "beatapi.api-key" },

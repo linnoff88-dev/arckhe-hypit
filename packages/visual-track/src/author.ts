@@ -1,6 +1,6 @@
-import type { Recipe } from "@hypit/hypit/recipe";
-import { decodeContentFitProperties } from "@hypit/spatial";
-import type { ContentFit } from "@hypit/spatial";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { decodeContentFitProperties } from "@arckhe-hypit/spatial";
+import type { ContentFit } from "@arckhe-hypit/spatial";
 
 import {
   sealMediaPaintLayerSpec,

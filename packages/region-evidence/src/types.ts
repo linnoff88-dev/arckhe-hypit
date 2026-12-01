@@ -1,4 +1,4 @@
-import type { SpatialFrame } from "@hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
 
 /** One named sequence of resolved program-picture regions. */
 export type RegionSeries = {

@@ -1,7 +1,7 @@
 import type {
   CompiledSourceClosure,
   GraphFragment,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 import type {
   Candidate,
   CanonicalValue,
@@ -9,9 +9,9 @@ import type {
   RunGraph,
   Satisfaction,
   TypeRef,
-} from "@hypit/protocol";
-export type { RunGraph } from "@hypit/protocol";
-import type { SourceUnit } from "@hypit/source";
+} from "@arckhe-hypit/protocol";
+export type { RunGraph } from "@arckhe-hypit/protocol";
+import type { SourceUnit } from "@arckhe-hypit/source";
 
 export type RunSourceUnit = SourceUnit;
 

@@ -5,31 +5,31 @@ import { dirname, relative, resolve, sep } from "node:path";
 
 import {
   loadNodePackageSelection,
-} from "@hypit/hypit/loader/node";
-import { verifyPackageContributions } from "@hypit/hypit/loader";
-import type { NodePackageSelectionRequest } from "@hypit/hypit/loader/node";
-import { hypitHostStateRoot } from "@hypit/hypit/cli";
-import { EndpointRegistry, Executor } from "@hypit/hypit/executor";
-import type { EndpointCredential, EndpointFulfillment, EndpointInstance, EndpointRegistrar, EndpointScheduling } from "@hypit/hypit/endpoint";
-import { endpointResourceClaims, verifyEndpointPricingDocument } from "@hypit/hypit/endpoint";
-import { assertBuildId, canonicalize, canonicalStringify } from "@hypit/hypit/protocol";
-import type { CanonicalValue, CapabilityRef, Need } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/loader/node";
+import { verifyPackageContributions } from "@arckhe-hypit/arckhe-hypit/loader";
+import type { NodePackageSelectionRequest } from "@arckhe-hypit/arckhe-hypit/loader/node";
+import { hypitHostStateRoot } from "@arckhe-hypit/arckhe-hypit/cli";
+import { EndpointRegistry, Executor } from "@arckhe-hypit/arckhe-hypit/executor";
+import type { EndpointCredential, EndpointFulfillment, EndpointInstance, EndpointRegistrar, EndpointScheduling } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { endpointResourceClaims, verifyEndpointPricingDocument } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { assertBuildId, canonicalize, canonicalStringify } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CanonicalValue, CapabilityRef, Need } from "@arckhe-hypit/arckhe-hypit/protocol";
 import {
   CompositeCredentialStore,
   capacityUnits,
   writableCredentialStore,
-} from "@hypit/hypit/runtime";
-import type { CredentialStore, CredentialValue, ResourceStore } from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
+import type { CredentialStore, CredentialValue, ResourceStore } from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { BuildResultRepositoryLocation } from "./execution.js";
-import { FileBuildResultRepository } from "@hypit/hypit/result/node";
-import type { BuildResultRepository } from "@hypit/hypit/result";
+import { FileBuildResultRepository } from "@arckhe-hypit/arckhe-hypit/result/node";
+import type { BuildResultRepository } from "@arckhe-hypit/arckhe-hypit/result";
 import { FileResourceStore } from "./resource-store.js";
 import {
   isRuntimeAdapterFacet,
   runtimeCredentialStoreAdapterFacetAbi,
   runtimeEndpointAdapterFacetAbi,
   RuntimeAdapterRegistry,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import type {
   ManagedProgram,
   ManagedProgramState,
@@ -37,7 +37,7 @@ import type {
   RuntimeDoctorDiagnostic,
   RuntimeEndpointActivation,
   RuntimeOpened,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import type {
   RuntimeHostCapabilityPricing,
   RuntimeHostCapabilityProvider,
@@ -314,7 +314,7 @@ export async function openProjectBuildResultRepository(
 }
 
 function projectBuildResultLocation(projectRoot: string): BuildResultRepositoryLocation {
-  return { root: resolve(projectRoot), path: ".hypit/results" };
+  return { root: resolve(projectRoot), path: ".arckhe-hypit/results" };
 }
 
 /** Diagnose the project-owned Result Store without reading Result history or mutating storage. */

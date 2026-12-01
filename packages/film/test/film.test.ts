@@ -1,11 +1,11 @@
-import { sealTimeline, timelineTypes } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { sealTimeline, timelineTypes } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import { compositionComponent, spatialComponent, videoContractManifests } from "../../../test/support/video-domain.js";
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { compositionTypes, sealAudioTrack, sealVisualTrack } from "@hypit/composition";
-import type { Composition, Track } from "@hypit/composition";
-import type { FontArtifactRef } from "@hypit/media";
-import { sealCanvas, spatialTypes } from "@hypit/spatial";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { compositionTypes, sealAudioTrack, sealVisualTrack } from "@arckhe-hypit/composition";
+import type { Composition, Track } from "@arckhe-hypit/composition";
+import type { FontArtifactRef } from "@arckhe-hypit/media";
+import { sealCanvas, spatialTypes } from "@arckhe-hypit/spatial";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -18,19 +18,19 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
-import { ProducerRegistry, Executor } from "@hypit/executor";
+} from "@arckhe-hypit/kernel";
+import { ProducerRegistry, Executor } from "@arckhe-hypit/executor";
 import {
   bindAuthorFragment,
   elaborateGraphFragment,
   mergeFragmentContributions,
-} from "@hypit/author";
-import { appendFilmAudioTrack, appendFilmVisualTrack, compileFilmComposition, createFilmAssemblyFragment, createFilmTrackSet, filmManifest, filmProducers, filmTypes, sealFilmProgram } from "@hypit/film";
-import { compileHtmlProgram, htmlProgramFragment, htmlProgramManifest, htmlProgramProducers, htmlProgramTypes } from "@hypit/html-program";
-import type { CanonicalValue, CompiledGraph, StoredValue, TypedRecord } from "@hypit/protocol";
-import { renderFineTextOccurrence, stillTextMotion } from "@hypit/text-fine";
-import type { TextStyle } from "@hypit/text-fine";
-import { admitRecord, TypeValidatorRegistry } from "@hypit/admission";
+} from "@arckhe-hypit/author";
+import { appendFilmAudioTrack, appendFilmVisualTrack, compileFilmComposition, createFilmAssemblyFragment, createFilmTrackSet, filmManifest, filmProducers, filmTypes, sealFilmProgram } from "@arckhe-hypit/film";
+import { compileHtmlProgram, htmlProgramFragment, htmlProgramManifest, htmlProgramProducers, htmlProgramTypes } from "@arckhe-hypit/html-program";
+import type { CanonicalValue, CompiledGraph, StoredValue, TypedRecord } from "@arckhe-hypit/protocol";
+import { renderFineTextOccurrence, stillTextMotion } from "@arckhe-hypit/text-fine";
+import type { TextStyle } from "@arckhe-hypit/text-fine";
+import { admitRecord, TypeValidatorRegistry } from "@arckhe-hypit/admission";
 
 const space = sealTimeline({ id: "test-space", frameCount: 120, frameRate: { numerator: 30, denominator: 1 },
 });

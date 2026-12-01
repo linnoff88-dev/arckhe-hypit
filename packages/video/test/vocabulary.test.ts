@@ -5,8 +5,8 @@ import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
 
-import type { CliIo } from "@hypit/cli";
-import { markupSurfaceFacetAbi } from "@hypit/markup";
+import type { CliIo } from "@arckhe-hypit/cli";
+import { markupSurfaceFacetAbi } from "@arckhe-hypit/markup";
 
 import { listPackages, listSurfaces, runVocabularyCli, visualSchema } from "../src/vocabulary.js";
 
@@ -28,7 +28,7 @@ function io(): { readonly io: CliIo; text: () => string } {
 test("the listing sees every activatable package from the repository root", async () => {
   const listing = await listPackages(repositoryRoot);
   assert.equal(new Set(listing.map((item) => item.name)).size, listing.length);
-  const pipeline = listing.find((item) => item.name === "@hypit/media-operations");
+  const pipeline = listing.find((item) => item.name === "@arckhe-hypit/media-operations");
   assert.ok(pipeline !== undefined, "media-operations is listed");
   assert.ok(pipeline.tags.includes("StillVideo"), `tags: ${pipeline.tags.join(", ")}`);
   assert.equal(pipeline.unreadable, undefined);
@@ -59,10 +59,10 @@ test("vocabulary discovers bundled packages from a separate project without node
     await mkdir(project, { recursive: true });
     await writeFile(join(project, "package.json"), JSON.stringify({ name: "example-project", private: true }));
     const bundled = join(distribution, "packages", "bundled");
-    await packageAt(bundled, "@hypit/bundled");
+    await packageAt(bundled, "@arckhe-hypit/bundled");
     await writeFile(join(bundled, "README.md"), "Example bundled component.\n");
     await mkdir(join(distribution, "packages", "inactive"), { recursive: true });
-    await writeFile(join(distribution, "packages", "inactive", "package.json"), JSON.stringify({ name: "@hypit/inactive" }));
+    await writeFile(join(distribution, "packages", "inactive", "package.json"), JSON.stringify({ name: "@arckhe-hypit/inactive" }));
 
     const human = io();
     await runVocabularyCli(["vocabulary"], human.io, project, distribution);
@@ -70,24 +70,24 @@ test("vocabulary discovers bundled packages from a separate project without node
     const json = io();
     await runVocabularyCli(["vocabulary", "--json"], json.io, project, distribution);
     assert.deepEqual(JSON.parse(json.text()).packages, [{
-      name: "@hypit/bundled", description: "@hypit/bundled", tags: ["Card"],
+      name: "@arckhe-hypit/bundled", description: "@arckhe-hypit/bundled", tags: ["Card"],
     }]);
 
     const named = io();
-    await runVocabularyCli(["vocabulary", "@hypit/bundled", "--tag", "Card", "--json"], named.io, project, distribution);
+    await runVocabularyCli(["vocabulary", "@arckhe-hypit/bundled", "--tag", "Card", "--json"], named.io, project, distribution);
     const surfaces = JSON.parse(named.text()).surfaces;
     assert.equal(surfaces.length, 1);
-    assert.equal(surfaces[0].package, "@hypit/bundled");
+    assert.equal(surfaces[0].package, "@arckhe-hypit/bundled");
     assert.equal(surfaces[0].tag, "Card");
     assert.equal(basename(surfaces[0].readme), "README.md");
 
     // Workspace links and project components must not duplicate the bundled listing.
-    await packageAt(join(distribution, "node_modules", "@hypit", "bundled"), "@hypit/bundled");
+    await packageAt(join(distribution, "node_modules", "@hypit", "bundled"), "@arckhe-hypit/bundled");
     await packageAt(join(project, "packages", "local"), "@studio/local");
     await packageAt(join(project, "node_modules", "@studio", "custom"), "@studio/custom", "project package");
     await packageAt(join(distribution, "packages", "custom"), "@studio/custom", "distribution fallback");
     const listing = await listPackages(project, distribution);
-    assert.deepEqual(listing.map((item) => item.name).sort(), ["@hypit/bundled", "@studio/custom", "@studio/local"]);
+    assert.deepEqual(listing.map((item) => item.name).sort(), ["@arckhe-hypit/bundled", "@studio/custom", "@studio/local"]);
     assert.equal(listing.find((item) => item.name === "@studio/custom")!.description, "project package");
     assert.ok(listing.every((item) => item.unreadable === undefined && item.tags.includes("Card")));
   } finally {
@@ -96,10 +96,10 @@ test("vocabulary discovers bundled packages from a separate project without node
 });
 
 test("a named package answers with its own Surfaces only", async () => {
-  const surfaces = await listSurfaces(repositoryRoot, ["@hypit/media-operations"], ["StillVideo"]);
+  const surfaces = await listSurfaces(repositoryRoot, ["@arckhe-hypit/media-operations"], ["StillVideo"]);
   assert.equal(surfaces.length, 1);
   const [still] = surfaces;
-  assert.equal(still!.package, "@hypit/media-operations");
+  assert.equal(still!.package, "@arckhe-hypit/media-operations");
   assert.equal(still!.tag, "StillVideo");
   const vocabulary = still!.vocabulary as { attributes: readonly { name: string }[] };
   assert.ok(vocabulary.attributes.some((attribute) => attribute.name === "duration"));
@@ -118,21 +118,21 @@ test("the visual schema prints every shape and refuses an unknown one", () => {
 
 test("the command prints human and JSON views", async () => {
   const human = io();
-  await runVocabularyCli(["vocabulary", "@hypit/media-operations", "--tag", "StillVideo"], human.io, repositoryRoot);
+  await runVocabularyCli(["vocabulary", "@arckhe-hypit/media-operations", "--tag", "StillVideo"], human.io, repositoryRoot);
   assert.match(human.text(), /<StillVideo>/);
   assert.match(human.text(), /duration/);
 
   const json = io();
   await runVocabularyCli(["vocabulary", "--json"], json.io, repositoryRoot);
   const parsed = JSON.parse(json.text()) as { packages: readonly { name: string }[] };
-  assert.ok(parsed.packages.some((item) => item.name === "@hypit/media-operations"));
+  assert.ok(parsed.packages.some((item) => item.name === "@arckhe-hypit/media-operations"));
 
   await assert.rejects(runVocabularyCli(["vocabulary", "--tag", "x"], io().io, repositoryRoot), /name the package first/);
 });
 
 test("the human view distinguishes logical Modules contributed by one physical package", async () => {
   const human = io();
-  await runVocabularyCli(["vocabulary", "@hypit/gpt-image", "--tag", "Image"], human.io, repositoryRoot);
+  await runVocabularyCli(["vocabulary", "@arckhe-hypit/gpt-image", "--tag", "Image"], human.io, repositoryRoot);
   assert.match(human.text(), /package  @hypit\/gpt-image/u);
   assert.match(human.text(), /module   @hypit\/gpt-image@1/u);
   assert.match(human.text(), /import   <import as="gpt" from="@hypit\/gpt-image@1"\/>/u);

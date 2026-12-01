@@ -9,7 +9,7 @@ import {
   canonicalStringify,
   isResourceId,
   orderedBuildId,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 test("canonical values have stable key order and preserve array order", () => {
   assert.equal(canonicalStringify({ b: 1, a: 2 }), '{"a":2,"b":1}');

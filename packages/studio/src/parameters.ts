@@ -15,13 +15,13 @@ import type {
   StudioTemporalInstantProjection,
   StudioTemporalLineage,
   StudioTimelineGesture,
-} from "@hypit/studio-companion";
-import { parseRecipe } from "@hypit/hypit/recipe";
-import { parseOpeningTag } from "@hypit/hypit/markup";
-import { maskSourceHeader, parseSourceHeader } from "@hypit/hypit/source/text";
+} from "@arckhe-hypit/studio-companion";
+import { parseRecipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { parseOpeningTag } from "@arckhe-hypit/arckhe-hypit/markup";
+import { maskSourceHeader, parseSourceHeader } from "@arckhe-hypit/arckhe-hypit/source/text";
 import { parameterControlForSchema, parameterRecordSchema } from "./parameter-values.js";
-import { sameType } from "@hypit/hypit/protocol";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { StudioCompanionRegistry } from "./studio-registry.js";
 

@@ -1,20 +1,20 @@
 import { readFileSync } from "node:fs";
-import type { RuntimeDoctorDiagnostic } from "@hypit/runtime-local/extension";
-import type { AsyncEndpoint, CredentialRef, EndpointCredential, EndpointFulfillment, EndpointInvocationContext, EndpointPollContext, EndpointPricingReader, EndpointStartContext, EndpointOutcome, ImmediateEndpointHandler, ResourceStore } from "@hypit/hypit/endpoint";
-import { credentialRef, EndpointServiceError, defineEndpoint, wakeAfter } from "@hypit/hypit/endpoint";
-import { EndpointHttpError, EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@hypit/hypit/endpoint/http";
-import { selectWireModelForRequest } from "@hypit/generation";
-import type { GenerationRequest } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CanonicalValue, CapabilityRef } from "@hypit/hypit/protocol";
-import { sealAlignedTranscriptEvidence, speechEvidenceTypes } from "@hypit/speech-evidence";
+import type { RuntimeDoctorDiagnostic } from "@arckhe-hypit/runtime-local/extension";
+import type { AsyncEndpoint, CredentialRef, EndpointCredential, EndpointFulfillment, EndpointInvocationContext, EndpointPollContext, EndpointPricingReader, EndpointStartContext, EndpointOutcome, ImmediateEndpointHandler, ResourceStore } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { credentialRef, EndpointServiceError, defineEndpoint, wakeAfter } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointHttpError, EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
+import { selectWireModelForRequest } from "@arckhe-hypit/generation";
+import type { GenerationRequest } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CanonicalValue, CapabilityRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealAlignedTranscriptEvidence, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
 import {
   assertWhisperXEvidenceWav,
   interpretWhisperXTranscript,
   verifyWhisperXAlignmentRequest,
   whisperXCapabilities,
-} from "@hypit/whisperx";
-import type { WhisperXTranscriptResponse } from "@hypit/whisperx";
+} from "@arckhe-hypit/whisperx";
+import type { WhisperXTranscriptResponse } from "@arckhe-hypit/whisperx";
 import { hypiHubRouteForCapability, hypiHubRoutes } from "./routes.js";
 import type { HypiHubModelOperation } from "./routes.js";
 import { HypiHubUploader } from "./upload.js";
@@ -27,7 +27,7 @@ function providerVersion(): string {
     const manifest = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as {
       readonly name?: unknown; readonly version?: unknown;
     };
-    if (manifest.name !== "@hypit/provider-hypihub" || typeof manifest.version !== "string" || manifest.version.length === 0) {
+    if (manifest.name !== "@arckhe-hypit/provider-hypihub" || typeof manifest.version !== "string" || manifest.version.length === 0) {
       return "unknown";
     }
     return manifest.version;
@@ -45,7 +45,7 @@ const identifiedFetch = (fetcher: typeof globalThis.fetch): typeof globalThis.fe
     return await fetcher(input, { ...init, headers });
   };
 
-export const hypiHubProviderModuleRef = { name: "@hypit/provider-hypihub", version: "1" } as const;
+export const hypiHubProviderModuleRef = { name: "@arckhe-hypit/provider-hypihub", version: "1" } as const;
 
 export type CreateHypiHubProviderOptions = {
   readonly instance?: string;
@@ -53,7 +53,7 @@ export type CreateHypiHubProviderOptions = {
   readonly baseUrl?: string;
   readonly apiKey?: CredentialRef;
   readonly defaultConcurrency?: number;
-  readonly actionLimits?: import("@hypit/hypit/endpoint").EndpointActionLimits;
+  readonly actionLimits?: import("@arckhe-hypit/arckhe-hypit/endpoint").EndpointActionLimits;
   readonly capabilityConcurrency?: Readonly<Record<string, number>>;
   readonly pollIntervalMs?: number;
   readonly requestTimeoutMs?: number;
@@ -317,7 +317,7 @@ function pricingAuth(credentials: Readonly<Record<string, EndpointCredential>>, 
   });
 }
 
-function pricingModel(request: import("@hypit/hypit/endpoint").EndpointRequest, transcriptionModel: string): string | undefined {
+function pricingModel(request: import("@arckhe-hypit/arckhe-hypit/endpoint").EndpointRequest, transcriptionModel: string): string | undefined {
   if (capabilityKey(request.capability) === capabilityKey(whisperXCapabilities.alignment)) {
     return transcriptionModel;
   }

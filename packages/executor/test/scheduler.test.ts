@@ -5,15 +5,15 @@ import {
   ProducerRegistry,
   Executor,
   EndpointRegistry,
-} from "@hypit/executor";
-import type { AsyncEndpoint } from "@hypit/endpoint";
+} from "@arckhe-hypit/executor";
+import type { AsyncEndpoint } from "@arckhe-hypit/endpoint";
 import {
   materializeBuild,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   InProcessBuildScheduler,
-} from "@hypit/runtime";
-import type { BuildStore, OperationSnapshot, OperationStore, OperationUpdate, RuntimeCommandExecutor, RuntimeExecutionContext } from "@hypit/runtime";
+} from "@arckhe-hypit/runtime";
+import type { BuildStore, OperationSnapshot, OperationStore, OperationUpdate, RuntimeCommandExecutor, RuntimeExecutionContext } from "@arckhe-hypit/runtime";
 import { capabilities, createGreetingBuild, createParallelGreetingBuild, producers as greetingProducers, types } from "../../kernel/test/greeting-fixture.js";
 import { completeChainStep, createChainDefinition } from "../../kernel/test/chain-fixture.js";
 

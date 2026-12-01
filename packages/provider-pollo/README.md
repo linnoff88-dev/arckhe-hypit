@@ -1,9 +1,9 @@
-# `@hypit/provider-pollo`
+# `@arckhe-hypit/provider-pollo`
 
 Optional Provider, not installed with Hypit. Install in the video project:
 
 ```bash
-npm install @hypit/provider-pollo
+npm install @arckhe-hypit/provider-pollo
 ```
 
 Hypit Runtime Provider for a [Pollo AI](https://docs.pollo.ai) API platform account. Each capability
@@ -13,11 +13,11 @@ generation's `url` and stores the files in the current Build.
 
 | Capability | Pollo generation path |
 | --- | --- |
-| `@hypit/minimax-h3@1#minimax-h3` | `/v1/generation/minimax/minimax-h3/video` |
-| `@hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `/v1/generation/xai/grok-imagine-video-1-5/video` |
-| `@hypit/gpt-image@1#gpt-image-2` | `/v1/generation/openai/gpt-image-2/image` |
-| `@hypit/nano-banana@1#nano-banana-2` | `/v1/generation/google/nano-banana-2/image` |
-| `@hypit/nano-banana@1#nano-banana-pro` | `/v1/generation/google/nano-banana-pro/image` |
+| `@arckhe-hypit/minimax-h3@1#minimax-h3` | `/v1/generation/minimax/minimax-h3/video` |
+| `@arckhe-hypit/grok-imagine@1#grok-imagine-video-1.5-preview` | `/v1/generation/xai/grok-imagine-video-1-5/video` |
+| `@arckhe-hypit/gpt-image@1#gpt-image-2` | `/v1/generation/openai/gpt-image-2/image` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-2` | `/v1/generation/google/nano-banana-2/image` |
+| `@arckhe-hypit/nano-banana@1#nano-banana-pro` | `/v1/generation/google/nano-banana-pro/image` |
 
 Pollo documents further models; this Provider maps only the models the Distribution already
 describes. Seedance and Seedream are not offered by Pollo.
@@ -44,15 +44,15 @@ Runtime Profile example:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "local": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "pollo.default": {
-      "use": "@hypit/provider-pollo",
+      "use": "@arckhe-hypit/provider-pollo",
       "pool": "pollo.default",
       "config": {
         "apiKey": { "store": "local", "key": "pollo.api-key" },

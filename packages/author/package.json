@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/author",
+  "name": "@arckhe-hypit/author",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -8,14 +8,14 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@hypit/kernel": "workspace:*",
-    "@hypit/facet": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/source": "workspace:*"
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/facet": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*"
   },
   "devDependencies": {
-    "@hypit/composition": "workspace:*",
-    "@hypit/narrative-temporal": "workspace:*",
-    "@hypit/spatial": "workspace:*"
+    "@arckhe-hypit/composition": "workspace:*",
+    "@arckhe-hypit/narrative-temporal": "workspace:*",
+    "@arckhe-hypit/spatial": "workspace:*"
   }
 }

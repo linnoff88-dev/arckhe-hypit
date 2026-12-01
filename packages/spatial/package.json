@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/spatial",
+  "name": "@arckhe-hypit/spatial",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -11,21 +11,21 @@
     "activation": "./src/activation.ts"
   },
   "devDependencies": {
-    "@hypit/compiler": "workspace:*",
-    "@hypit/source": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/compiler": "workspace:*",
+    "@arckhe-hypit/source": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   }
 }

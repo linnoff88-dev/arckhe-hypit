@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import type { BuildState, ProducerStep, TypeRef, TypedRecord } from "@hypit/protocol";
+import type { BuildState, ProducerStep, TypeRef, TypedRecord } from "@arckhe-hypit/protocol";
 
 import { executedTemporalBindings } from "../src/temporal-graph.js";
-import { commonTemporalStudioRelations } from "@hypit/temporal/studio";
+import { commonTemporalStudioRelations } from "@arckhe-hypit/temporal/studio";
 import { narrativeStudioTemporalRelations } from "../../narrative-temporal/src/studio.js";
 
 const module = (name: string) => ({ name, version: "1" });
@@ -25,36 +25,36 @@ const relationFor = (relations: typeof commonTemporalStudioRelations) =>
 
 test("Studio reads Instant lineage and author authority from executed graph edges", () => {
   const program = [
-    record("timeline", "@hypit/timeline", "Timeline", { id: "speech", frameRate: { numerator: 30, denominator: 1 }, frameCount: 100 }),
-    record("projection", "@hypit/narrative-temporal", "NarrativeProjection", { id: "story-on-speech", narrativeId: "story", timelineId: "speech", segments: [], tokens: [], boundaries: [] }),
-    record("moment", "@hypit/narrative", "NarrativeMoment", { narrativeId: "story", id: "cue", anchorId: "cue-anchor" }),
-    record("point-spec", "@hypit/narrative-temporal", "NarrativeInstantSpec", {
+    record("timeline", "@arckhe-hypit/timeline", "Timeline", { id: "speech", frameRate: { numerator: 30, denominator: 1 }, frameCount: 100 }),
+    record("projection", "@arckhe-hypit/narrative-temporal", "NarrativeProjection", { id: "story-on-speech", narrativeId: "story", timelineId: "speech", segments: [], tokens: [], boundaries: [] }),
+    record("moment", "@arckhe-hypit/narrative", "NarrativeMoment", { narrativeId: "story", id: "cue", anchorId: "cue-anchor" }),
+    record("point-spec", "@arckhe-hypit/narrative-temporal", "NarrativeInstantSpec", {
       id: "deck.card::cue", subjectId: "card", boundary: "cue",
     }),
-    record("card-spec", "@hypit/depth-stack", "DepthStackCardSpec", { id: "card" }),
+    record("card-spec", "@arckhe-hypit/depth-stack", "DepthStackCardSpec", { id: "card" }),
   ];
   const executed = [
-    record("point", "@hypit/temporal", "TemporalInstant", {
+    record("point", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "deck.card::cue", subjectId: "card", timelineId: "speech", frame: 42,
     }),
-    record("cards", "@hypit/depth-stack", "DepthStackCardSet", { cards: [{ id: "card", activationFrame: 42 }] }),
-    record("track", "@hypit/composition", "VisualTrack", { presents: [] }),
-    record("unused-point", "@hypit/temporal", "TemporalInstant", {
+    record("cards", "@arckhe-hypit/depth-stack", "DepthStackCardSet", { cards: [{ id: "card", activationFrame: 42 }] }),
+    record("track", "@arckhe-hypit/composition", "VisualTrack", { presents: [] }),
+    record("unused-point", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "unused::cue", subjectId: "unused", timelineId: "speech", frame: 7,
     }),
   ];
   const steps = [
-    step("project", "@hypit/narrative-temporal", "project-moment-instant", { projection: "projection", moment: "moment", spec: "point-spec" }, { instant: "point" }),
-    step("append", "@hypit/depth-stack", "append-depth-stack-card", { set: "empty", spec: "card-spec", activation: "point" }, { set: "cards" }),
-    step("render", "@hypit/depth-stack", "render-depth-stack", { program: "cards" }, { track: "track" }),
+    step("project", "@arckhe-hypit/narrative-temporal", "project-moment-instant", { projection: "projection", moment: "moment", spec: "point-spec" }, { instant: "point" }),
+    step("append", "@arckhe-hypit/depth-stack", "append-depth-stack-card", { set: "empty", spec: "card-spec", activation: "point" }, { set: "cards" }),
+    step("render", "@arckhe-hypit/depth-stack", "render-depth-stack", { program: "cards" }, { track: "track" }),
   ];
   const state = {
     format: "hypit.build@1",
     program: { closure: { modules: [] }, records: program },
     targets: [{ output: "visual" }],
     plan: {
-      format: "hypit.plan@1", steps, goals: [{ record: "track", type: type("@hypit/composition", "VisualTrack") }],
-      outputBindings: [{ output: "visual", record: "track", type: type("@hypit/composition", "VisualTrack") }],
+      format: "hypit.plan@1", steps, goals: [{ record: "track", type: type("@arckhe-hypit/composition", "VisualTrack") }],
+      outputBindings: [{ output: "visual", record: "track", type: type("@arckhe-hypit/composition", "VisualTrack") }],
     },
     status: "complete", records: executed, steps: steps.map(({ id }) => ({ id, status: "complete" as const })),
     needs: [], outstanding: [], diagnostics: [],
@@ -63,12 +63,12 @@ test("Studio reads Instant lineage and author authority from executed graph edge
   const opaque = executedTemporalBindings(state, "visual");
   assert.deepEqual(opaque[0]?.projection, {
     kind: "instant", expression: "42f", reference: "absolute", frame: 42,
-    source: { timelineId: "speech", type: type("@hypit/temporal", "TemporalInstant"), kind: "resolved", id: "deck.card::cue" },
+    source: { timelineId: "speech", type: type("@arckhe-hypit/temporal", "TemporalInstant"), kind: "resolved", id: "deck.card::cue" },
     authority: { kind: "fixed" },
   });
   const bindings = executedTemporalBindings(state, "visual", (sourceType, value) => {
     const held = value as { readonly id?: unknown };
-    return sourceType.module.name === "@hypit/narrative" && typeof held.id === "string"
+    return sourceType.module.name === "@arckhe-hypit/narrative" && typeof held.id === "string"
       ? { companion: "narrative", id: "story-on-speech", kind: sourceType.name === "NarrativeMoment" ? "moment" : "source", itemId: held.id }
       : undefined;
   }, relationFor(narrativeStudioTemporalRelations));
@@ -79,19 +79,19 @@ test("Studio reads Instant lineage and author authority from executed graph edge
     id: "deck.card::cue",
     projection: {
       kind: "instant", expression: "moment.cue", reference: "moment.cue", frame: 42,
-      source: { timelineId: "speech", type: type("@hypit/narrative", "NarrativeMoment"), kind: "moment", id: "cue",
+      source: { timelineId: "speech", type: type("@arckhe-hypit/narrative", "NarrativeMoment"), kind: "moment", id: "cue",
         domain: { companion: "narrative", id: "story-on-speech" } },
-      authority: { kind: "domain", source: { timelineId: "speech", type: type("@hypit/narrative", "NarrativeMoment"), kind: "moment", id: "cue",
+      authority: { kind: "domain", source: { timelineId: "speech", type: type("@arckhe-hypit/narrative", "NarrativeMoment"), kind: "moment", id: "cue",
         domain: { companion: "narrative", id: "story-on-speech" } }, boundary: "cue" },
     },
     consumers: [{
       step: "append",
-      producer: producer("@hypit/depth-stack", "append-depth-stack-card"),
+      producer: producer("@arckhe-hypit/depth-stack", "append-depth-stack-card"),
       input: "activation",
       role: "domain",
       inputs: [
-        { name: "activation", record: "point", type: type("@hypit/temporal", "TemporalInstant"), value: executed[0]!.value.kind === "inline" ? executed[0]!.value.value : undefined },
-        { name: "spec", record: "card-spec", type: type("@hypit/depth-stack", "DepthStackCardSpec"), value: { id: "card" } },
+        { name: "activation", record: "point", type: type("@arckhe-hypit/temporal", "TemporalInstant"), value: executed[0]!.value.kind === "inline" ? executed[0]!.value.value : undefined },
+        { name: "spec", record: "card-spec", type: type("@arckhe-hypit/depth-stack", "DepthStackCardSpec"), value: { id: "card" } },
       ],
     }],
   });
@@ -99,27 +99,27 @@ test("Studio reads Instant lineage and author authority from executed graph edge
 
 test("Studio reads author parameter authority declared by the Temporal Spec", () => {
   const program = [
-    record("timeline", "@hypit/timeline", "Timeline", {
+    record("timeline", "@arckhe-hypit/timeline", "Timeline", {
       id: "main", frameRate: { numerator: 30, denominator: 1 }, frameCount: 100,
     }),
-    record("point-spec", "@hypit/temporal", "TemporalInstantSpec", {
+    record("point-spec", "@arckhe-hypit/temporal", "TemporalInstantSpec", {
       id: "card.activation", subjectId: "card",
       projection: { ref: "absolute", at: { unit: "frames", value: 42 } },
       author: { binding: "at", relation: "direct" },
     }),
-    record("card-spec", "@hypit/depth-stack", "DepthStackCardSpec", { id: "card" }),
+    record("card-spec", "@arckhe-hypit/depth-stack", "DepthStackCardSpec", { id: "card" }),
   ];
   const executed = [
-    record("point", "@hypit/temporal", "TemporalInstant", {
+    record("point", "@arckhe-hypit/temporal", "TemporalInstant", {
       id: "card.activation", subjectId: "card", timelineId: "main", frame: 42,
     }),
-    record("cards", "@hypit/depth-stack", "DepthStackCardSet", { cards: [{ id: "card", activationFrame: 42 }] }),
-    record("track", "@hypit/composition", "VisualTrack", { presents: [] }),
+    record("cards", "@arckhe-hypit/depth-stack", "DepthStackCardSet", { cards: [{ id: "card", activationFrame: 42 }] }),
+    record("track", "@arckhe-hypit/composition", "VisualTrack", { presents: [] }),
   ];
   const steps = [
-    step("project", "@hypit/temporal", "project-program-instant", { timeline: "timeline", spec: "point-spec" }, { instant: "point" }),
-    step("append", "@hypit/depth-stack", "append-depth-stack-card", { set: "empty", spec: "card-spec", activation: "point" }, { set: "cards" }),
-    step("render", "@hypit/depth-stack", "render-depth-stack", { program: "cards" }, { track: "track" }),
+    step("project", "@arckhe-hypit/temporal", "project-program-instant", { timeline: "timeline", spec: "point-spec" }, { instant: "point" }),
+    step("append", "@arckhe-hypit/depth-stack", "append-depth-stack-card", { set: "empty", spec: "card-spec", activation: "point" }, { set: "cards" }),
+    step("render", "@arckhe-hypit/depth-stack", "render-depth-stack", { program: "cards" }, { track: "track" }),
   ];
   const state = {
     format: "hypit.build@1",
@@ -127,8 +127,8 @@ test("Studio reads author parameter authority declared by the Temporal Spec", ()
     targets: [{ output: "visual" }],
     plan: {
       format: "hypit.plan@1", steps,
-      goals: [{ record: "track", type: type("@hypit/composition", "VisualTrack") }],
-      outputBindings: [{ output: "visual", record: "track", type: type("@hypit/composition", "VisualTrack") }],
+      goals: [{ record: "track", type: type("@arckhe-hypit/composition", "VisualTrack") }],
+      outputBindings: [{ output: "visual", record: "track", type: type("@arckhe-hypit/composition", "VisualTrack") }],
     },
     status: "complete", records: executed, steps: steps.map(({ id }) => ({ id, status: "complete" as const })),
     needs: [], outstanding: [], diagnostics: [],
@@ -143,7 +143,7 @@ test("Studio reads author parameter authority declared by the Temporal Spec", ()
     frame: 42,
     source: {
       timelineId: "main",
-      type: type("@hypit/timeline", "Timeline"),
+      type: type("@arckhe-hypit/timeline", "Timeline"),
       kind: "timeline",
       id: "main",
     },

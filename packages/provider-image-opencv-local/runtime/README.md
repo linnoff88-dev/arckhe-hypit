@@ -1,6 +1,6 @@
 # Local OpenCV Provider runtime
 
-This is the locked Python material owned and shipped by `@hypit/provider-image-opencv-local`. It is
+This is the locked Python material owned and shipped by `@arckhe-hypit/provider-image-opencv-local`. It is
 not a second npm package, author Surface, queue, service daemon or part of Core.
 
 For an ordinary installed Distribution, select the Provider and let `hypit runtime up` create and
@@ -18,7 +18,7 @@ Then configure the Provider with the environment's interpreter:
 
 ```json
 {
-  "use": "@hypit/provider-image-opencv-local",
+  "use": "@arckhe-hypit/provider-image-opencv-local",
   "instance": "image.opencv.local",
   "config": {
     "pythonExecutable": "./packages/provider-image-opencv-local/runtime/.venv/bin/python",

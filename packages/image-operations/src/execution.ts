@@ -1,5 +1,5 @@
-import { canonicalize, isResourceId } from "@hypit/hypit/protocol";
-import { assertCanvas, assertSpatialFrame } from "@hypit/spatial";
+import { canonicalize, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertCanvas, assertSpatialFrame } from "@arckhe-hypit/spatial";
 
 import type {
   ImageComposeExecutionLayer, ImageComposeRequest, ImageEncodeOperation,

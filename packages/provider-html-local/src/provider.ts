@@ -1,14 +1,14 @@
-import { defineEndpoint } from "@hypit/hypit/endpoint";
-import { mediaTypes } from "@hypit/media";
-import { htmlProgramCapabilities, htmlProgramTypes, verifyHtmlFrameRequest, verifyHtmlRasterRequest } from "@hypit/html-program";
-import { canonicalize } from "@hypit/hypit/protocol";
+import { defineEndpoint } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { htmlProgramCapabilities, htmlProgramTypes, verifyHtmlFrameRequest, verifyHtmlRasterRequest } from "@arckhe-hypit/html-program";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 import { rasterizeHtmlProgram, rasterizeHtmlFrames, resolveExecutionOptions } from "./render.js";
 import { renderWorkerLimit } from "./concurrency.js";
 import type { HtmlExecutionOptions } from "./options.js";
 import { renderProgressReporter } from "./progress.js";
 
 export type * from "./options.js";
-export const localHtmlProviderModuleRef = { name: "@hypit/provider-html-local", version: "1" } as const;
+export const localHtmlProviderModuleRef = { name: "@arckhe-hypit/provider-html-local", version: "1" } as const;
 export type CreateLocalHtmlProviderOptions = HtmlExecutionOptions & {
   readonly instance?: string;
   readonly pool?: string;
@@ -40,7 +40,7 @@ export function createLocalHtmlProvider(config: CreateLocalHtmlProviderOptions) 
       returns: mediaTypes.timelineVisual,
       ...(config.browserCapacity === undefined ? {} : {
         resources: [{ id: browsers, limit: config.browserCapacity }],
-        unitsForRequest: (request: import("@hypit/hypit/endpoint").EndpointRequest) => {
+        unitsForRequest: (request: import("@arckhe-hypit/arckhe-hypit/endpoint").EndpointRequest) => {
           verifyHtmlRasterRequest(request.constraints);
           const { program, range } = request.constraints;
           return { [browsers]: renderWorkerLimit(reserved,
@@ -72,7 +72,7 @@ export function createLocalHtmlProvider(config: CreateLocalHtmlProviderOptions) 
       returns: htmlProgramTypes.frameImages,
       ...(config.browserCapacity === undefined ? {} : {
         resources: [{ id: browsers, limit: config.browserCapacity }],
-        unitsForRequest: (request: import("@hypit/hypit/endpoint").EndpointRequest) => {
+        unitsForRequest: (request: import("@arckhe-hypit/arckhe-hypit/endpoint").EndpointRequest) => {
           verifyHtmlFrameRequest(request.constraints);
           const document = request.constraints.program;
           return { [browsers]: renderWorkerLimit(reserved, request.constraints.frames.length,

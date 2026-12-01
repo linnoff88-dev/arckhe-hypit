@@ -1,8 +1,8 @@
-import type { Composition } from "@hypit/composition";
-import type { Timeline } from "@hypit/timeline";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import { canonicalize } from "@hypit/hypit/protocol";
+import type { Composition } from "@arckhe-hypit/composition";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
 import { compileHtmlDocument, assertHtmlDocument } from "./document.js";
 import { htmlDocumentProducers, htmlDocumentTypes } from "./manifest.js";
 

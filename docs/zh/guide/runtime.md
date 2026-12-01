@@ -28,7 +28,7 @@ hypit paths
 hypit runtime init
 ```
 
-`runtime init` 写入可编辑的起始 `hypit.runtime.json`，通过项目的 `.hypit/runtime`
+`runtime init` 写入可编辑的起始 `hypit.runtime.json`，通过项目的 `.arckhe-hypit/runtime`
 文件选择它。已有 Profile 会保留；此操作不安装、不登录、不执行。
 起始配置提供 HypiHub 托管生成和 WhisperX，以及本地媒体处理、渲染。先按作品需要选择服务，
 再准备它们。本地推理、项目 Provider 可以走同一条路径，也可以与 HypiHub 混合使用。
@@ -43,16 +43,16 @@ hypit runtime init
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {},
   "endpoints": {
-    "media.local": { "use": "@hypit/media-local" }
+    "media.local": { "use": "@arckhe-hypit/media-local" }
   },
   "bindings": {}
 }
 ```
 
-`dataRoot` 放活跃执行数据和工作文件，与 `.hypit/runtime` 选择文件分开。
+`dataRoot` 放活跃执行数据和工作文件，与 `.arckhe-hypit/runtime` 选择文件分开。
 `endpoints` 选择已安装的 Provider 及其配置。凭据通过选定 Store 中的引用获取，
 密钥值不写进 Profile 或 Source。
 
@@ -61,7 +61,7 @@ hypit runtime init
 
 ```json
 "bindings": {
-  "@hypit/whisperx@1#whisperx-alignment": "whisperx.local"
+  "@arckhe-hypit/whisperx@1#whisperx-alignment": "whisperx.local"
 }
 ```
 
@@ -133,7 +133,7 @@ Provider 可以分别声明任务容量和 submit、poll、collect 的短调用�
 
 ## 产物留在项目里
 
-Result 位于运行 Hypit 的机器上、项目自己的 `.hypit/results`。本地电脑、SSH Linux 主机和
+Result 位于运行 Hypit 的机器上、项目自己的 `.arckhe-hypit/results`。本地电脑、SSH Linux 主机和
 官方 WebUI 后端遵循同一规则：整套 Runtime 部署到那个宿主，不把队列、工作文件和 Result
 存储拆到不同服务。需要长期归档或迁移时，在 Build 完成后显式处理这些文件。
 
@@ -143,5 +143,5 @@ Result 在公开 Output 完成时发布它们，最后保留终态。新 Output 
 
 `builds`、`history`、`inspect`、`get` 读取项目 Result，不依赖原 Runtime。
 精确存储和执行接口见
-[Result 包](https://github.com/hypit-ai/hypit/blob/main/packages/result/README.md) 与
-[本地 Runtime 包](https://github.com/hypit-ai/hypit/blob/main/packages/runtime-local/README.md)。
+[Result 包](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/result/README.md) 与
+[本地 Runtime 包](https://github.com/hypit-ai/arckhe-hypit/blob/main/packages/runtime-local/README.md)。

@@ -10,7 +10,7 @@ immutable typed Records that consuming components validate and interpret.
 ## Basic syntax
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 
 <sheet version="1" id="studio">
   film.vertical {
@@ -25,7 +25,7 @@ immutable typed Records that consuming components validate and interpret.
 </sheet>
 ```
 
-- The processing instruction `<?svml using="@hypit/recipe@1"?>` selects the SVS parser.
+- The processing instruction `<?svml using="@arckhe-hypit/recipe@1"?>` selects the SVS parser.
 - The `<sheet>` element wraps all declarations. The `id` attribute becomes the top-level namespace.
 - Each block is `namespace.name { ... }` with `;`-terminated key-value properties.
 - Comments use `/* ... */`.
@@ -313,8 +313,8 @@ Distribution supplies the Fontsource adapter; install the selected upstream font
 video project's `package.json`. The ordinary lockfile fixes their actual versions:
 
 ```svml
-<import as="fonts" from="@hypit/fontsource@1"/>
-<import as="media" from="@hypit/media@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 
 <fonts:Face id="caption-latin" package="@fontsource-variable/inter" weight="600" style="normal"/>
 <fonts:Face id="caption-han" package="@fontsource-variable/noto-sans-sc" weight="600" style="normal"/>
@@ -349,7 +349,7 @@ For a symbol with both text and Emoji presentation, write the authored Unicode E
 Brand and custom fonts remain explicit author assets rather than additions to a central catalog:
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
 <media:Font id="brand" src="./assets/Brand-Semibold.woff2"
   weight="600" style="normal"/>
 ```
@@ -359,7 +359,7 @@ Brand and custom fonts remain explicit author assets rather than additions to a 
 A complete `recipes.svs` file for a four-take talking-head project:
 
 ```svs
-<?svml using="@hypit/recipe@1"?>
+<?svml using="@arckhe-hypit/recipe@1"?>
 
 <sheet version="1" id="studio">
 

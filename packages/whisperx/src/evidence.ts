@@ -1,5 +1,5 @@
-import { assertSpeechEvidenceAudioIdentity } from "@hypit/speech-evidence";
-import type { SpeechEvidenceAudio } from "@hypit/speech-evidence";
+import { assertSpeechEvidenceAudioIdentity } from "@arckhe-hypit/speech-evidence";
+import type { SpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
 import type { WhisperXAlignmentRequest, WhisperXLanguage } from "./types.js";
 import { parseWhisperXLanguage } from "./types.js";
 

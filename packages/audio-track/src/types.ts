@@ -1,8 +1,8 @@
-import type { AudioSourceTimeMap, AudioSourceTimeRational, FrameSpan } from "@hypit/composition";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import type { AudioSourceTimeMap, AudioSourceTimeRational, FrameSpan } from "@arckhe-hypit/composition";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   TemporalDuration,
-} from "@hypit/temporal";
+} from "@arckhe-hypit/temporal";
 
 export type AudioSourceTimePoint = {
   readonly edge: "start" | "end";

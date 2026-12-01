@@ -2,13 +2,13 @@ import { createReadStream } from "node:fs";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import type { EndpointInvocationContext } from "@hypit/hypit/endpoint";
-import { sealTimelineVisual } from "@hypit/media";
-import type { MediaFrameRange, TimelineVisual } from "@hypit/media";
+import type { EndpointInvocationContext } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { sealTimelineVisual } from "@arckhe-hypit/media";
+import type { MediaFrameRange, TimelineVisual } from "@arckhe-hypit/media";
 import { verifyCompositableSurfaceFile } from "./surface-validation.js";
-import { htmlFrameSelectionPrelude, verifyHtmlRasterRequest, verifyHtmlFrameRequest } from "@hypit/html-program";
-import type { HtmlRasterRequest, HtmlFrameRequest, HtmlFrameImages } from "@hypit/html-program";
-import { isStreamingResourceStore } from "@hypit/hypit/endpoint";
+import { htmlFrameSelectionPrelude, verifyHtmlRasterRequest, verifyHtmlFrameRequest } from "@arckhe-hypit/html-program";
+import type { HtmlRasterRequest, HtmlFrameRequest, HtmlFrameImages } from "@arckhe-hypit/html-program";
+import { isStreamingResourceStore } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import type { HtmlExecutionOptions } from "./options.js";
 import { assert, positiveInteger } from "./process.js";
 import { runCaptureProcess } from "./capture-process.js";
@@ -32,7 +32,7 @@ export type HtmlRasterProgress =
 export type HtmlRasterOptions = HtmlExecutionOptions & {
   readonly resources: EndpointInvocationContext["resources"];
   readonly signal?: AbortSignal;
-  readonly onDiagnostic?: (diagnostic: import("@hypit/hypit/endpoint").ExecutionDiagnostic) => Promise<void>;
+  readonly onDiagnostic?: (diagnostic: import("@arckhe-hypit/arckhe-hypit/endpoint").ExecutionDiagnostic) => Promise<void>;
   readonly onProgress?: (event: HtmlRasterProgress) => void;
 };
 

@@ -1,7 +1,7 @@
-# `@hypit/text`
+# `@arckhe-hypit/text`
 
-External components use `@hypit/hypit/text` for graph Text types, template helpers and Producer references,
-with `@hypit/hypit` as a development dependency. Source imports retain `@hypit/text@1`.
+External components use `@arckhe-hypit/arckhe-hypit/text` for graph Text types, template helpers and Producer references,
+with `@arckhe-hypit/hypit` as a development dependency. Source imports retain `@arckhe-hypit/text@1`.
 
 Domain-neutral text values and deterministic text programs.
 
@@ -14,7 +14,7 @@ Its optional Markup vocabulary exposes literal and assembled values without
 hiding the graph:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
 <import as="ugc" source="./ugc-template.svs"/>
 
 <text:Value id="extra">Keep the product readable.</text:Value>
@@ -36,8 +36,8 @@ template actually declares into its bindings. Template defaults, Recipe values a
 such as model or resolution are ignored by the text program. No prompt-specific package code is
 needed.
 
-`@hypit/markup` is the XML-like authoring Frontend and
-`@hypit/text-fine` renders text into video. They are deliberately
+`@arckhe-hypit/markup` is the XML-like authoring Frontend and
+`@arckhe-hypit/text-fine` renders text into video. They are deliberately
 separate packages.
 
 ## Graph consumers
@@ -45,7 +45,7 @@ separate packages.
 `Text` is a small domain-neutral graph value, not a prompt-only type. Current consumers include:
 
 - exact model prompt ports;
-- `@hypit/text-fine` Point, Flow and Path occurrence content;
+- `@arckhe-hypit/text-fine` Point, Flow and Path occurrence content;
 - Ranking Column/TopThree labels;
 - Comment Sticker comment, author, header and metadata copy;
 - Deck Card labels.

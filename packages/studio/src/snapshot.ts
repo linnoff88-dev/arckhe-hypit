@@ -7,12 +7,12 @@ import { composeParameterDeclarations } from "./parameters.js";
  */
 import { relative } from "node:path";
 
-import type { MarkupSurfaceRegistryLike } from "@hypit/hypit/markup";
-import { compositionTypes } from "@hypit/composition";
-import { timelineFrameCount } from "@hypit/timeline";
-import { temporalTypes } from "@hypit/temporal";
-import type { TemporalInstant } from "@hypit/temporal";
-import { sameModule, sameType } from "@hypit/hypit/protocol";
+import type { MarkupSurfaceRegistryLike } from "@arckhe-hypit/arckhe-hypit/markup";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { timelineFrameCount } from "@arckhe-hypit/timeline";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalInstant } from "@arckhe-hypit/temporal";
+import { sameModule, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type {
   CandidateProvenance,

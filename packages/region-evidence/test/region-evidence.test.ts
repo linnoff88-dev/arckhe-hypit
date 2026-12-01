@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { sealTimeline } from "@hypit/timeline";
+import { sealTimeline } from "@arckhe-hypit/timeline";
 
 import { resolveRegionEvidence } from "../src/index.js";
 

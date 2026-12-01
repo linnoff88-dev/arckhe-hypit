@@ -1,4 +1,4 @@
-import { createRunFrontendFacet } from "@hypit/run";
+import { createRunFrontendFacet } from "@arckhe-hypit/run";
 
 import { runMarkupFrontend } from "./index.js";
 

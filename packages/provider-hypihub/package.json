@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/provider-hypihub",
+  "name": "@arckhe-hypit/provider-hypihub",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,31 +15,31 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/runtime-local": "workspace:^0.1.1",
-    "@hypit/whisperx": "workspace:^0.2.0"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/runtime-local": "workspace:^0.1.1",
+    "@arckhe-hypit/whisperx": "workspace:^0.2.0"
   },
   "devDependencies": {
-    "@hypit/endpoint": "workspace:*",
-    "@hypit/generation": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/runtime": "workspace:*",
-    "@hypit/runtime-local": "workspace:*",
-    "@hypit/speech-evidence": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/whisperx": "workspace:*",
-    "@hypit/executor": "workspace:*",
-    "@hypit/elevenlabs-speech": "workspace:*",
-    "@hypit/fishaudio-speech": "workspace:*",
-    "@hypit/mimo-speech": "workspace:*",
-    "@hypit/seedance": "workspace:*",
-    "@hypit/volcengine-matting": "workspace:*",
-    "@hypit/gpt-image": "workspace:*",
+    "@arckhe-hypit/endpoint": "workspace:*",
+    "@arckhe-hypit/generation": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/runtime": "workspace:*",
+    "@arckhe-hypit/runtime-local": "workspace:*",
+    "@arckhe-hypit/speech-evidence": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/whisperx": "workspace:*",
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/elevenlabs-speech": "workspace:*",
+    "@arckhe-hypit/fishaudio-speech": "workspace:*",
+    "@arckhe-hypit/mimo-speech": "workspace:*",
+    "@arckhe-hypit/seedance": "workspace:*",
+    "@arckhe-hypit/volcengine-matting": "workspace:*",
+    "@arckhe-hypit/gpt-image": "workspace:*",
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@hypit/generation": "workspace:^0.1.0",
-    "@hypit/speech-evidence": "workspace:^0.1.0"
+    "@arckhe-hypit/generation": "workspace:^0.1.0",
+    "@arckhe-hypit/speech-evidence": "workspace:^0.1.0"
   }
 }

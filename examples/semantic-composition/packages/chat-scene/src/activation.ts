@@ -1,23 +1,23 @@
-import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import type { ModuleManifest, TypeRef } from "@hypit/hypit/protocol";
-import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import { compositionTypes } from "@hypit/composition";
-import { mediaTypes } from "@hypit/media";
-import type { FontStackRef } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
-import { assertTemporalInstantFor, temporalTypes } from "@hypit/temporal";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import type { ModuleManifest, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import { assertTemporalInstantFor, temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 import { resolveTemporalInstantReference, resolveTemporalWindowReference, resolveTemporalContext,
   temporalContextAttributeVocabulary, temporalInstantAttributeNames, temporalInstantAttributeVocabulary,
-  temporalWindowAttributeNames, temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
+  temporalWindowAttributeNames, temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 import { renderChat } from "./render.js";
 import type { ChatOptions, Message } from "./render.js";
 
@@ -112,5 +112,5 @@ export const hypitPackage = { format: "hypit.package@1" as const, modules: [{ ma
   facets: [createProducerPackageFacet(component), createAdmissionPackageFacet(component),
     createMarkupSurfaceFacet({ module, declaration, handler: decodeSurface })] };
 export default hypitPackage;
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";

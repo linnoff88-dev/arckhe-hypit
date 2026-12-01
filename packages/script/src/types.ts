@@ -1,9 +1,9 @@
-import type { CanonicalValue, SourceRange, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { CaptionWordAttribute } from "@hypit/caption";
-import type { Narrative, NarrativeMoment, NarrativeSegment, NarrativeSelection, NarrativeToken, NarrativeTurn } from "@hypit/narrative";
+import type { CanonicalValue, SourceRange, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CaptionWordAttribute } from "@arckhe-hypit/caption";
+import type { Narrative, NarrativeMoment, NarrativeSegment, NarrativeSelection, NarrativeToken, NarrativeTurn } from "@arckhe-hypit/narrative";
 
-export type { CaptionWordAttribute } from "@hypit/caption";
-export type { Narrative, SemanticAnchor } from "@hypit/narrative";
+export type { CaptionWordAttribute } from "@arckhe-hypit/caption";
+export type { Narrative, SemanticAnchor } from "@arckhe-hypit/narrative";
 
 export type Affinity = "left" | "right";
 

@@ -1,4 +1,4 @@
-# `@hypit/protocol`
+# `@arckhe-hypit/protocol`
 
 Data contracts shared across package boundaries.
 

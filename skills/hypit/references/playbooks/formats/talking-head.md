@@ -35,7 +35,7 @@ clip independently because this work wants edited speech rather than an unbroken
 ## Use the tested Speaker Kit when its shape fits
 
 For a single presenter returning to one useful camera image through natural edited cuts, `speaker-v1`
-from `@hypit/seedance-kits` is a tested fit. It combines that character-and-scene image, one voice
+from `@arckhe-hypit/seedance-kits` is a tested fit. It combines that character-and-scene image, one voice
 reference, Script dialogue, a Recipe for recurring direction, and optional action Text for the passage.
 The installed Kit package owns its exact assembly, reference order and Recipe choices.
 [Generated video direction](../craft/video-direction.md) explains what the image, voice, dialogue and

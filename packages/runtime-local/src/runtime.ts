@@ -4,18 +4,18 @@ import { isAbsolute, relative, resolve, sep } from "node:path";
 import {
   producerPackagesFromFacets,
   registerProducerFacets,
-} from "@hypit/hypit/producer";
+} from "@arckhe-hypit/arckhe-hypit/producer";
 import {
   ProducerRegistry,
   Executor,
   EndpointRegistry,
-} from "@hypit/hypit/executor";
+} from "@arckhe-hypit/arckhe-hypit/executor";
 import {
   isStreamingResourceStore,
-} from "@hypit/hypit/runtime";
-import { assertOrderedBuildId } from "@hypit/hypit/protocol";
-import type { BlobRef, BuildDefinition } from "@hypit/hypit/protocol";
-import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@hypit/hypit/admission";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
+import { assertOrderedBuildId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, BuildDefinition } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@arckhe-hypit/arckhe-hypit/admission";
 
 import { createLocalRuntimeControl } from "./control.js";
 import { createLocalCredentialControl } from "./credentials.js";

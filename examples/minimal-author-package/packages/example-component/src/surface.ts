@@ -1,10 +1,10 @@
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceComponentDraft, SurfaceRecordDraft, SurfaceResolvedReference } from "@hypit/hypit/markup";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceComponentDraft, SurfaceRecordDraft, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
 import { exampleBoxFragment, exampleImageFragment, exampleTextFragment } from "./fragment.js";
 import { exampleMarkupSurfaces, exampleTypes } from "./manifest.js";
-import { mediaTypes } from "@hypit/media";
-import { recipeType } from "@hypit/hypit/recipe";
-import { blobTypes } from "@hypit/hypit/blob";
-import { spatialTypes } from "@hypit/spatial";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 function text(element: StructuredElement, name: string): string {
   const value = element.attributes[name];

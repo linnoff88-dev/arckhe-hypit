@@ -1,17 +1,17 @@
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { blobTypes } from "@hypit/hypit/blob";
-import { mediaTypes } from "@hypit/media";
-import type { FontStackRef } from "@hypit/media";
-import { visualTrackTypes } from "@hypit/visual-track";
-import type { TypeRef } from "@hypit/hypit/protocol";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { resolveTemporalInstantReference, temporalInstantAttributeNames } from "@hypit/temporal/markup";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { sealText, textTypes } from "@hypit/hypit/text";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { AuthorValueRef } from "@hypit/hypit/author";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceComponentDraft, SurfaceRecordDraft, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/hypit/markup";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import { visualTrackTypes } from "@arckhe-hypit/visual-track";
+import type { TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { resolveTemporalInstantReference, temporalInstantAttributeNames } from "@arckhe-hypit/temporal/markup";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { sealText, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { AuthorValueRef } from "@arckhe-hypit/arckhe-hypit/author";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceComponentDraft, SurfaceRecordDraft, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import {
   decodeDepthStackCardSpec,

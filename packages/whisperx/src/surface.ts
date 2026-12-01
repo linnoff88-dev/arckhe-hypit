@@ -1,9 +1,9 @@
-import { assertExactAttributes as exactAttributes, textAttribute as stringAttribute, type StructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference, type SurfaceRecordDraft, type MarkupAttributeValue } from "@hypit/hypit/markup";
-import { sameType } from "@hypit/hypit/protocol";
-import { narrativeTypes } from "@hypit/narrative";
-import type { NarrativeSegmentRef } from "@hypit/narrative";
-import { mediaTypes } from "@hypit/media";
-import { temporalTypes } from "@hypit/temporal";
+import { assertExactAttributes as exactAttributes, textAttribute as stringAttribute, type StructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference, type SurfaceRecordDraft, type MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { narrativeTypes } from "@arckhe-hypit/narrative";
+import type { NarrativeSegmentRef } from "@arckhe-hypit/narrative";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { whisperXAlignmentFragment, whisperXBoundaryAlignmentFragment } from "./fragment.js";
 import { whisperXTypes } from "./manifest.js";

@@ -1,17 +1,17 @@
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
-import { temporalContextAttributeVocabulary } from "@hypit/temporal/markup";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
+import { temporalContextAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 import { readFile } from "node:fs/promises";
 
-import { blobDependency } from "@hypit/hypit/blob";
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { mediaDependency, mediaTypes } from "@hypit/media";
+import { blobDependency } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
 
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { spatialDependency, spatialFrameSchema, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { temporalDependency, temporalInstantSchema, temporalTypes, temporalWindowSchema } from "@hypit/temporal";
-import { temporalInstantAttributeVocabulary } from "@hypit/temporal/markup";
-import { textDependency, textTypes } from "@hypit/hypit/text";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialDependency, spatialFrameSchema, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { temporalDependency, temporalInstantSchema, temporalTypes, temporalWindowSchema } from "@arckhe-hypit/temporal";
+import { temporalInstantAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
 const previewImage = (file: string, mediaType = "image/png") => ({
   mediaType,
@@ -19,7 +19,7 @@ const previewImage = (file: string, mediaType = "image/png") => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const rankingModuleRef = { name: "@hypit/ranking", version: "1" } as const;
+export const rankingModuleRef = { name: "@arckhe-hypit/ranking", version: "1" } as const;
 export const rankingTypes = {
   header: { module: rankingModuleRef, name: "RankingHeader" },
   itemSpec: { module: rankingModuleRef, name: "RankingItemSpec" },
@@ -142,7 +142,7 @@ function typedRecipeProperties<const T extends readonly {
   readonly required: boolean;
   readonly summary: string;
   readonly values?: readonly string[];
-  readonly fallback?: import("@hypit/hypit/protocol").CanonicalValue;
+  readonly fallback?: import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue;
 }[]>(properties: T) {
   return properties.map((property) => {
     const schema = rankingRecipeSchemas[property.name as keyof typeof rankingRecipeSchemas];

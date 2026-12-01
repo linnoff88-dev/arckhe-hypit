@@ -2,7 +2,7 @@ import {
   resolveCandidate,
   resolveLogicalOutput,
   resolveOperation,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   Candidate,
   CompiledGraph,
@@ -10,7 +10,7 @@ import type {
   LogicalOutput,
   OperationNode,
   ProducerRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 /** Read-only Graph helpers shared by preview and other host tooling. */
 

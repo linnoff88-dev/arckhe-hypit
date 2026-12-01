@@ -1,8 +1,8 @@
 import {
   canonicalize,
   isResourceId,
-} from "@hypit/hypit/protocol";
-import type { BlobRef } from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type {
   MediaInspection,

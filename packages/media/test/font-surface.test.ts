@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 
-import { decodeMediaFontStackSurface, decodeMediaFontSurface, mediaTypes } from "@hypit/media";
+import { decodeMediaFontStackSurface, decodeMediaFontSurface, mediaTypes } from "@arckhe-hypit/media";
 
 const range = { start: 0, end: 80 };
 

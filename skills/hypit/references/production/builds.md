@@ -271,7 +271,7 @@ current Run. `get` exports one named Output to one explicit destination:
 - a Composite becomes a directory containing `value.json` and its referenced Resources.
 
 The destination remains a user-facing export. The original Result stays in the project's
-`.hypit/results` directory on the machine running Hypit.
+`.arckhe-hypit/results` directory on the machine running Hypit.
 
 Give useful Results presentation metadata when it helps people and Studio find them:
 
@@ -287,7 +287,7 @@ Run mechanism in `authoring.md`.
 
 ## Keep Results with the project
 
-Result storage belongs to the video project at `.hypit/results`. Result listing, export, history and
+Result storage belongs to the video project at `.arckhe-hypit/results`. Result listing, export, history and
 Studio's finished library all read that directory. Moving or archiving completed Results is ordinary
 project/file management performed after a Build; it is not a live Runtime repository choice.
 

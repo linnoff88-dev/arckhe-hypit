@@ -1,8 +1,8 @@
-import type { Composition } from "@hypit/composition";
-import { compileHtmlProgram, materializeHtmlProgram } from "@hypit/html-program";
-import type { HtmlProgram } from "@hypit/html-program";
-import { compileAudioProgramPlan } from "@hypit/media-operations";
-import type { Timeline } from "@hypit/timeline";
+import type { Composition } from "@arckhe-hypit/composition";
+import { compileHtmlProgram, materializeHtmlProgram } from "@arckhe-hypit/html-program";
+import type { HtmlProgram } from "@arckhe-hypit/html-program";
+import { compileAudioProgramPlan } from "@arckhe-hypit/media-operations";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { injectRuntimeShim } from "./runtime-shim.js";
 

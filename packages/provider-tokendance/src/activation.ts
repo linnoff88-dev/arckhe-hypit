@@ -6,12 +6,12 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createTokenDanceProvider } from "./provider.js";
 
 const adapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-tokendance",
+  use: "@arckhe-hypit/provider-tokendance",
   activate(context) {
     if (context.pool === undefined) throw new Error("TokenDance Provider Pool is required");
     const config = runtimeConfigObject(context.config, "TokenDance");

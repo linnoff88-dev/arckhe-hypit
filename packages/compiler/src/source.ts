@@ -1,17 +1,17 @@
-import { link } from "@hypit/kernel";
-import { canonicalStringify, isResourceId } from "@hypit/protocol";
+import { link } from "@arckhe-hypit/kernel";
+import { canonicalStringify, isResourceId } from "@arckhe-hypit/protocol";
 import type {
   GraphValueRef,
   ResolvedModuleClosure,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type {
   ResolvedSource,
   SourceAssetResolver,
   SourceResolver,
-} from "@hypit/source";
-import { elaborateAuthorGraph } from "@hypit/author";
+} from "@arckhe-hypit/source";
+import { elaborateAuthorGraph } from "@arckhe-hypit/author";
 import type {
   AuthorComponent,
   AuthorElementProvenance,
@@ -30,8 +30,8 @@ import type {
   ResolvedAuthorSourceImport,
   SourceClosure,
   SourceClosureUnit,
-} from "@hypit/author";
-import type { GraphFragment } from "@hypit/author";
+} from "@arckhe-hypit/author";
+import type { GraphFragment } from "@arckhe-hypit/author";
 
 type Awaitable<T> = T | Promise<T>;
 

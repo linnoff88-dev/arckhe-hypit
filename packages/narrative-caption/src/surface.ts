@@ -1,14 +1,14 @@
-import { captionTypes } from "@hypit/caption";
-import { sealGraphFragment } from "@hypit/hypit/author";
+import { captionTypes } from "@arckhe-hypit/caption";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 import {
   assertAttributes,
   assertEmptyElement,
   textAttribute,
   type StructuredSurfaceHandler,
   type SurfaceResolvedReference,
-} from "@hypit/hypit/markup";
-import { sameType, type TypeRef } from "@hypit/hypit/protocol";
-import { narrativeTemporalTypes } from "@hypit/narrative-temporal";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType, type TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { narrativeTemporalTypes } from "@arckhe-hypit/narrative-temporal";
 
 import { narrativeCaptionProducers, narrativeCaptionTypes } from "./manifest.js";
 

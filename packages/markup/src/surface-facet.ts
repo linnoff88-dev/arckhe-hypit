@@ -1,5 +1,5 @@
-import type { Facet } from "@hypit/facet";
-import type { ModuleRef, TypeRef } from "@hypit/protocol";
+import type { Facet } from "@arckhe-hypit/facet";
+import type { ModuleRef, TypeRef } from "@arckhe-hypit/protocol";
 
 import type {
   RawSurfaceHandler,

@@ -44,7 +44,7 @@ package is available, use its published version and package instructions; otherw
 can connect the service through the same interfaces. TokenDance, HiAPI, Pollo, BeatAPI and Monid
 Providers are optional: install the selected npm package in the video project before configuring its
 Endpoint; HypiHub and local Providers are defaults. The
-[model and deployment service page](https://github.com/hypit-ai/hypit/blob/main/docs/guide/service-partners.md)
+[model and deployment service page](https://github.com/hypit-ai/arckhe-hypit/blob/main/docs/guide/service-partners.md)
 introduces partners and links their own documentation. A partnership alone does not establish that a
 particular capability, account or implementation is available. Carry an already suitable, chosen
 service forward.
@@ -52,11 +52,11 @@ service forward.
 In the video project, run only the command for the selected service:
 
 ```bash
-npm install @hypit/provider-tokendance
-npm install @hypit/provider-hiapi
-npm install @hypit/provider-pollo
-npm install @hypit/provider-beatapi
-npm install @hypit/provider-monid
+npm install @arckhe-hypit/provider-tokendance
+npm install @arckhe-hypit/provider-hiapi
+npm install @arckhe-hypit/provider-pollo
+npm install @arckhe-hypit/provider-beatapi
+npm install @arckhe-hypit/provider-monid
 ```
 
 BYOK means using an account/key supplied by the user. A HypiHub API key connects HypiHub; a different
@@ -96,11 +96,11 @@ retain the chosen settings or merge this fragment if HypiHub is the newly select
 ```json
 {
   "credentials": {
-    "local": { "use": "@hypit/credential-store-local" }
+    "local": { "use": "@arckhe-hypit/credential-store-local" }
   },
   "endpoints": {
     "hypihub.default": {
-      "use": "@hypit/provider-hypihub",
+      "use": "@arckhe-hypit/provider-hypihub",
       "config": {
         "baseUrl": "https://hypit.ai",
         "apiKey": { "store": "local", "key": "hypihub.oauth" }
@@ -188,7 +188,7 @@ its Profile fragment has this shape:
 ```json
 {
   "credentials": {
-    "local": { "use": "@hypit/credential-store-local" }
+    "local": { "use": "@arckhe-hypit/credential-store-local" }
   },
   "endpoints": {
     "videos.personal": {
@@ -200,7 +200,7 @@ its Profile fragment has this shape:
     }
   },
   "bindings": {
-    "@hypit/seedance@1#seedance-2-mini": "videos.personal"
+    "@arckhe-hypit/seedance@1#seedance-2-mini": "videos.personal"
   }
 }
 ```
@@ -262,14 +262,14 @@ silently changing an author's request.
 
 | Public import | Accurate interface owner |
 | --- | --- |
-| `@hypit/generation/model` | Model ports and Producer/Need construction |
-| `@hypit/generation` | Generated-media values and request/mapping helpers |
-| `@hypit/hypit/endpoint` | Execution, resources, credentials, support, receipts and capacity |
-| `@hypit/runtime-local/extension` | Profile activation, diagnostics and Managed Programs for the official local Runtime |
-| `@hypit/hypit/author`, `producer`, `admission`, `markup` | Author graphs, deterministic Producers, Type admission and Markup Surfaces respectively |
+| `@arckhe-hypit/generation/model` | Model ports and Producer/Need construction |
+| `@arckhe-hypit/generation` | Generated-media values and request/mapping helpers |
+| `@arckhe-hypit/arckhe-hypit/endpoint` | Execution, resources, credentials, support, receipts and capacity |
+| `@arckhe-hypit/runtime-local/extension` | Profile activation, diagnostics and Managed Programs for the official local Runtime |
+| `@arckhe-hypit/arckhe-hypit/author`, `producer`, `admission`, `markup` | Author graphs, deterministic Producers, Type admission and Markup Surfaces respectively |
 
 These packages' READMEs ship with the Distribution and own precise APIs. Use the selected
-`@hypit/hypit` release as the extension's development dependency; ship compiled JavaScript and normal
+`@arckhe-hypit/hypit` release as the extension's development dependency; ship compiled JavaScript and normal
 runtime dependencies. The copied repository example's `workspace:*` development dependencies need
 the appropriate installed release, as its README explains.
 [Component sharing](../production/component-sharing.md) owns later owner-managed distribution.

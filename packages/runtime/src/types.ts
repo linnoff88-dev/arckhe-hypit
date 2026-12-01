@@ -6,7 +6,7 @@ import type {
   CommandResult,
   BuildCommand,
   ResourceId,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import type { OperationSnapshot } from "./operations.js";
 
 export type RuntimeBlockedCommand = {
@@ -61,7 +61,7 @@ export type RuntimeExecutionResult =
 export type RuntimeBuildExecution = {
   view(): BuildState;
   commands(): readonly BuildCommand[];
-  record(id: string): import("@hypit/protocol").TypedRecord | undefined;
+  record(id: string): import("@arckhe-hypit/protocol").TypedRecord | undefined;
 };
 
 /** Minimal execution port used by a Scheduler. Core has already generated `state.outstanding`; prepare classifies it for this Host. */

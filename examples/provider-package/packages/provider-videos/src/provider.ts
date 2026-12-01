@@ -1,13 +1,13 @@
-import { canonicalize, defineEndpoint, wakeAfter } from "@hypit/hypit/endpoint";
-import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@hypit/hypit/endpoint";
+import { canonicalize, defineEndpoint, wakeAfter } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { AsyncEndpoint, CredentialRef, EndpointRequest } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import {
   compileWireRequest, generationTypes, mappingSupportsRequest,
   sealGeneratedVideoSet, selectWireModelForRequest,
-} from "@hypit/generation";
-import type { GenerationRequest, GenerationWireMapping } from "@hypit/generation";
+} from "@arckhe-hypit/generation";
+import type { GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
 
 export const providerModule = { name: "@example/provider-videos", version: "1" } as const;
-export const capability = { module: { name: "@hypit/seedance", version: "1" }, name: "seedance-2-mini" } as const;
+export const capability = { module: { name: "@arckhe-hypit/seedance", version: "1" }, name: "seedance-2-mini" } as const;
 
 // This example service implements only this subset of the model. Its API is described in README.
 export const mapping: GenerationWireMapping = {

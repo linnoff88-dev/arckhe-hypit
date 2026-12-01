@@ -1,15 +1,15 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { generationPort, sealGenerationMediaBinding, sealGenerationRequestDraft } from "@hypit/generation";
-import type { GenerationMediaPort, GenerationPortValue } from "@hypit/generation";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { generationPort, sealGenerationMediaBinding, sealGenerationRequestDraft } from "@arckhe-hypit/generation";
+import type { GenerationMediaPort, GenerationPortValue } from "@arckhe-hypit/generation";
 import {
   createExactModelPrimaryGenerationFragment,
   exactModelMediaInputNames,
   exactModelTextInputName,
-} from "@hypit/generation/model";
-import type { ExactModelEndpoint } from "@hypit/generation/model";
-import type { CanonicalValue, TypeRef } from "@hypit/hypit/protocol";
-import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
-import { textTypes, verifyText } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation/model";
+import type { ExactModelEndpoint } from "@arckhe-hypit/generation/model";
+import type { CanonicalValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
+import { textTypes, verifyText } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { grokImagineEndpoints } from "./index.js";
 

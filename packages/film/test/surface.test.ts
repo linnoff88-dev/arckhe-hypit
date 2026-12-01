@@ -1,21 +1,21 @@
-import { sealTimeline, timelineDependency, timelineTypes } from "@hypit/timeline";
+import { sealTimeline, timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 import { compositionComponent, spatialComponent, videoContractManifests } from "../../../test/support/video-domain.js";
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { compositionDependency, compositionTypes, sealAudioTrack, sealVisualTrack } from "@hypit/composition";
-import type { Track } from "@hypit/composition";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { compositionDependency, compositionTypes, sealAudioTrack, sealVisualTrack } from "@arckhe-hypit/composition";
+import type { Track } from "@arckhe-hypit/composition";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import { timelineFixture } from "../../../test/timeline-fixture.js";
 
-import { createResolvedClosure, sealBuildRequest, start } from "@hypit/kernel";
+import { createResolvedClosure, sealBuildRequest, start } from "@arckhe-hypit/kernel";
 import {
   AuthorFrontendRegistry,
   resolveCompiledSourceExport,
-} from "@hypit/author";
-import { compileSourceClosure } from "@hypit/compiler";
-import type { ResolvedSource } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/author";
+import { compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { ResolvedSource } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 import {
   decodeFilmSurface,
   filmManifest,
@@ -23,22 +23,22 @@ import {
   filmModuleRef,
   filmProducers,
   filmTypes,
-} from "@hypit/film";
-import type { ModuleManifest } from "@hypit/protocol";
-import { recipeFrontend, recipeType } from "@hypit/recipe";
+} from "@arckhe-hypit/film";
+import type { ModuleManifest } from "@arckhe-hypit/protocol";
+import { recipeFrontend, recipeType } from "@arckhe-hypit/recipe";
 import {
   decodeCanvasSurface,
   spatialManifest,
   spatialMarkupSurfaces,
   spatialModuleRef,
   spatialTypes,
-} from "@hypit/spatial";
+} from "@arckhe-hypit/spatial";
 import {
   MarkupSurfaceRegistry,
   createMarkupAuthorFrontend,
-} from "@hypit/markup";
-import type { StructuredElement, SurfaceResolvedReference } from "@hypit/markup";
-import { createRecordAdmitter, TypeValidatorRegistry } from "@hypit/admission";
+} from "@arckhe-hypit/markup";
+import type { StructuredElement, SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { createRecordAdmitter, TypeValidatorRegistry } from "@arckhe-hypit/admission";
 
 const fixtureModule = { name: "example.film-fixture", version: "1" } as const;
 const fixtureSurfaceDigest = fixtureResource("example.film-fixture/inputs-surface@1");
@@ -79,7 +79,7 @@ const closure = createResolvedClosure([
 ]);
 
 function source(id: string, text: string): ResolvedSource {
-  const frontend = id.endsWith(".svs") ? "@hypit/recipe@1" : "@hypit/markup@1";
+  const frontend = id.endsWith(".svs") ? "@arckhe-hypit/recipe@1" : "@arckhe-hypit/markup@1";
   return resolveSelfDescribedTextSource({
     id,
     name: id.split("/").at(-1) ?? id,
@@ -125,8 +125,8 @@ async function compileFilm(options: { readonly styles?: string; readonly tracks?
   frontends.register(createMarkupAuthorFrontend({
     registry: surfaces,
     resolveModule(request) {
-      if (request.from.startsWith("@hypit/film")) return filmModuleRef;
-      if (request.from.startsWith("@hypit/spatial")) return spatialModuleRef;
+      if (request.from.startsWith("@arckhe-hypit/film")) return filmModuleRef;
+      if (request.from.startsWith("@arckhe-hypit/spatial")) return spatialModuleRef;
       return fixtureModule;
     },
   }));
@@ -135,8 +135,8 @@ async function compileFilm(options: { readonly styles?: string; readonly tracks?
   return await compileSourceClosure({
     entry: source("/project/main.svml", `<svml>
       <import as="fixture" from="example.film-fixture@1"/>
-      <import as="film" from="@hypit/film@1"/>
-      <import as="space" from="@hypit/spatial@1"/>
+      <import as="film" from="@arckhe-hypit/film@1"/>
+      <import as="space" from="@arckhe-hypit/spatial@1"/>
       <import as="recipes" source="./recipes.svs"/>
       <fixture:Inputs/>
       <space:Canvas id="vertical" width="1080" height="1920"/>

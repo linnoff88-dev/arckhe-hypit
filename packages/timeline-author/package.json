@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/timeline-author",
+  "name": "@arckhe-hypit/timeline-author",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -15,23 +15,23 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/studio-companion": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/studio-companion": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/script": "workspace:*",
-    "@hypit/studio-companion": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/timeline": "workspace:*",
-    "@hypit/admission": "workspace:*"
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/script": "workspace:*",
+    "@arckhe-hypit/studio-companion": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*"
   },
   "dependencies": {
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   }
 }

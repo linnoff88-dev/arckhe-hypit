@@ -1,6 +1,6 @@
 # Fetching video with yt-dlp
 
-`@hypit/yt-dlp` owns video download and its CLI contribution for the Hypit Distribution:
+`@arckhe-hypit/yt-dlp` owns video download and its CLI contribution for the Hypit Distribution:
 
 ```bash
 hypit download prepare

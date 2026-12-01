@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary, SurfacePortVocabulary, SurfaceVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary, SurfacePortVocabulary, SurfaceVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const grokImagineModuleRef = { name: "@hypit/grok-imagine", version: "1" } as const;
+export const grokImagineModuleRef = { name: "@arckhe-hypit/grok-imagine", version: "1" } as const;
 export const grokImagineModels = ["grok-imagine-video", "grok-imagine-video-1.5-preview"] as const;
 export type GrokImagineModel = typeof grokImagineModels[number];
 

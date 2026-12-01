@@ -1,6 +1,6 @@
-# @hypit/provider-whisperx-local
+# @arckhe-hypit/provider-whisperx-local
 
-Trusted local Provider for the explicit `@hypit/whisperx#whisperx-alignment` capability. Its
+Trusted local Provider for the explicit `@arckhe-hypit/whisperx#whisperx-alignment` capability. Its
 `runtime/` directory owns the warm Python service and frozen environment used through `/health`
 and `/transcribe`.
 
@@ -39,7 +39,7 @@ For multilingual transcription with quality as the priority and suitable hardwar
 
 ```json
 "whisperx.local": {
-  "use": "@hypit/provider-whisperx-local",
+  "use": "@arckhe-hypit/provider-whisperx-local",
   "config": {
     "expectedModel": "large-v3",
     "expectedDevice": "cuda",

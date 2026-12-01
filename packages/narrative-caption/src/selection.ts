@@ -1,7 +1,7 @@
-import { assertCaptionDocument } from "@hypit/caption";
-import type { CaptionDocument, CaptionUnitSubset } from "@hypit/caption";
-import { narrativeSelectionTokenRange } from "@hypit/narrative";
-import type { Narrative, NarrativeSelection } from "@hypit/narrative";
+import { assertCaptionDocument } from "@arckhe-hypit/caption";
+import type { CaptionDocument, CaptionUnitSubset } from "@arckhe-hypit/caption";
+import { narrativeSelectionTokenRange } from "@arckhe-hypit/narrative";
+import type { Narrative, NarrativeSelection } from "@arckhe-hypit/narrative";
 
 import type { NarrativeCaptionBinding } from "./types.js";
 

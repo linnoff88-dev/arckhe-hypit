@@ -17,13 +17,13 @@ Hypit 只有一条节目时间轴：`Timeline`。它只是 `{ id, frameRate, fra
 只需要 Timeline，不需要媒体或 Script。
 
 ```svml
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="whisperx" from="@hypit/whisperx@1"/>
-<import as="semantic" from="@hypit/narrative-temporal@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="whisperx" from="@arckhe-hypit/whisperx@1"/>
+<import as="semantic" from="@arckhe-hypit/narrative-temporal@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
 ```
 
 ## 规范化局部媒体

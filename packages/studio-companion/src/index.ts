@@ -1,6 +1,6 @@
-import type { Facet } from "@hypit/hypit/facet";
-import { sameType } from "@hypit/hypit/protocol";
-import type { CanonicalValue, ModuleRef, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
+import type { Facet } from "@arckhe-hypit/arckhe-hypit/facet";
+import { sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { CanonicalValue, ModuleRef, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export const studioCompanionFacetAbi = "hypit.studio-companion@1";
 

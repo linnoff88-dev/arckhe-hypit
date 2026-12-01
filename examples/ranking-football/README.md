@@ -17,7 +17,7 @@ A tier board preserves its state while the argument, Caption and overlapping ima
 - `shared-soundtrack.m4a`, `ranking-appear.wav` and `ranking-move.wav` are supplied audio assets.
 
 The image prompts, reference bindings and Action are in the Source. The image and speaker Kits are
-imported from `@hypit/gpt-image-kits/phone-ugc-v1` and `@hypit/seedance-kits/speaker`;
+imported from `@arckhe-hypit/gpt-image-kits/phone-ugc-v1` and `@arckhe-hypit/seedance-kits/speaker`;
 [recipes.svs](recipes.svs) owns appearance and the speaker's pause-trim direction.
 The speaker Kit requests natural edited delivery; it does not perform a postprocessing trim.
 The B-roll uses its own visual language: theatrical tragedy, product comedy, sports photography or
@@ -30,7 +30,7 @@ execution choices; connect the intended account or select project Providers befo
 Existing production projects can retain their own Providers independently of these example defaults.
 
 Run `npm ci` in this directory to install the locked Hypit, fonts and
-[`@hypit/ranking`](https://www.npmjs.com/package/@hypit/ranking) dependencies from npm.
+[`@arckhe-hypit/ranking`](https://www.npmjs.com/package/@arckhe-hypit/ranking) dependencies from npm.
 The nested banana projects have their own dependency manifests and can be installed independently.
 With a configured Runtime, run from the chosen project directory:
 

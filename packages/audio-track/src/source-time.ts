@@ -2,9 +2,9 @@ import type {
   AudioSourceTimeMap,
   AudioSourceTimePiece,
   AudioSourceTimeRational,
-} from "@hypit/composition";
-import { temporalDurationInSamples } from "@hypit/temporal";
-import type { Timeline } from "@hypit/timeline";
+} from "@arckhe-hypit/composition";
+import { temporalDurationInSamples } from "@arckhe-hypit/temporal";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import type {
   AudioSourceTimeBounds,

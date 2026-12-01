@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/blob",
+  "name": "@arckhe-hypit/blob",
   "version": "0.0.0-dev",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -11,6 +11,6 @@
     "activation": "./src/activation.ts"
   },
   "dependencies": {
-    "@hypit/protocol": "workspace:*"
+    "@arckhe-hypit/protocol": "workspace:*"
   }
 }

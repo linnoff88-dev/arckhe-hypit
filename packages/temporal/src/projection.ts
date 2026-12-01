@@ -1,5 +1,5 @@
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { add, compare, durationInFrames, quantizeBoundary, rational } from "./rational.js";
 import type { Rational } from "./rational.js";

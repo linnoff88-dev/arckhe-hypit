@@ -4,7 +4,7 @@ import type {
   LinkedProgram,
   ModuleRef,
   RunGraph,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import { createResolvedClosure, link } from "./link.js";
 import { planBuild } from "./plan.js";

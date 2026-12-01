@@ -5,8 +5,8 @@ import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 
 import type { Plugin, ViteDevServer } from "vite";
-import type { BuildResultFileRange } from "@hypit/hypit/result";
-import type { StudioTemporalInstantProjection } from "@hypit/studio-companion";
+import type { BuildResultFileRange } from "@arckhe-hypit/arckhe-hypit/result";
+import type { StudioTemporalInstantProjection } from "@arckhe-hypit/studio-companion";
 
 import type { StudioBuildLibrary } from "./build-library.js";
 import type { ServedFile } from "./compile.js";
@@ -83,7 +83,7 @@ class StudioMutationRejected extends Error {}
 export function studioPlugin(options: StudioPluginOptions): Plugin {
   let snapshot: StudioSnapshot | undefined;
   let visualHtml: string | undefined;
-  let visualDocument: import("@hypit/html-program").HtmlProgram | undefined;
+  let visualDocument: import("@arckhe-hypit/html-program").HtmlProgram | undefined;
   let failure: StudioFailure | undefined;
   let material: ReadonlyMap<string, ServedFile> = new Map();
   let temporalEdit: StudioSession["temporalEdit"] | undefined;

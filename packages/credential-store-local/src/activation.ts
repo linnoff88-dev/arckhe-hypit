@@ -4,11 +4,11 @@ import {
   runtimeConfigExact,
   runtimeConfigObject,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import { LocalCredentialStore } from "./store.js";
 
 const localCredentialStoreAdapter = createRuntimeCredentialStoreAdapterFacet({
-  use: "@hypit/credential-store-local",
+  use: "@arckhe-hypit/credential-store-local",
   validate(context) {
     const config = runtimeConfigObject(context.config, "local CredentialStore");
     runtimeConfigExact(config, ["backend", "path", "service"], "local CredentialStore");

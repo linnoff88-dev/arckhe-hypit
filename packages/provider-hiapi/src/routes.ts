@@ -4,11 +4,11 @@ import {
   generationTypes,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { hiApiMappings } from "./mapping.js";
 
 /** Documented byte limits for inline media on one HiAPI model; an absent kind carries no documented cap. */
@@ -91,7 +91,7 @@ function rejection(mapping: GenerationWireMapping, request: GenerationRequest): 
     if (ratio === "auto" && resolution !== "1K") return "HiAPI GPT Image 2 renders aspect-ratio auto only at 1K";
     if (GPT_IMAGE_UNAVAILABLE[String(resolution)]?.includes(String(ratio))) return `HiAPI GPT Image 2 does not render ${String(ratio)} at ${String(resolution)}`;
   }
-  if (mapping.capability.module.name === "@hypit/grok-imagine") {
+  if (mapping.capability.module.name === "@arckhe-hypit/grok-imagine") {
     if (resolution === "1080p") return `HiAPI ${model} renders 480p or 720p, not 1080p`;
     if (name === "grok-imagine-video-1.5-preview" && count(request, "images") !== 1) {
       return "HiAPI grok-imagine-1.5/image-to-video animates exactly one image";

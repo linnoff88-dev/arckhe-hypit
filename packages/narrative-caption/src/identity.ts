@@ -1,5 +1,5 @@
-import type { CaptionDocument } from "@hypit/caption";
-import type { Narrative } from "@hypit/narrative";
+import type { CaptionDocument } from "@arckhe-hypit/caption";
+import type { Narrative } from "@arckhe-hypit/narrative";
 
 import type { NarrativeCaptionBinding } from "./types.js";
 

@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const wanModuleRef = { name: "@hypit/wan", version: "1" } as const;
+export const wanModuleRef = { name: "@arckhe-hypit/wan", version: "1" } as const;
 export const wanModels = ["wan-2.7-image", "wan-2.7-image-pro"] as const;
 export type WanModel = typeof wanModels[number];
 

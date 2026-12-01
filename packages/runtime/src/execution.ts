@@ -1,4 +1,4 @@
-import type { CommandResult } from "@hypit/protocol";
+import type { CommandResult } from "@arckhe-hypit/protocol";
 
 export type CommandExecutionReceipt = {
   readonly build: string;

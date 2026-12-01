@@ -1,1 +1,1 @@
-export { injectRuntimeShim } from "@hypit/html-program/playback";
+export { injectRuntimeShim } from "@arckhe-hypit/html-program/playback";

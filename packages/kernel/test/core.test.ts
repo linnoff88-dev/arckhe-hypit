@@ -7,14 +7,14 @@ import {
   materializeBuild,
   reduce,
   resolveNeedCommand,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   CommandResult,
   BuildFact,
   BuildState,
   FulfillNeedCommand,
   InvokeProducerCommand,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import { createGreetingBuild } from "./greeting-fixture.js";
 

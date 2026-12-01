@@ -1,8 +1,8 @@
-import { assertCompositableSurfaceRef } from "@hypit/media";
-import type { CompositableSurfaceRef, FontArtifactRef } from "@hypit/media";
-import { timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import { assertCompositionIdentity } from "@hypit/composition";
+import { assertCompositableSurfaceRef } from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, FontArtifactRef } from "@arckhe-hypit/media";
+import { timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertCompositionIdentity } from "@arckhe-hypit/composition";
 import type {
   Composition,
   Track,
@@ -14,10 +14,10 @@ import type {
   VisualSourceTimePiece,
   VisualStyleDeclaration,
   VisualTrack,
-} from "@hypit/composition";
-import { canonicalStringify, isResourceId } from "@hypit/hypit/protocol";
-import type { BlobRef, ResourceId } from "@hypit/hypit/protocol";
-import { VISUAL_IR_V1 } from "@hypit/composition";
+} from "@arckhe-hypit/composition";
+import { canonicalStringify, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, ResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { VISUAL_IR_V1 } from "@arckhe-hypit/composition";
 import { readHtmlVisual, htmlVisualHtml, htmlVisualScript } from "./html-visual.js";
 import { presentationCaptureScopeRuntime } from "./capture-scope.js";
 import { presentationVisibilityScript } from "./visibility.js";

@@ -7,9 +7,9 @@ Film 是普通作者组件。它把显式选择的 VisualTrack、AudioTrack 与�
 组合成 Composition。渲染器再把 Composition 变成视频。
 
 ```svml
-<import as="space" from="@hypit/spatial@1"/>
-<import as="film" from="@hypit/film@1"/>
-<import as="html" from="@hypit/html-video@1"/>
+<import as="space" from="@arckhe-hypit/spatial@1"/>
+<import as="film" from="@arckhe-hypit/film@1"/>
+<import as="html" from="@arckhe-hypit/html-video@1"/>
 ```
 
 ## 装配 Film
@@ -79,7 +79,7 @@ caption.base { stack-order: 70; }
 `{final.video}` 是普通 Resource-backed `Blob`，通常也是 Run Target。
 
 ```svml
-<?svml using="@hypit/markup/run@1"?>
+<?svml using="@arckhe-hypit/markup/run@1"?>
 <svrun version="1">
   <author source="./main.svml"/>
   <target output="final.video"/>
@@ -102,7 +102,7 @@ caption.base { stack-order: 70; }
 Timeline 不要求语音或媒体：
 
 ```svml
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="animation-clock" frame-rate="30"/>
 <time:Timeline id="animation" clock={animation-clock} end="8s">

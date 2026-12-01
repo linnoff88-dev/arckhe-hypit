@@ -1,7 +1,7 @@
-import { compositionTypes } from "@hypit/composition";
-import type { Composition } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { timelineTypes } from "@hypit/timeline";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { Composition } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import { htmlProgramProducers, htmlProgramTypes } from "./manifest.js";
 

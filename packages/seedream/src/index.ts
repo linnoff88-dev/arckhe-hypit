@@ -1,11 +1,11 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { textTypes } from "@hypit/hypit/text";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const seedreamModuleRef = { name: "@hypit/seedream", version: "1" } as const;
+export const seedreamModuleRef = { name: "@arckhe-hypit/seedream", version: "1" } as const;
 
 export const seedream5LitePorts: GenerationPortTable = sealGenerationPortTable({
   model: "seedream-5-lite",

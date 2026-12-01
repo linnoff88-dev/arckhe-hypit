@@ -220,7 +220,7 @@ export function locateNodePackage(nameValue: string, options: LocateNodePackageO
   const distributionRoots = normalizedRoots(options.distributionRoots ?? activeDistributionRoots);
   const nearby = ancestorPackage(name, from);
 
-  if (name.startsWith("@hypit/")) {
+  if (name.startsWith("@arckhe-hypit/")) {
     for (const root of distributionRoots) {
       const directory = embeddedPackageDirectory(root, name);
       const embedded = directory === undefined ? undefined : readPackage(directory, name);

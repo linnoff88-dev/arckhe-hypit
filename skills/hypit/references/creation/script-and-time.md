@@ -185,7 +185,7 @@ The reference timeline remains useful for understanding rhythm and relationships
 establishes their actual timing. Even unchanged words may take a different amount of time with a new
 speaker or delivery.
 
-`hypit estimate` is the creation-time command for `@hypit/speech-estimate`. It counts pronunciation units and
+`hypit estimate` is the creation-time command for `@arckhe-hypit/speech-estimate`. It counts pronunciation units and
 estimates how many seconds they need at the chosen language and pace, using local computation:
 
 ```bash

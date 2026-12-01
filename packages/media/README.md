@@ -1,12 +1,12 @@
-# `@hypit/media`
+# `@arckhe-hypit/media`
 
-Author-facing media declarations for the neutral `@hypit/media` contract module.
+Author-facing media declarations for the neutral `@arckhe-hypit/media` contract module.
 
 `<media:Image>`, `<media:Audio>`, `<media:Video>` and `<media:Font>` request bytes through the Host-owned source-asset
 capability. Image, Audio and Video emit one Resource-backed `Blob`; Font wraps the same immutable
 bytes with exact weight/style metadata as a one-source `FontArtifactRef`. A logical font face may
 also contain several exact Unicode-range sources when another package, such as
-`@hypit/fontsource`, adapts a sharded installed font. `FontStackRef` is the generic ordered value
+`@arckhe-hypit/fontsource`, adapts a sharded installed font. `FontStackRef` is the generic ordered value
 for one primary face followed by exact glyph fallbacks. Media declarations do not open files themselves,
 inspect media, call a Provider or promote declared audio to speech. The consuming author package
 decides whether an audio artifact is a voice reference, soundtrack, evidence source or something
@@ -46,7 +46,7 @@ Project-relative assets make the Source portable. The supported filename extensi
 use the intended standalone face. Weight/style metadata describes that face, not a synthetic transform.
 
 Caption Fine and Typography Styles can consume this value as their primary `font` or an explicit
-Fallback face. `@hypit/fontsource` adapts only packages the project explicitly installs; Media
+Fallback face. `@arckhe-hypit/fontsource` adapts only packages the project explicitly installs; Media
 does not carry a font catalog or limit which package and project-owned files an author may supply.
 
 A face split across Unicode ranges uses `Source` children. A stack is a separate, generic value:

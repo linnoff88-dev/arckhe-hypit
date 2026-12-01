@@ -4,11 +4,11 @@ import {
   generationTypes,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { polloMappings } from "./mapping.js";
 
 export type PolloPreparedRequest = {
@@ -49,7 +49,7 @@ function rejection(mapping: GenerationWireMapping, request: GenerationRequest): 
   if (name === "gpt-image-2" && !GPT_IMAGE_RATIOS.includes(String(ratio))) {
     return `Pollo GPT Image 2 does not render ${String(ratio)}`;
   }
-  if (mapping.capability.module.name === "@hypit/nano-banana" && ratio === "auto") {
+  if (mapping.capability.module.name === "@arckhe-hypit/nano-banana" && ratio === "auto") {
     return `Pollo ${name} takes an explicit aspect ratio, not auto`;
   }
   return undefined;
@@ -78,7 +78,7 @@ function normalize(mapping: GenerationWireMapping, input: Record<string, unknown
     delete input.images;
     delete input.aspect_ratio;
   }
-  if (mapping.capability.module.name === "@hypit/nano-banana") delete input.output_format;
+  if (mapping.capability.module.name === "@arckhe-hypit/nano-banana") delete input.output_format;
   return input;
 }
 

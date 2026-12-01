@@ -1,13 +1,13 @@
-import { timelineTypes } from "@hypit/timeline";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
-import { blobTypes } from "@hypit/hypit/blob";
-import { compositionTypes } from "@hypit/composition";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation } from "@hypit/hypit/author";
-import type { TypeRef } from "@hypit/hypit/protocol";
-import { spatialTypes } from "@hypit/spatial";
-import { textTypes } from "@hypit/hypit/text";
-import { temporalTypes } from "@hypit/temporal";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation } from "@arckhe-hypit/arckhe-hypit/author";
+import type { TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import { temporalTypes } from "@arckhe-hypit/temporal";
 
 import { commentStickerProducers, commentStickerTypes } from "./manifest.js";
 

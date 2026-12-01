@@ -1,4 +1,4 @@
-import type { SurfacePreview } from "@hypit/hypit/markup";
+import type { SurfacePreview } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import type { StudioDomain } from "./domain.js";
 import type { StudioMaterialPreview } from "./shared.js";

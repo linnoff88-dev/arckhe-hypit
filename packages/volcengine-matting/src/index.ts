@@ -1,9 +1,9 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { sealGenerationPortRequest, sealGenerationPortTable } from "@hypit/generation";
-import type { GenerationPortValue } from "@hypit/generation";
-import { defineExactModelModule } from "@hypit/generation/model";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGenerationPortRequest, sealGenerationPortTable } from "@arckhe-hypit/generation";
+import type { GenerationPortValue } from "@arckhe-hypit/generation";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
 
-export const volcengARCKHÉttingModuleRef = { name: "@hypit/volcengine-matting", version: "1" } as const;
+export const volcengARCKHÉttingModuleRef = { name: "@arckhe-hypit/volcengine-matting", version: "1" } as const;
 
 export const portraitMattingPorts = sealGenerationPortTable({
   model: "matte-portrait-video",

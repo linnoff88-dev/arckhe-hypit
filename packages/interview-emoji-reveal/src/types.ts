@@ -1,5 +1,5 @@
-import type { BlobRef } from "@hypit/hypit/protocol";
-import type { TemporalInstant, TemporalWindow } from "@hypit/temporal";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { TemporalInstant, TemporalWindow } from "@arckhe-hypit/temporal";
 
 export type EmojiRevealHeader = { readonly id: string };
 

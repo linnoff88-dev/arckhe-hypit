@@ -1,9 +1,9 @@
 import type {
   ModuleManifest,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
-export const blobModuleRef = { name: "@hypit/blob", version: "1" } as const;
+export const blobModuleRef = { name: "@arckhe-hypit/blob", version: "1" } as const;
 
 export const blobTypes = {
   blob: { module: blobModuleRef, name: "Blob" },

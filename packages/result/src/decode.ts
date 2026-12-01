@@ -1,5 +1,5 @@
-import { assertOrderedBuildId } from "@hypit/protocol";
-import type { TypeRef } from "@hypit/protocol";
+import { assertOrderedBuildId } from "@arckhe-hypit/protocol";
+import type { TypeRef } from "@arckhe-hypit/protocol";
 
 import {
   assertBuildResultFileRef,

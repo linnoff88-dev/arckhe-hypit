@@ -1,4 +1,4 @@
-import type { AdmissionPackage, TypeValidatorFacet } from "@hypit/hypit/admission";
+import type { AdmissionPackage, TypeValidatorFacet } from "@arckhe-hypit/arckhe-hypit/admission";
 import type {
   ProducerPackage,
   PlannedNeedFacet,
@@ -6,10 +6,10 @@ import type {
   PlannedNeedSpecification,
   ProducerFacet,
   ProducerHandlerContext,
-} from "@hypit/hypit/producer";
-import { blobDependency, blobTypes } from "@hypit/hypit/blob";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { Facet } from "@hypit/hypit/facet";
+} from "@arckhe-hypit/arckhe-hypit/producer";
+import { blobDependency, blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { Facet } from "@arckhe-hypit/arckhe-hypit/facet";
 import {
   bindGenerationMedia,
   bindGenerationText,
@@ -23,19 +23,19 @@ import {
   verifyGenerationMediaBinding,
   verifyRequestDraftAgainstPorts,
   verifyRequestAgainstPorts,
-} from "@hypit/generation";
+} from "@arckhe-hypit/generation";
 import type {
   GenerationMediaBinding,
   GenerationMediaPort,
   GenerationPortTable,
   GenerationRequest,
   GenerationRequestDraft,
-} from "@hypit/generation";
-import { textDependency, textTypes } from "@hypit/hypit/text";
-import type { Text } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 import {
   canonicalize,
-} from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/protocol";
 import type {
   CanonicalValue,
   CapabilityRef,
@@ -44,7 +44,7 @@ import type {
   ModuleRef,
   ProducerRef,
   TypeRef,
-} from "@hypit/hypit/protocol";
+} from "@arckhe-hypit/arckhe-hypit/protocol";
 
 export type PlannedExactModelMediaReference = {
   readonly port: string;

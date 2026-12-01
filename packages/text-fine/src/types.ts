@@ -7,8 +7,8 @@ import type {
   VisualTextPaintLayer,
   VisualTextSequenceAnimation,
   VisualTextTypography,
-} from "@hypit/composition";
-import type { SpatialFrame, SpatialPath, SpatialPoint } from "@hypit/spatial";
+} from "@arckhe-hypit/composition";
+import type { SpatialFrame, SpatialPath, SpatialPoint } from "@arckhe-hypit/spatial";
 
 export type TextDocument = VisualTextDocument;
 export type TextTypography = VisualTextTypography;
@@ -82,7 +82,7 @@ export type TextItemSpec = {
 
 /**
  * Author/runtime-independent part of one plain-text item. The actual copy is
- * supplied by an ordinary @hypit/text Text edge and materialized into a
+ * supplied by an ordinary @arckhe-hypit/text Text edge and materialized into a
  * TextItemSpec before temporal projection.
  */
 export type PlainTextItemSpec = {

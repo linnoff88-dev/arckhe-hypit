@@ -5,7 +5,7 @@ import { once } from "node:events";
 import { syncBuiltinESMExports } from "node:module";
 import { randomUUID } from "node:crypto";
 import test from "node:test";
-import { credentialRef } from "@hypit/runtime";
+import { credentialRef } from "@arckhe-hypit/runtime";
 import { OsCredentialStore } from "../src/os.js";
 import { windowsCredential } from "../src/windows.js";
 

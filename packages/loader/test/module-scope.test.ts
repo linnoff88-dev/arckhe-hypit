@@ -17,11 +17,11 @@ test("an official project extension keeps Build-local module state", async () =>
     const extension = join(root, "node_modules", "@hypit", "fixture-state");
     await mkdir(extension, { recursive: true });
     await writeFile(join(extension, "package.json"), JSON.stringify({
-      name: "@hypit/fixture-state", version: "1.0.0", type: "module", exports: "./index.mjs",
+      name: "@arckhe-hypit/fixture-state", version: "1.0.0", type: "module", exports: "./index.mjs",
     }));
     await writeFile(join(extension, "index.mjs"), "let count=0;export const next=()=>++count;");
     await writeFile(join(root, "package.json"), '{"type":"module"}');
-    await writeFile(join(root, "entry.mjs"), 'export {next} from "@hypit/fixture-state";');
+    await writeFile(join(root, "entry.mjs"), 'export {next} from "@arckhe-hypit/fixture-state";');
     const url = pathToFileURL(join(root, "entry.mjs")).href;
     const first = await a.import(url) as { next: () => number };
     const second = await b.import(url) as { next: () => number };

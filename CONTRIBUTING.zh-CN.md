@@ -8,7 +8,7 @@
 
 ## 开始之前
 
-可以认领一个[已有的 issue](https://github.com/hypit-ai/hypit/issues)，也可以新开一个说明你想做的事。凡是会改动协议类型、包边界或 Provider 契约的改动，请先在 issue 里说明思路。
+可以认领一个[已有的 issue](https://github.com/hypit-ai/arckhe-hypit/issues)，也可以新开一个说明你想做的事。凡是会改动协议类型、包边界或 Provider 契约的改动，请先在 issue 里说明思路。
 
 ## 环境准备
 
@@ -59,11 +59,11 @@ pnpm test          # 包与服务适配器测试
 [Agent 迁移指南](migrations/0.3.1.md)。从 0.2.x 或更早开发版本迁移的项目，先阅读
 [0.3 项目迁移指南](migrations/0.3.md)。
 
-视频领域 SDK 改为独立安装的包。组件代码使用 `@hypit/hypit/composition` 等旧根子路径时，
-需要改为从 `@hypit/composition` 导入，并在组件自己的 `dependencies` 中声明该包。
+视频领域 SDK 改为独立安装的包。组件代码使用 `@arckhe-hypit/arckhe-hypit/composition` 等旧根子路径时，
+需要改为从 `@arckhe-hypit/composition` 导入，并在组件自己的 `dependencies` 中声明该包。
 Timeline、Temporal、Spatial、Media、Narrative、Caption、Generation、HTML Program、证据与
-投影包同理。使用子路径 API 时，以所属包实际导出为准，例如 `@hypit/temporal/markup`、
-`@hypit/temporal/studio`。通用宿主 API 继续由 `@hypit/hypit/*` 提供。
+投影包同理。使用子路径 API 时，以所属包实际导出为准，例如 `@arckhe-hypit/temporal/markup`、
+`@arckhe-hypit/temporal/studio`。通用宿主 API 继续由 `@arckhe-hypit/arckhe-hypit/*` 提供。
 SVML 的逻辑 Module 引用仍保持 `@1`，这里改变的是 npm 归属和 TypeScript 导入路径。
 
 根发行号定为 `0.3.1`，但上述 SDK 导入迁移与 `0.3.0` 并非源码兼容。
@@ -98,8 +98,8 @@ main CI，下载其制品，核对版本和 npm 状态，按依赖优先、根�
 手动发布或更新独立包时，在 `main` 上打开 **Actions → Publish npm → Run workflow**，填写成功的
 **CI run ID**。不勾选 **Publish** 时只下载、检查候选，不写 npm；勾选后才发布。即使 main 后来
 继续前进，run ID 仍选择原来测试过的文件。**packages** 输入填写空格分隔的准确包名，例如
-`@hypit/studio`；留空表示完整候选。现有根依赖范围仍适用时，独立包更新不需要发布根包。
-本地对应命令是 `node scripts/publish-release-candidate.mjs dist/release/release-plan.json --package=@hypit/studio`。
+`@arckhe-hypit/studio`；留空表示完整候选。现有根依赖范围仍适用时，独立包更新不需要发布根包。
+本地对应命令是 `node scripts/publish-release-candidate.mjs dist/release/release-plan.json --package=@arckhe-hypit/studio`。
 
 发布或附件上传失败时，用同一个候选重跑发布，不重跑 CI。已存在且内容一致的 npm 版本会跳过，
 已有 Release 附件保留。发布工具修复可以提交到 main，再选择原来的 CI run ID。制品过期或丢失时，
@@ -118,8 +118,8 @@ npm 包的 Trusted Publisher 应配置 GitHub Actions：组织 `hypit-ai`、仓�
 
 ```sh
 gh run download <ci-run-id> --name npm-package --dir <candidate-directory>
-node scripts/publish-release-candidate.mjs <candidate-directory>/release-plan.json --package=@hypit/new-package
-npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishers.mjs <candidate-directory>/release-plan.json --package=@hypit/new-package
+node scripts/publish-release-candidate.mjs <candidate-directory>/release-plan.json --package=@arckhe-hypit/new-package
+npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishers.mjs <candidate-directory>/release-plan.json --package=@arckhe-hypit/new-package
 ```
 
 首次发包只选择新包，不选择根包。可信发布配置由 npm 11.15 或更新版本完成，可能需要浏览器授权。

@@ -1,9 +1,9 @@
-# `@hypit/provider-monid`
+# `@arckhe-hypit/provider-monid`
 
 Optional Provider, not installed with Hypit. Install in the video project:
 
 ```bash
-npm install @hypit/provider-monid
+npm install @arckhe-hypit/provider-monid
 ```
 
 Hypit Runtime Provider for a [Monid](https://monid.ai) workspace. It runs Monid's generation
@@ -12,13 +12,13 @@ every returned file and stores it in the current Build.
 
 | Capability | Monid endpoint |
 | --- | --- |
-| `@hypit/seedance@1#seedance-2` | `bytedance` `/v1/video/seedance-2.0` |
-| `@hypit/seedance@1#seedance-2-fast` | `bytedance` `/v1/video/seedance-2.0-fast` |
-| `@hypit/seedance@1#seedance-2-mini` | `bytedance` `/v1/video/seedance-2.0-mini` |
-| `@hypit/seedance@1#seedance-2.5` | `bytedance` `/v1/video/seedance-2.5` |
-| `@hypit/minimax-h3@1#minimax-h3` | `minimax` `/v1/video/minimax-h3` |
-| `@hypit/wan@1#wan-2.7-image` | `alibaba` `/v1/image/wan2.7-image` |
-| `@hypit/wan@1#wan-2.7-image-pro` | `alibaba` `/v1/image/wan2.7-image-pro` |
+| `@arckhe-hypit/seedance@1#seedance-2` | `bytedance` `/v1/video/seedance-2.0` |
+| `@arckhe-hypit/seedance@1#seedance-2-fast` | `bytedance` `/v1/video/seedance-2.0-fast` |
+| `@arckhe-hypit/seedance@1#seedance-2-mini` | `bytedance` `/v1/video/seedance-2.0-mini` |
+| `@arckhe-hypit/seedance@1#seedance-2.5` | `bytedance` `/v1/video/seedance-2.5` |
+| `@arckhe-hypit/minimax-h3@1#minimax-h3` | `minimax` `/v1/video/minimax-h3` |
+| `@arckhe-hypit/wan@1#wan-2.7-image` | `alibaba` `/v1/image/wan2.7-image` |
+| `@arckhe-hypit/wan@1#wan-2.7-image-pro` | `alibaba` `/v1/image/wan2.7-image-pro` |
 
 Monid's catalogue lists further generation endpoints, including the H3 Fast, Max and Max Turbo
 variants, Hailuo 2.3 and the Kling, Gemini and Qwen families; their models are not the ones the
@@ -54,7 +54,7 @@ representation in the model port vocabulary, which carries scalars and media rat
 arrays, so the Provider transmits neither.
 
 Reference media are uploaded through the workspace file system Monid provides for this purpose
-(`sfs`): `/put` signs an upload for `hypit/<resource>.<ext>`, the bytes are `PUT` to that URL, and
+(`sfs`): `/put` signs an upload for `arckhe-hypit/<resource>.<ext>`, the bytes are `PUT` to that URL, and
 `/cat` mints a one-day download URL that the generation endpoint fetches. Uploaded files stay in the
 workspace until removed with `/rm`. Embedded callers may replace this transport with
 `publicAssetUrl`.
@@ -69,15 +69,15 @@ Runtime Profile example:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "local": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "monid.default": {
-      "use": "@hypit/provider-monid",
+      "use": "@arckhe-hypit/provider-monid",
       "pool": "monid.default",
       "config": {
         "apiKey": { "store": "local", "key": "monid.api-key" },

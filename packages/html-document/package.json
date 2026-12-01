@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/html-document",
+  "name": "@arckhe-hypit/html-document",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -10,12 +10,12 @@
   "files": ["dist", "src", "README.md"],
   "hypit": { "activation": "./src/activation.ts" },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/html-program": "workspace:^0.1.0",
-    "@hypit/media-operations": "workspace:^0.2.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0",
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/html-program": "workspace:^0.1.0",
+    "@arckhe-hypit/media-operations": "workspace:^0.2.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0",
     "linkedom": "0.18.13"
   },
-  "peerDependencies": { "@hypit/hypit": "workspace:^0.3.1" }
+  "peerDependencies": { "@arckhe-hypit/hypit": "workspace:^0.3.1" }
 }

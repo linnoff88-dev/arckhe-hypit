@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/visual-track",
+  "name": "@arckhe-hypit/visual-track",
   "version": "0.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -16,30 +16,30 @@
     "activation": "./src/activation.ts"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1",
-    "@hypit/studio-companion": "workspace:^0.1.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1",
+    "@arckhe-hypit/studio-companion": "workspace:^0.1.1"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/composition": "workspace:*",
-    "@hypit/html-program": "workspace:*",
-    "@hypit/hypit": "workspace:*",
-    "@hypit/media": "workspace:*",
-    "@hypit/studio-companion": "workspace:*",
-    "@hypit/markup": "workspace:*",
-    "@hypit/narrative": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/spatial": "workspace:*",
-    "@hypit/temporal": "workspace:*",
-    "@hypit/timeline": "workspace:*",
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/composition": "workspace:*",
+    "@arckhe-hypit/html-program": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/media": "workspace:*",
+    "@arckhe-hypit/studio-companion": "workspace:*",
+    "@arckhe-hypit/markup": "workspace:*",
+    "@arckhe-hypit/narrative": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/spatial": "workspace:*",
+    "@arckhe-hypit/temporal": "workspace:*",
+    "@arckhe-hypit/timeline": "workspace:*",
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@hypit/composition": "workspace:^0.1.0",
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/spatial": "workspace:^0.1.0",
-    "@hypit/temporal": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/composition": "workspace:^0.1.0",
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/spatial": "workspace:^0.1.0",
+    "@arckhe-hypit/temporal": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   }
 }

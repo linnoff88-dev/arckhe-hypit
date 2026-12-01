@@ -4,21 +4,21 @@ import {
   createResolvedClosure,
   sealBuildRequest,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   AuthorFrontendRegistry,
   resolveCompiledSourceExport,
   sealGraphFragment,
-} from "@hypit/author";
-import { SourceClosureError, compileSourceClosure } from "@hypit/compiler";
-import type { ResolvedSource } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+} from "@arckhe-hypit/author";
+import { SourceClosureError, compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { ResolvedSource } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 import type {
   ModuleManifest,
   ProducerRef,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   formatRecipeValue,
   RecipeSyntaxError,
@@ -26,13 +26,13 @@ import {
   recipeFrontend,
   recipeManifest,
   recipeType,
-} from "@hypit/recipe";
-import type { Recipe } from "@hypit/recipe";
+} from "@arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/recipe";
 import {
   MarkupSurfaceRegistry,
   createMarkupAuthorFrontend,
-} from "@hypit/markup";
-import type { StructuredElement } from "@hypit/markup";
+} from "@arckhe-hypit/markup";
+import type { StructuredElement } from "@arckhe-hypit/markup";
 
 const laboratory = { name: "example.recipe-card", version: "1" } as const;
 const cardType = { module: laboratory, name: "Card" } satisfies TypeRef;
@@ -154,7 +154,7 @@ function sourceRegistry(): MarkupSurfaceRegistry {
 const closure = createResolvedClosure([recipeManifest, manifest]);
 
 function unit(id: string, text: string, frontend?: string): ResolvedSource {
-  const selected = frontend ?? (id.endsWith(".svs") ? "@hypit/recipe@1" : "@hypit/markup@1");
+  const selected = frontend ?? (id.endsWith(".svs") ? "@arckhe-hypit/recipe@1" : "@arckhe-hypit/markup@1");
   return resolveSelfDescribedTextSource({
     id,
     name: id.split("/").at(-1) ?? id,

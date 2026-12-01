@@ -69,13 +69,13 @@ Give the place a deliberate palette. *Coral red and yellow* or *terracotta and g
 
 ## Use a concrete capture direction
 
-For a phone-video frame, `@hypit/gpt-image-kits/phone-ugc-v1` preserves the tested iPhone capture paragraph. Keep that paragraph intact while directing the picture’s content in ordinary prose. A fantastical person can still inhabit a photographed world; an illustration, product render or other visual goal calls for capture language that serves that goal.
+For a phone-video frame, `@arckhe-hypit/gpt-image-kits/phone-ugc-v1` preserves the tested iPhone capture paragraph. Keep that paragraph intact while directing the picture’s content in ordinary prose. A fantastical person can still inhabit a photographed world; an illustration, product render or other visual goal calls for capture language that serves that goal.
 
 The Kit assembles `person`, `shot` and `setting` after the fixed paragraph:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="ugc" source="@hypit/gpt-image-kits/phone-ugc-v1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="ugc" source="@arckhe-hypit/gpt-image-kits/phone-ugc-v1"/>
 
 <text:Render id="portrait-prompt" template={ugc.phone-ugc-v1}>
   <text:Set name="person" text={portrait-person}/>

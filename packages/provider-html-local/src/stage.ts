@@ -1,10 +1,10 @@
 import { mkdir, open, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-import { materializeHtmlProgram, selectHtmlArtifacts } from "@hypit/html-program";
-import type { HtmlProgram, HtmlFrameSpan } from "@hypit/html-program";
-import type { CompositableSurfaceRef } from "@hypit/media";
-import type { BlobRef } from "@hypit/hypit/protocol";
+import { materializeHtmlProgram, selectHtmlArtifacts } from "@arckhe-hypit/html-program";
+import type { HtmlProgram, HtmlFrameSpan } from "@arckhe-hypit/html-program";
+import type { CompositableSurfaceRef } from "@arckhe-hypit/media";
+import type { BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 /** Reads one execution resource. Whose store it comes from is the caller's business. */
 export type HtmlArtifactReader = (

@@ -1,13 +1,13 @@
-import { sealGraphFragment } from "@hypit/hypit/author";
-import type { FragmentOperation, FragmentOperationRef, GraphFragment } from "@hypit/hypit/author";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import type { FragmentOperation, FragmentOperationRef, GraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 import type {
   MarkupAttributeValue, StructuredElement, SurfaceAttributeVocabulary, SurfaceComponentDraft,
   SurfaceRecordDraft, SurfaceResolvedReference,
-} from "@hypit/hypit/markup";
-import { sameType, type TypeRef } from "@hypit/hypit/protocol";
-import { temporalProducers, temporalTypes } from "@hypit/temporal";
-import type { TemporalAuthorParameter, TemporalDuration, TemporalInstantExpression } from "@hypit/temporal";
-import { timelineTypes } from "@hypit/timeline";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import { sameType, type TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalProducers, temporalTypes } from "@arckhe-hypit/temporal";
+import type { TemporalAuthorParameter, TemporalDuration, TemporalInstantExpression } from "@arckhe-hypit/temporal";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 export * from "./context.js";
 

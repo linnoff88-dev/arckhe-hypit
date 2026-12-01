@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import type { FineCaptionSchedule } from "../src/index.js";
-import { captionTypes } from "@hypit/caption";
-import type { CaptionDocument } from "@hypit/caption";
-import { compositionTypes } from "@hypit/composition";
-import type { StudioTrackCompanionContext, StudioItemDraft } from "@hypit/studio-companion";
+import { captionTypes } from "@arckhe-hypit/caption";
+import type { CaptionDocument } from "@arckhe-hypit/caption";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioTrackCompanionContext, StudioItemDraft } from "@arckhe-hypit/studio-companion";
 
 import { captionFineInspectorFields, projectCaptionContents, projectCaptionUses } from "../src/studio.js";
 
@@ -51,7 +51,7 @@ test("Caption Companion projects Cue text and Style from public domain values", 
       name: "captions.track", type: "VisualTrack", typeRef: compositionTypes.visualTrack, outputRef: "captions.track",
       candidateOrigin: "source", role: "track",
       trace: {
-        surface: "caption", module: { name: "@hypit/caption-fine", version: "1" }, authoredId: "captions",
+        surface: "caption", module: { name: "@arckhe-hypit/caption-fine", version: "1" }, authoredId: "captions",
         outputPorts: [{ name: "schedule", ref: "captions.schedule", type: "FineCaptionSchedule" }, { name: "timing", ref: "captions.timing", type: "CaptionTiming" }],
         references: [{
           input: "document", name: "story.caption", ref: "story.caption", type: "CaptionDocument",

@@ -1,4 +1,4 @@
-# `@hypit/fishaudio-speech`
+# `@arckhe-hypit/fishaudio-speech`
 
 Exact model contracts and author Surfaces for Fish Audio Voice Design and Voice Clone.
 
@@ -9,11 +9,11 @@ The package owns two distinct speech operations:
 - `voice-clone` uses one accepted audio voice reference to create independent speech.
 
 It contains no API URL, credential, retry, queue or Fish Audio wire encoding. Those belong to a
-Runtime Endpoint such as `@hypit/provider-hypihub`. Both models return the shared
+Runtime Endpoint such as `@arckhe-hypit/provider-hypihub`. Both models return the shared
 `GeneratedAudioSet`; the author Surfaces expose its primary member as an ordinary audio Resource.
 
 ```xml
-<import as="fish" from="@hypit/fishaudio-speech@1"/>
+<import as="fish" from="@arckhe-hypit/fishaudio-speech@1"/>
 
 <fish:VoiceDesign id="host" speech={story.segment.voiceSample.speech}>
   A clear young woman with a grounded, confident conversational delivery.

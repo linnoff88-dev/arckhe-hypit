@@ -3,14 +3,14 @@ title: Conventions
 description: Naming, module boundaries, TypeScript configuration and wire data.
 ---
 
-These conventions describe work inside the Hypit repository. Project extensions use their owner's scope and the public `@hypit/hypit/*` SDK subpaths; see [Packages and Extension](./packages.md).
+These conventions describe work inside the Hypit repository. Project extensions use their owner's scope and the public `@arckhe-hypit/arckhe-hypit/*` SDK subpaths; see [Packages and Extension](./packages.md).
 
 ## Naming
 
 | Thing | Convention | Example |
 |---|---|---|
 | Package directory | kebab-case | `packages/narrative-speech-alignment/` |
-| Package name | `@hypit/` scope | `@hypit/narrative-speech-alignment` |
+| Package name | `@arckhe-hypit/` scope | `@arckhe-hypit/narrative-speech-alignment` |
 | Provider package | `provider-` prefix | `@studio/provider-images` |
 | TypeScript file | kebab-case | `align.ts` |
 | Exported type | PascalCase | `SpeechAlignment` |
@@ -20,7 +20,7 @@ These conventions describe work inside the Hypit repository. Project extensions 
 
 - A package declares its public entry points in `package.json` exports; `src/index.ts` is the usual workspace entry.
 - Internal modules use explicit `.js` extensions (NodeNext resolution).
-- Cross-package imports use `@hypit/*`, never relative paths across package boundaries.
+- Cross-package imports use `@arckhe-hypit/*`, never relative paths across package boundaries.
 - Circular production dependencies are forbidden.
 
 ## TypeScript configuration
@@ -48,7 +48,7 @@ Adding a package does not require changing the root TypeScript configuration.
   Module and Frontend interface versions.
 - npm or pnpm owns installed package versions and bytes. Hypit identities describe semantic
   Modules, Frontends, Fragments and implementations rather than pretending to hash an installed package.
-- Wire types are defined in `@hypit/protocol` and are immutable.
+- Wire types are defined in `@arckhe-hypit/protocol` and are immutable.
 - Nominal Types are owned by Modules, not registered in a central union.
 - Type schemas use JSON-compatible structures, not TypeScript interfaces.
 

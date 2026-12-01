@@ -3,12 +3,12 @@ import test from "node:test";
 import { mkdir, mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { sealComposition } from "@hypit/composition";
-import { compileHtmlProgram } from "@hypit/html-program";
-import { sealTimeline } from "@hypit/timeline";
+import { sealComposition } from "@arckhe-hypit/composition";
+import { compileHtmlProgram } from "@arckhe-hypit/html-program";
+import { sealTimeline } from "@arckhe-hypit/timeline";
 import { appendVisualClip, appendTimedMediaLayer, createMediaLayerSet, createVisualTrackSet,
   finalizeVisualTrack, projectVisualTrack, sealVisualClipSpec, sealMediaSampleLayerSpec,
-  sealVisualTrackHeader } from "@hypit/visual-track";
+  sealVisualTrackHeader } from "@arckhe-hypit/visual-track";
 import { projectProgramWindow } from "../../../test/temporal-fixture.js";
 import { MemoryResourceStore, ffmpegBytes, normalizeTestVideo, transparentVideoFixture, writeTestArtifact } from "../../../test/alpha-video-fixture.js";
 import sharp from "sharp";

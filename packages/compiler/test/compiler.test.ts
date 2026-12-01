@@ -15,39 +15,39 @@ import {
   Compiler,
   CompilerError,
   RunCompiler,
-} from "@hypit/compiler";
+} from "@arckhe-hypit/compiler";
 import {
   AuthorFrontendRegistry,
   sealGraphFragment,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 import type {
   AuthorSourceAssetRequest,
   AuthorSourceImport,
   AuthorSourceUnit,
-} from "@hypit/author";
+} from "@arckhe-hypit/author";
 import type {
   BlobRef,
   ModuleManifest,
   ModuleRef,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
-import { decodeSourceText } from "@hypit/source";
-import { resolveSelfDescribedTextSource, SourceHeaderError } from "@hypit/source/text";
+} from "@arckhe-hypit/protocol";
+import { decodeSourceText } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource, SourceHeaderError } from "@arckhe-hypit/source/text";
 import {
   RunFragmentRegistry,
   RunFrontendRegistry,
-} from "@hypit/run";
-import { runMarkupFrontend } from "@hypit/markup/run";
-import type { BlobAttachment, Workspace } from "@hypit/workspace";
-import { WorkspaceError } from "@hypit/workspace";
+} from "@arckhe-hypit/run";
+import { runMarkupFrontend } from "@arckhe-hypit/markup/run";
+import type { BlobAttachment, Workspace } from "@arckhe-hypit/workspace";
+import { WorkspaceError } from "@arckhe-hypit/workspace";
 import {
   createMarkupAuthorFrontend,
   MarkupSurfaceRegistry,
-} from "@hypit/markup";
-import { NodeFilesystemWorkspace } from "@hypit/workspace/node";
+} from "@arckhe-hypit/markup";
+import { NodeFilesystemWorkspace } from "@arckhe-hypit/workspace/node";
 
-const rawSourceAdapter = (unit: import("@hypit/source").SourceUnit) => ({ unit, frontend: "test.frontend@1" });
+const rawSourceAdapter = (unit: import("@arckhe-hypit/source").SourceUnit) => ({ unit, frontend: "test.frontend@1" });
 
 function emptyManifest(name: string, version = "1"): ModuleManifest {
   return {
@@ -346,7 +346,7 @@ async function readAttachment(attachment: BlobAttachment | undefined): Promise<U
 test("Node Compiler discovers real imports and emits a named public Author Graph export", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-compiler-node-"));
   const file = join(root, "main.svml");
-  await writeFile(file, `<?svml using="@hypit/markup@1"?>
+  await writeFile(file, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <lab:Result id="hello"/>
@@ -362,7 +362,7 @@ test("Node Compiler discovers real imports and emits a named public Author Graph
 
 test("the self-described text adapter requires a Header and ignores the filename suffix", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-self-described-source-"));
-  const text = `<?svml using="@hypit/markup@1"?>
+  const text = `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <lab:Result id="hello"/>
@@ -389,13 +389,13 @@ test("Run-only Fragment modules extend the execution closure without polluting t
   const unused = emptyManifest("example.unused-video-feature");
   const authorFile = join(root, "main.svml");
   const runFile = join(root, "build.svrun");
-  await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+  await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <import as="unused" from="example.unused-video-feature@1"/>
     <lab:Result id="hello"/>
   </svml>`, "utf8");
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <import from="@example/preview" as="preview"/>
@@ -436,12 +436,12 @@ test("static Run checking accepts a future BuildRecord without opening project R
   const root = await mkdtemp(join(tmpdir(), "hypit-future-build-record-"));
   const authorFile = join(root, "main.svml");
   const runFile = join(root, "reuse.svrun");
-  await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+  await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <lab:Result id="hello"/>
   </svml>`, "utf8");
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <target output="hello.result"/>
@@ -468,13 +468,13 @@ test("static Run checking accepts a future BuildRecord without opening project R
     /requires a project Result Store/u,
   );
 
-  await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+  await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <lab:Result id="hello"/><lab:Result id="unused-history"/>
     <lab:Result id="unused-value"/><lab:Result id="unused-file"/>
   </svml>`, "utf8");
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <target output="hello.result"/>
@@ -492,7 +492,7 @@ test("static Run checking accepts a future BuildRecord without opening project R
 
   await writeFile(join(root, "selected-value.json"), JSON.stringify({ kind: "inline", value: "ready" }), "utf8");
   await writeFile(join(root, "selected-file.mp4"), new Uint8Array([1, 2, 3]));
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <target output="unused-value.result"/><target output="unused-file.result"/>
@@ -510,12 +510,12 @@ test("a historical Output is materialized only when a selected Producer consumes
   const root = await mkdtemp(join(tmpdir(), "hypit-consumed-build-record-"));
   const authorFile = join(root, "main.svml");
   const runFile = join(root, "reuse.svrun");
-  await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+  await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="lab" from="example.compiler-lab@1"/>
     <lab:Result id="source"/><lab:Result id="final"/>
   </svml>`, "utf8");
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <import from="@example/preview" as="preview"/>
@@ -576,7 +576,7 @@ test("source assets become graph values and a Host transfer bundle without closu
   const root = await mkdtemp(join(tmpdir(), "hypit-source-assets-"));
   const file = join(root, "main.svml");
   const asset = join(root, "reference.bin");
-  await writeFile(file, `<?svml using="@hypit/markup@1"?>
+  await writeFile(file, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="asset" from="example.asset-lab@1"/>
     <asset:Asset id="reference" src="./reference.bin"/>
@@ -596,7 +596,7 @@ test("source assets become graph values and a Host transfer bundle without closu
 test("an installed package Surface can contribute embedded bytes without an author file or network", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-embedded-assets-"));
   const file = join(root, "main.svml");
-  await writeFile(file, `<?svml using="@hypit/markup@1"?>
+  await writeFile(file, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="asset" from="example.asset-lab@1"/>
     <asset:Asset id="embedded" src="package:example.asset-lab/embedded.bin"/>
@@ -615,14 +615,14 @@ test("Run compilation retains embedded Author attachments for later Runtime stag
   const root = await mkdtemp(join(tmpdir(), "hypit-run-author-attachments-"));
   const authorFile = join(root, "main.svml");
   const runFile = join(root, "build.svrun");
-  await writeFile(authorFile, `<?svml using="@hypit/markup@1"?>
+  await writeFile(authorFile, `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="asset" from="example.asset-lab@1"/>
     <import as="lab" from="example.compiler-lab@1"/>
     <asset:Asset id="embedded" src="package:example.asset-lab/embedded.bin"/>
     <lab:Result id="hello"/>
   </svml>`, "utf8");
-  await writeFile(runFile, `<?svml using="@hypit/markup/run@1"?>
+  await writeFile(runFile, `<?svml using="@arckhe-hypit/markup/run@1"?>
   <svrun version="1">
     <author source="./main.svml"/>
     <target output="hello.result"/>
@@ -771,7 +771,7 @@ test("a Host-resolved Source keeps relative imports inside its own read boundary
 test("filesystem and in-memory Workspaces load identical asset bytes", async () => {
   const root = await mkdtemp(join(tmpdir(), "hypit-workspace-equivalence-"));
   const file = join(root, "main.svml");
-  const source = `<?svml using="@hypit/markup@1"?>
+  const source = `<?svml using="@arckhe-hypit/markup@1"?>
   <svml>
     <import as="asset" from="example.asset-lab@1"/>
     <asset:Asset id="reference" src="./reference.bin"/>

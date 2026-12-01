@@ -1,4 +1,4 @@
-import type { StudioEditHandle, StudioTemporalDomainAnchor, StudioTemporalDomainEditTarget, StudioTemporalInstantProjection } from "@hypit/studio-companion";
+import type { StudioEditHandle, StudioTemporalDomainAnchor, StudioTemporalDomainEditTarget, StudioTemporalInstantProjection } from "@arckhe-hypit/studio-companion";
 
 export type DomainTarget = StudioTemporalDomainEditTarget;
 

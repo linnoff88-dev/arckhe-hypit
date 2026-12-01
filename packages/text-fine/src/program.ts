@@ -1,18 +1,18 @@
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 import {
   assertSpatialFrame,
   assertSpatialPath,
   assertSpatialPoint,
   resolveContentFit,
-} from "@hypit/spatial";
-import type { SpatialFrame, SpatialPath, SpatialPoint } from "@hypit/spatial";
-import { assertTemporalWindowFor } from "@hypit/temporal";
-import type { TemporalWindow } from "@hypit/temporal";
+} from "@arckhe-hypit/spatial";
+import type { SpatialFrame, SpatialPath, SpatialPoint } from "@arckhe-hypit/spatial";
+import { assertTemporalWindowFor } from "@arckhe-hypit/temporal";
+import type { TemporalWindow } from "@arckhe-hypit/temporal";
 import {
   assertVisualTrackIdentity,
   sealVisualTrack,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import type {
   VisualElement,
   VisualPathTextElement,
@@ -20,12 +20,12 @@ import type {
   VisualTextElement,
   VisualTextFlowElement,
   VisualTrack,
-} from "@hypit/composition";
-import { assertCompositableSurfaceRef } from "@hypit/media";
-import type { CompositableSurfaceRef } from "@hypit/media";
-import { canonicalize } from "@hypit/hypit/protocol";
-import { verifyText } from "@hypit/hypit/text";
-import type { Text } from "@hypit/hypit/text";
+} from "@arckhe-hypit/composition";
+import { assertCompositableSurfaceRef } from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef } from "@arckhe-hypit/media";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { verifyText } from "@arckhe-hypit/arckhe-hypit/text";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 
 import type {
   FineTextOccurrence,

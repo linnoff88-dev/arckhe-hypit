@@ -3,17 +3,17 @@ import { installPortraitInset } from "./portrait-inset.js";
 import { installReframe } from "./reframe.js";
 import { installPullback } from "./pullback.js";
 import { installPresenter } from "./presenter.js";
-import { createAdmissionPackageFacet } from "@hypit/hypit/admission";
-import { createProducerPackageFacet } from "@hypit/hypit/producer";
-import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@hypit/hypit/markup";
-import { canonicalize, sameType } from "@hypit/hypit/protocol";
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { compositionTypes } from "@hypit/composition";
-import { mediaTypes } from "@hypit/media";
-import { timelineTypes } from "@hypit/timeline";
-import { spatialTypes } from "@hypit/spatial";
-import { temporalTypes } from "@hypit/temporal";
-import { visualTrackModuleRef } from "@hypit/visual-track";
+import { createAdmissionPackageFacet } from "@arckhe-hypit/arckhe-hypit/admission";
+import { createProducerPackageFacet } from "@arckhe-hypit/arckhe-hypit/producer";
+import { assertAttributes, assertEmptyElement, createMarkupSurfaceFacet, textAttribute } from "@arckhe-hypit/arckhe-hypit/markup";
+import { canonicalize, sameType } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { visualTrackModuleRef } from "@arckhe-hypit/visual-track";
 import {
   resolveTemporalWindowReference,
   resolveTemporalInstantReference,
@@ -21,7 +21,7 @@ import {
   temporalWindowAttributeNames,
   temporalWindowAttributeVocabulary,
   temporalContextAttributeVocabulary,
-} from "@hypit/temporal/markup";
+} from "@arckhe-hypit/temporal/markup";
 import { renderTitle, renderTimer, renderFlag, renderStage, renderVeil } from "./render.js";
 import { module, defaults } from "./definition.js";
 import { studioFacet } from "./studio.js";

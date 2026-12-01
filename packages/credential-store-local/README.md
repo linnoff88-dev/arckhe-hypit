@@ -1,4 +1,4 @@
-# `@hypit/credential-store-local`
+# `@arckhe-hypit/credential-store-local`
 
 The writable CredentialStore for the machine running Hypit. It owns references filed under
 `{ store: "local", key }`.
@@ -10,7 +10,7 @@ components.
 ```json
 {
   "credentials": {
-    "local": { "use": "@hypit/credential-store-local" }
+    "local": { "use": "@arckhe-hypit/credential-store-local" }
   }
 }
 ```
@@ -22,7 +22,7 @@ that exceed Credential Locker's 512-character password limit:
 {
   "credentials": {
     "local": {
-      "use": "@hypit/credential-store-local",
+      "use": "@arckhe-hypit/credential-store-local",
       "config": { "backend": "file", "path": "credentials" }
     }
   }
@@ -33,5 +33,5 @@ that exceed Credential Locker's 512-character password limit:
 their owner. `service` optionally changes the macOS/Windows locker service name. Setting
 `backend: "system"` requires macOS or Windows and fails instead of silently switching storage.
 
-Use `@hypit/credential-store-env` when the deployment environment, rather than Hypit, owns a
+Use `@arckhe-hypit/credential-store-env` when the deployment environment, rather than Hypit, owns a
 read-only secret.

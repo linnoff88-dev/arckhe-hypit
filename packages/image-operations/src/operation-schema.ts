@@ -1,4 +1,4 @@
-import type { ValueSchema } from "@hypit/hypit/protocol";
+import type { ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 const number = (minimum?: number, maximum?: number): ValueSchema => ({
   kind: "number", ...(minimum === undefined ? {} : { minimum }), ...(maximum === undefined ? {} : { maximum }),

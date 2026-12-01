@@ -11,9 +11,9 @@ import type {
   StoredValue,
   TypeRef,
   TypedRecord,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
-import { canonicalize } from "@hypit/protocol";
+import { canonicalize } from "@arckhe-hypit/protocol";
 import { invariant } from "./error.js";
 import { resolveProducer, verifyRecordStructure } from "./link.js";
 import { producerKey, sameType, typeKey } from "./reference.js";

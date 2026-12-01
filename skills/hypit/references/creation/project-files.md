@@ -74,7 +74,7 @@ For example, `hypit check authors/main.svml --asset-root /path/to/shared-media` 
 referenced shared media. Keep the same relevant boundaries for subsequent commands. An ordinary
 project uses its own package installation. Embedded Core comes from the selected Distribution;
 product-selected default packages are ordinary dependencies installed with it. Independently
-distributed project packages, including `@hypit/*` packages, remain ordinary project dependencies.
+distributed project packages, including `@arckhe-hypit/*` packages, remain ordinary project dependencies.
 [Distribution](../environment/distribution.md) explains locating that executable,
 and [component vocabulary](../production/vocabulary.md#let-ordinary-package-management-own-distribution)
 explains installing project packages.
@@ -192,7 +192,7 @@ authored work and the produced values that its Runs select:
 - the intended Runtime configuration, with account access configured on the receiving machine through
   its own Credential Store.
 
-For the default filesystem repository, preserving `.hypit/results/` intact with the project is the
+For the default filesystem repository, preserving `.arckhe-hypit/results/` intact with the project is the
 straightforward handoff. Include the hidden directory and keep its date/Build subdirectories. Some
 Results forward an Output to its original owning Build, so copying only the latest Build directory
 can omit media still in use. Archive or migrate completed Results explicitly when they should live

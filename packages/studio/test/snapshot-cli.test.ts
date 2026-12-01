@@ -4,9 +4,9 @@ import { mkdtemp, readFile, readdir, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import sharp from "sharp";
-import { canonicalize } from "@hypit/protocol";
-import { verifyHtmlFrameRequest } from "@hypit/html-program";
-import type { CliApplicationContext, CliRuntimeHost } from "@hypit/cli";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import { verifyHtmlFrameRequest } from "@arckhe-hypit/html-program";
+import type { CliApplicationContext, CliRuntimeHost } from "@arckhe-hypit/cli";
 import { runSnapshotCli, studioDocumentUrl } from "../src/snapshot-cli.js";
 
 test("snapshot --studio requires an absolute HTTP URL", () => {

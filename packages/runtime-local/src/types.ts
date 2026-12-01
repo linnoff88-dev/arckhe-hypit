@@ -1,14 +1,14 @@
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { Awaitable, ProducerPackage } from "@hypit/hypit/producer";
-import type { EndpointInstance } from "@hypit/hypit/endpoint";
-import type { LoadedPackage } from "@hypit/hypit/loader";
-import type { BuildResultRepository } from "@hypit/hypit/result";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { Awaitable, ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { EndpointInstance } from "@arckhe-hypit/arckhe-hypit/endpoint";
+import type { LoadedPackage } from "@arckhe-hypit/arckhe-hypit/loader";
+import type { BuildResultRepository } from "@arckhe-hypit/arckhe-hypit/result";
 import type {
   ResourceStore,
   BuildStore,
   CredentialStore,
   OperationStore,
-} from "@hypit/hypit/runtime";
+} from "@arckhe-hypit/arckhe-hypit/runtime";
 import type { BuildCatalog } from "./catalog.js";
 import type { BuildCompletion, BuildExecutionStore, BuildExecutionSnapshot, BuildResultRepositoryLocation } from "./execution.js";
 import type {
@@ -27,14 +27,14 @@ type BuildResultRepositoryOpened = {
 export type CreateLocalRuntimeOptions = {
   /** Already assigned by the local coordinator. Embeddings omit this and start fresh work. */
   readonly executionBuild?: string;
-  readonly executionContext?: import("@hypit/hypit/protocol").CanonicalValue;
+  readonly executionContext?: import("@arckhe-hypit/arckhe-hypit/protocol").CanonicalValue;
   readonly executionLogs?: import("./log.js").LocalExecutionLogs;
   readonly buildStore: BuildStore;
   /** Host presentation metadata only; never part of Core state. */
   readonly buildCatalog: BuildCatalog;
   readonly operationStore: OperationStore;
   /** Durable receipt boundary: one immediate Command is never invoked twice for one Build. */
-  readonly commandExecutionStore: import("@hypit/hypit/runtime").CommandExecutionStore;
+  readonly commandExecutionStore: import("@arckhe-hypit/arckhe-hypit/runtime").CommandExecutionStore;
   readonly executionStore: BuildExecutionStore;
   readonly removeActiveBuild: (build: string) => Awaitable<BuildCompletion>;
   /** Atomic submission boundary: external preparation is never a claimable partial Build. */
@@ -61,7 +61,7 @@ export type CreateLocalRuntimeOptions = {
 export type CreateLocalRuntimeControlOptions = {
   readonly executionLogs?: import("./log.js").LocalExecutionLogs;
   readonly buildStore: BuildStore;
-  readonly commandExecutionStore: import("@hypit/hypit/runtime").CommandExecutionStore;
+  readonly commandExecutionStore: import("@arckhe-hypit/arckhe-hypit/runtime").CommandExecutionStore;
   readonly buildCatalog?: BuildCatalog;
   readonly operationStore: OperationStore;
   readonly executionStore: BuildExecutionStore;
@@ -74,7 +74,7 @@ export type CreateLocalResultWriterOptions = {
   readonly executionLogs?: import("./log.js").LocalExecutionLogs;
   readonly buildStore: BuildStore;
   readonly operationStore: OperationStore;
-  readonly commandExecutionStore: import("@hypit/hypit/runtime").CommandExecutionStore;
+  readonly commandExecutionStore: import("@arckhe-hypit/arckhe-hypit/runtime").CommandExecutionStore;
   readonly executionStore: BuildExecutionStore;
   readonly removeActiveBuild: (build: string) => Awaitable<BuildCompletion>;
   readonly submissionStore: import("./submission.js").PendingBuildStore;
@@ -105,7 +105,7 @@ export type LocalRuntimeControl = RuntimeHostControl;
 
 export type LocalResultWriter = RuntimeHostResultControl & {
   /** Incrementally accept public Outputs already completed during execution. */
-  sync(execution: BuildExecutionSnapshot, state: import("@hypit/hypit/protocol").BuildState): Promise<void>;
+  sync(execution: BuildExecutionSnapshot, state: import("@arckhe-hypit/arckhe-hypit/protocol").BuildState): Promise<void>;
   /** Persist the outcome just frozen by the execution Worker, then remove active Runtime state. */
   completeResult(execution: BuildExecutionSnapshot): Promise<BuildExecutionSnapshot | BuildCompletion>;
 };

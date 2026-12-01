@@ -12,7 +12,7 @@ import {
   serializeCaption,
   serializeDialogue,
   serializeSpeech,
-} from "@hypit/script";
+} from "@arckhe-hypit/script";
 
 test("Selection source edits relocate markers by 2M + 2N Anchor identity", () => {
   const source = "<one><HOST>@{focus} alpha beta @{/focus} gamma</one>\r\n<two><HOST>delta epsilon</two>";

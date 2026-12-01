@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/generation",
+  "name": "@arckhe-hypit/generation",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -12,21 +12,21 @@
     "activation": "./src/activation.ts"
   },
   "devDependencies": {
-    "@hypit/executor": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/author": "workspace:*",
-    "@hypit/blob": "workspace:*",
-    "@hypit/facet": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/text": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/executor": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/author": "workspace:*",
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/facet": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   }
 }

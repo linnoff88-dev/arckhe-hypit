@@ -1,9 +1,9 @@
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { ProducerPackage } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import type { LocalTemporalDomain, TemporalExtent, TemporalWindow } from "@hypit/temporal";
-import type { Clock, Timeline } from "@hypit/timeline";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerPackage } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { LocalTemporalDomain, TemporalExtent, TemporalWindow } from "@arckhe-hypit/temporal";
+import type { Clock, Timeline } from "@arckhe-hypit/timeline";
 
 import { timelineAuthorProducers } from "./manifest.js";
 import {

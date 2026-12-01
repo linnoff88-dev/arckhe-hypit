@@ -1,6 +1,6 @@
 import { relative, resolve, sep } from "node:path";
 
-import type { CanonicalValue } from "@hypit/protocol";
+import type { CanonicalValue } from "@arckhe-hypit/protocol";
 
 import type { OperationalMachineView } from "./machine-view.js";
 import { CliUsageError } from "./usage-error.js";
@@ -425,7 +425,7 @@ function renderRunCheck(
   return `${lines.join("\n")}\n`;
 }
 
-/** `@hypit/seedance@1#seedance-2-mini` → `@hypit/seedance#seedance-2-mini`; the module version is verbose detail. */
+/** `@arckhe-hypit/seedance@1#seedance-2-mini` → `@arckhe-hypit/seedance#seedance-2-mini`; the module version is verbose detail. */
 function capabilityLabel(name: string): string {
   return name.replace(/@[^@#]+#/u, "#");
 }

@@ -1,34 +1,34 @@
-import type { WorkspaceSession } from "@hypit/workspace";
+import type { WorkspaceSession } from "@arckhe-hypit/workspace";
 import {
   sliceExecution,
   defineBuild,
   materializeBuild,
   planBuild,
-} from "@hypit/kernel";
-import type { BuildCandidateSelection } from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
+import type { BuildCandidateSelection } from "@arckhe-hypit/kernel";
 import type {
   BlobAttachment,
-} from "@hypit/workspace";
+} from "@arckhe-hypit/workspace";
 import type {
   BuildDefinition,
   BuildState,
   StoredValue,
   TypeRef,
-} from "@hypit/protocol";
-import { sameType } from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
+import { sameType } from "@arckhe-hypit/protocol";
 import {
   collectRunModuleRequests,
   compileRunSource,
   resolveRunDocument,
   sealRunGraph,
-} from "@hypit/run";
+} from "@arckhe-hypit/run";
 import type {
   RunCompilation,
   RunFragmentRegistryLike,
   RunFrontendRegistryLike,
-} from "@hypit/run";
-import type { LinkedProgram } from "@hypit/protocol";
-import type { ResolvedSource, SourceUnit } from "@hypit/source";
+} from "@arckhe-hypit/run";
+import type { LinkedProgram } from "@arckhe-hypit/protocol";
+import type { ResolvedSource, SourceUnit } from "@arckhe-hypit/source";
 
 import type { CompiledAuthorSource } from "./compiler.js";
 import { mergeAttachments, Compiler } from "./compiler.js";

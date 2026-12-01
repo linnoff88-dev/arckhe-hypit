@@ -1,19 +1,19 @@
-import { blobTypes } from "@hypit/hypit/blob";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 import {
   generationPort,
   sealGenerationMediaBinding,
   sealGenerationRequestDraft,
-} from "@hypit/generation";
+} from "@arckhe-hypit/generation";
 import type {
   GenerationMediaPort,
   GenerationMediaRole,
   GenerationPortTable,
-} from "@hypit/generation";
-import { exactModelMediaInputNames, exactModelTextInputName } from "@hypit/generation/model";
-import type { ExactModelEndpoint, ExactModelMediaInput } from "@hypit/generation/model";
-import { textTypes, verifyText } from "@hypit/hypit/text";
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@hypit/hypit/markup";
+} from "@arckhe-hypit/generation";
+import { exactModelMediaInputNames, exactModelTextInputName } from "@arckhe-hypit/generation/model";
+import type { ExactModelEndpoint, ExactModelMediaInput } from "@arckhe-hypit/generation/model";
+import { textTypes, verifyText } from "@arckhe-hypit/arckhe-hypit/text";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { MarkupAttributeValue, StructuredElement, StructuredSurfaceHandler, SurfaceResolvedReference } from "@arckhe-hypit/arckhe-hypit/markup";
 
 import { createSeedanceAssembledGenerationFragment } from "./fragment.js";
 import { seedanceEndpoints, seedancePorts } from "./index.js";

@@ -1,12 +1,12 @@
-import type { Timeline } from "@hypit/timeline";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { ProducerPackage, ProducerHandlerContext } from "@hypit/hypit/producer";
-import type { AdmissionPackage } from "@hypit/hypit/admission";
-import type { StoredValue } from "@hypit/hypit/protocol";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { TemporalInstant } from "@hypit/temporal";
-import type { MediaLayerSet } from "@hypit/visual-track";
-import type { Text } from "@hypit/hypit/text";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { ProducerPackage, ProducerHandlerContext } from "@arckhe-hypit/arckhe-hypit/producer";
+import type { AdmissionPackage } from "@arckhe-hypit/arckhe-hypit/admission";
+import type { StoredValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { TemporalInstant } from "@arckhe-hypit/temporal";
+import type { MediaLayerSet } from "@arckhe-hypit/visual-track";
+import type { Text } from "@arckhe-hypit/arckhe-hypit/text";
 
 import { renderDepthStack } from "./lower.js";
 import { depthStackProducers, depthStackTypes } from "./manifest.js";

@@ -7,7 +7,7 @@ import test from "node:test";
 import { setTimeout as delay } from "node:timers/promises";
 
 import { verifyCompositableSurfaceFile } from "../src/surface-validation.js";
-import type { CompositableSurfaceRef } from "@hypit/media";
+import type { CompositableSurfaceRef } from "@arckhe-hypit/media";
 
 const hasMediaTools = spawnSync("ffmpeg", ["-version"], { stdio: "ignore", windowsHide: true }).status === 0
   && spawnSync("ffprobe", ["-version"], { stdio: "ignore", windowsHide: true }).status === 0;

@@ -5,13 +5,13 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createLocalWhisperXProvider, localWhisperXDefaults } from "./provider.js";
 import { localWhisperXProgram } from "./program.js";
 
 const localWhisperXRuntimeAdapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-whisperx-local",
+  use: "@arckhe-hypit/provider-whisperx-local",
   activate(context) {
     if (context.pool === undefined) throw new Error("WhisperX Provider Pool is required");
     const config = runtimeConfigObject(context.config, "local WhisperX");

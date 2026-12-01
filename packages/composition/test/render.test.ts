@@ -5,9 +5,9 @@ import { fixtureResource } from "../../../test/fixture-resource.js";
 import {
   assertCompositableSurfaceRef,
   assertFontArtifactRef,
-} from "@hypit/media";
-import type { CompositableSurfaceRef, FontArtifactRef } from "@hypit/media";
-import { sealTimeline } from "@hypit/timeline";
+} from "@arckhe-hypit/media";
+import type { CompositableSurfaceRef, FontArtifactRef } from "@arckhe-hypit/media";
+import { sealTimeline } from "@arckhe-hypit/timeline";
 import {
   assertCompositionIdentity,
   sealComposition,

@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { sealGenerationRequestDraft } from "@hypit/generation";
-import type { GenerationRequest } from "@hypit/generation";
-import { plannedExactModelRequest } from "@hypit/generation/model";
-import type { ExactModelEndpoint } from "@hypit/generation/model";
-import { canonicalize } from "@hypit/protocol";
-import type { BlobRef, BuildState, ProducerRef, StoredValue } from "@hypit/protocol";
+import { sealGenerationRequestDraft } from "@arckhe-hypit/generation";
+import type { GenerationRequest } from "@arckhe-hypit/generation";
+import { plannedExactModelRequest } from "@arckhe-hypit/generation/model";
+import type { ExactModelEndpoint } from "@arckhe-hypit/generation/model";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { BlobRef, BuildState, ProducerRef, StoredValue } from "@arckhe-hypit/protocol";
 import { fixtureResource } from "../../../test/fixture-resource.js";
 import {
   seedanceComponent, seedanceDefinition, seedanceEndpointsByModel, sealSeedanceRequest,

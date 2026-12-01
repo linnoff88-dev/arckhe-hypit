@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { timelineFrameSampleBoundary, timelineSampleFrames } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { timelineFrameSampleBoundary, timelineSampleFrames } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import {
   assertTemporalExtentClock,

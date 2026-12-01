@@ -1,22 +1,22 @@
-import { loadDiscoveredSourcePackages } from "@hypit/hypit/cli";
-import type { CliDistribution } from "@hypit/hypit/cli";
-import { producerPackagesFromFacets, registerProducerFacets } from "@hypit/hypit/producer";
-import { createResolvedClosure } from "@hypit/hypit/kernel";
-import { ProducerRegistry } from "@hypit/hypit/executor";
+import { loadDiscoveredSourcePackages } from "@arckhe-hypit/arckhe-hypit/cli";
+import type { CliDistribution } from "@arckhe-hypit/arckhe-hypit/cli";
+import { producerPackagesFromFacets, registerProducerFacets } from "@arckhe-hypit/arckhe-hypit/producer";
+import { createResolvedClosure } from "@arckhe-hypit/arckhe-hypit/kernel";
+import { ProducerRegistry } from "@arckhe-hypit/arckhe-hypit/executor";
 import {
   AuthorFrontendRegistry,
   installAuthorFrontendFacets,
-} from "@hypit/hypit/author";
+} from "@arckhe-hypit/arckhe-hypit/author";
 import {
   createMarkupAuthorFrontend,
   installMarkupSurfaceFacets,
   MarkupSurfaceRegistry,
-} from "@hypit/hypit/markup";
-import type { MarkupSurfaceRegistryLike } from "@hypit/hypit/markup";
-import type { LoadedPackage, PackageContribution } from "@hypit/hypit/loader";
-import { ModulePackageRegistry, Compiler } from "@hypit/hypit/compiler";
-import type { ModuleRef, ResolvedModuleClosure } from "@hypit/hypit/protocol";
-import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@hypit/hypit/admission";
+} from "@arckhe-hypit/arckhe-hypit/markup";
+import type { MarkupSurfaceRegistryLike } from "@arckhe-hypit/arckhe-hypit/markup";
+import type { LoadedPackage, PackageContribution } from "@arckhe-hypit/arckhe-hypit/loader";
+import { ModulePackageRegistry, Compiler } from "@arckhe-hypit/arckhe-hypit/compiler";
+import type { ModuleRef, ResolvedModuleClosure } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { admissionPackagesFromFacets, registerTypeValidatorFacets, TypeValidatorRegistry } from "@arckhe-hypit/arckhe-hypit/admission";
 
 export type StudioDomain = {
   readonly packages: readonly LoadedPackage[];

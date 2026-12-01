@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assertMappingCoversPorts } from "@hypit/generation";
-import type { BlobRef, CanonicalValue } from "@hypit/protocol";
-import { minimaxH3Ports, sealMinimaxH3Request } from "@hypit/minimax-h3";
-import { seedancePorts, sealSeedanceRequest } from "@hypit/seedance";
-import { seedream5LitePorts, sealSeedreamRequest } from "@hypit/seedream";
+import { assertMappingCoversPorts } from "@arckhe-hypit/generation";
+import type { BlobRef, CanonicalValue } from "@arckhe-hypit/protocol";
+import { minimaxH3Ports, sealMinimaxH3Request } from "@arckhe-hypit/minimax-h3";
+import { seedancePorts, sealSeedanceRequest } from "@arckhe-hypit/seedance";
+import { seedream5LitePorts, sealSeedreamRequest } from "@arckhe-hypit/seedream";
 
 import { tokenDanceMappings } from "../src/mapping.js";
 import { tokenDanceRouteForCapability } from "../src/routes.js";
 
 const image: BlobRef = { kind: "blob", resource: "res_td_1", size: 3, mediaType: "image/png" };
 const resolve = async () => "data:image/png;base64,AQID";
-const SEEDANCE = { name: "@hypit/seedance", version: "1" };
+const SEEDANCE = { name: "@arckhe-hypit/seedance", version: "1" };
 const route = (module: { name: string; version: string }, name: string) => tokenDanceRouteForCapability({ module, name })!;
 
 test("every TokenDance mapping covers its model's ports", () => {
@@ -41,7 +41,7 @@ test("Seedream quality and ratio select the Ark pixel size", async () => {
   const request = sealSeedreamRequest({
     prompt: ["a cup"], aspectRatio: ["9:16"], quality: ["ultra"], outputFormat: ["png"], nsfwCheck: [true],
   });
-  const body = await route({ name: "@hypit/seedream", version: "1" }, "seedream-5-lite").prepare(request as unknown as CanonicalValue).compile(resolve);
+  const body = await route({ name: "@arckhe-hypit/seedream", version: "1" }, "seedream-5-lite").prepare(request as unknown as CanonicalValue).compile(resolve);
   assert.deepEqual(body, {
     model: "seedream-5.0-lite", prompt: "a cup", size: "3040x5504", output_format: "png", response_format: "url", watermark: false,
   });
@@ -49,7 +49,7 @@ test("Seedream quality and ratio select the Ark pixel size", async () => {
 
 test("MiniMax text-to-video without an aspect ratio is reported unsupported", () => {
   const request = sealMinimaxH3Request({ prompt: ["a kite"], duration: [5] });
-  const minimax = route({ name: "@hypit/minimax-h3", version: "1" }, "minimax-h3");
+  const minimax = route({ name: "@arckhe-hypit/minimax-h3", version: "1" }, "minimax-h3");
   const support = minimax.supports({ capability: minimax.capability, returns: minimax.returns, constraints: request as unknown as CanonicalValue });
   assert.equal(support.status, "unsupported");
 });

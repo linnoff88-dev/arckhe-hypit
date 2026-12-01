@@ -1,10 +1,10 @@
-import { compositionDependency, compositionTypes } from "@hypit/composition";
-import { htmlProgramModuleRef, htmlProgramSchema } from "@hypit/html-program";
-import { audioProgramPlanSchema, mediaOperationsModuleRef } from "@hypit/media-operations";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
-import type { ModuleManifest, ValueSchema } from "@hypit/hypit/protocol";
+import { compositionDependency, compositionTypes } from "@arckhe-hypit/composition";
+import { htmlProgramModuleRef, htmlProgramSchema } from "@arckhe-hypit/html-program";
+import { audioProgramPlanSchema, mediaOperationsModuleRef } from "@arckhe-hypit/media-operations";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
+import type { ModuleManifest, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const htmlDocumentModuleRef = { name: "@hypit/html-document", version: "1" } as const;
+export const htmlDocumentModuleRef = { name: "@arckhe-hypit/html-document", version: "1" } as const;
 export const htmlDocumentTypes = { document: { module: htmlDocumentModuleRef, name: "HtmlDocument" } } as const;
 export const htmlDocumentProducers = { compile: { module: htmlDocumentModuleRef, name: "compile-document" } } as const;
 export const htmlDocumentSchema: ValueSchema = {

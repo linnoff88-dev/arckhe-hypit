@@ -1,22 +1,22 @@
-# `@hypit/media-local`
+# `@arckhe-hypit/media-local`
 
 Trusted local ffprobe/ffmpeg owner. It exposes the same concrete local-media behavior through three
 orthogonal ports:
 
-- a Provider port implements `@hypit/media-operations` Needs against a Build's ResourceStore;
+- a Provider port implements `@arckhe-hypit/media-operations` Needs against a Build's ResourceStore;
 - a file port inspects or creates files explicitly named by an authoring tool;
-- `@hypit/media-local/cli` presents that file port as `hypit media`.
+- `@arckhe-hypit/media-local/cli` presents that file port as `hypit media`.
 
 The Provider is Runtime configuration and is never imported by author `.svml`. The file and CLI ports
 do not manufacture a Graph, Build, Result or Runtime state.
 
 This Provider owns its FFmpeg commands, media inspection, animated-WebP handling and audio-program
 execution. They are implementation details of this machine executor, not a shared domain package or
-a root `@hypit/hypit` facade. Another Provider implements the same Needs against the public operation
+a root `@arckhe-hypit/hypit` facade. Another Provider implements the same Needs against the public operation
 contracts rather than importing this Provider's process code.
 
 The local process runner is shared by the Provider and file ports, so bounds, shell avoidance and
-failure reporting do not fork into two executors. Domain contracts remain in `@hypit/media-operations`;
+failure reporting do not fork into two executors. Domain contracts remain in `@arckhe-hypit/media-operations`;
 paths, subprocesses and ffprobe output remain here.
 
 ## File authoring and inspection
@@ -30,7 +30,7 @@ hypit media tiles reference.mp4 --ranges notes/ranges.json --to notes/grids
 hypit media boundaries reference.mp4
 ```
 
-Network acquisition is not a media-execution operation. `@hypit/yt-dlp/cli` owns
+Network acquisition is not a media-execution operation. `@arckhe-hypit/yt-dlp/cli` owns
 `hypit download`; the resulting file becomes an ordinary input to these commands.
 
 Frame extraction, native-PTS sequences and labelled grids are evidence about a source media clock.
@@ -40,11 +40,11 @@ They therefore live beside the decoder that establishes that clock. `HtmlProgram
 
 `tile` and `tiles` use the same grid-layout helper exported for Studio snapshot presentation. Reusing
 that pure layout does not transfer frame acquisition or Runtime authority. Transcript-aware ranges
-consume `hypit.transcript@1`; parsing and phrase matching are owned by `@hypit/speech-evidence`, while
+consume `hypit.transcript@1`; parsing and phrase matching are owned by `@arckhe-hypit/speech-evidence`, while
 this package only joins those ranges to file decoding.
 
 ```ts
-import { createLocalMediaProvider } from "@hypit/media-local";
+import { createLocalMediaProvider } from "@arckhe-hypit/media-local";
 
 const media = createLocalMediaProvider({ instance: "media.local", defaultConcurrency: 1 });
 ```

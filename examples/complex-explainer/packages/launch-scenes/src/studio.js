@@ -1,5 +1,5 @@
-import { compositionTypes } from "@hypit/composition";
-import { textLayer, temporalLineageFor } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { textLayer, temporalLineageFor } from "@arckhe-hypit/studio-companion";
 const fields = {
   PosterTitle: [
     ["text", "Title", "text"],

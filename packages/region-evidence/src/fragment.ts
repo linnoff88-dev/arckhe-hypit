@@ -1,7 +1,7 @@
-import { sealGraphFragment } from "@hypit/hypit/author";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { timelineTypes } from "@hypit/timeline";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 import { regionEvidenceProducers, regionEvidenceTypes } from "./manifest.js";
 

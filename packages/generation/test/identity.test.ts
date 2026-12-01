@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { MemoryResourceStore } from "@hypit/executor";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { MemoryResourceStore } from "@arckhe-hypit/executor";
 import {
   generationComponent,
   generationProducers,
@@ -12,8 +12,8 @@ import {
   sealGeneratedVideoSet,
   verifyGeneratedImageSet,
   verifyGeneratedAudioSet,
-} from "@hypit/generation";
-import { TypeValidatorRegistry } from "@hypit/admission";
+} from "@arckhe-hypit/generation";
+import { TypeValidatorRegistry } from "@arckhe-hypit/admission";
 
 test("generated media validators bind artifacts and result contents", async () => {
   const store = new MemoryResourceStore();

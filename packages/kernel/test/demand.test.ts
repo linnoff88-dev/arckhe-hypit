@@ -11,7 +11,7 @@ import {
   sealCompiledGraph,
   sealRecord,
   start,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import type {
   BuildRequest,
   BuildState,
@@ -27,7 +27,7 @@ import type {
   ProducerRef,
   Satisfaction,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 const moduleRef = { name: "example.kernel-demand", version: "0.0.0" } as const;
 const types = {

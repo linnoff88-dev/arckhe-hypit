@@ -1,7 +1,7 @@
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/protocol";
-import { recipeType } from "@hypit/recipe";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/protocol";
+import { recipeType } from "@arckhe-hypit/recipe";
 
-export const textModuleRef = { name: "@hypit/text", version: "1" } as const;
+export const textModuleRef = { name: "@arckhe-hypit/text", version: "1" } as const;
 
 export const textTypes = {
   text: { module: textModuleRef, name: "Text" },

@@ -1,4 +1,4 @@
-# `@hypit/atomic-file`
+# `@arckhe-hypit/atomic-file`
 
 Node filesystem operations shared by file-backed adapters. This package has no knowledge of
 credentials, Build Results, Runtime or repository formats.

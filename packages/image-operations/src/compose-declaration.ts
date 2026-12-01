@@ -1,5 +1,5 @@
-import { blobTypes } from "@hypit/hypit/blob";
-import { spatialTypes } from "@hypit/spatial";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { spatialTypes } from "@arckhe-hypit/spatial";
 
 import { imageComposeTypes } from "./refs.js";
 

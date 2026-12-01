@@ -4,11 +4,11 @@ import {
   generationTypes,
   sealGeneratedImageSet,
   sealGeneratedVideoSet,
-} from "@hypit/generation";
-import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@hypit/generation";
-import { canonicalize } from "@hypit/hypit/protocol";
-import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@hypit/hypit/protocol";
-import type { EndpointRequest, EndpointSupport } from "@hypit/hypit/endpoint";
+} from "@arckhe-hypit/generation";
+import type { GenerationArtifactUrlResolver, GenerationRequest, GenerationWireMapping } from "@arckhe-hypit/generation";
+import { canonicalize } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { BlobRef, CapabilityRef, CanonicalValue, StoredValue, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import type { EndpointRequest, EndpointSupport } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import { tokenDanceMappings } from "./mapping.js";
 
 /** Which TokenDance protocol a capability submits through. */
@@ -71,20 +71,20 @@ const SEEDREAM_SIZES: Readonly<Record<string, Readonly<Record<string, string>>>>
 
 function rejection(mapping: GenerationWireMapping, request: GenerationRequest): string | undefined {
   const ratio = scalar(request, "aspectRatio");
-  if (mapping.capability.module.name === "@hypit/seedance") {
+  if (mapping.capability.module.name === "@arckhe-hypit/seedance") {
     if (mapping.capability.name === "seedance-2.5" && present(request, "firstFrame") && ratio !== "adaptive") {
       return `Seedance 2.5 frame mode on TokenDance takes only aspect-ratio adaptive, not ${String(ratio)}`;
     }
     return undefined;
   }
-  if (mapping.capability.module.name === "@hypit/seedream") {
+  if (mapping.capability.module.name === "@arckhe-hypit/seedream") {
     const quality = String(scalar(request, "quality"));
     if (SEEDREAM_SIZES[quality]?.[String(ratio)] === undefined) {
       return `TokenDance Seedream 5.0 lite has no size for quality ${quality} at ${String(ratio)}`;
     }
     return undefined;
   }
-  if (mapping.capability.module.name === "@hypit/minimax-h3") {
+  if (mapping.capability.module.name === "@arckhe-hypit/minimax-h3") {
     const hasMedia = ["referenceImage", "referenceVideo", "referenceAudio", "firstFrame", "lastFrame"]
       .some((port) => present(request, port));
     if (!hasMedia && (ratio === undefined || ratio === "adaptive")) {
@@ -152,7 +152,7 @@ function capabilityKey(capability: CapabilityRef): string {
 }
 
 export const tokenDanceRoutes: readonly TokenDanceRoute[] = tokenDanceMappings.map((mapping) => {
-  const protocol: TokenDanceProtocol = mapping.capability.module.name === "@hypit/minimax-h3" ? "minimax-video"
+  const protocol: TokenDanceProtocol = mapping.capability.module.name === "@arckhe-hypit/minimax-h3" ? "minimax-video"
     : mapping.result === "image" ? "ark-image" : "ark-video";
   const body = protocol === "ark-video" ? arkVideoBody : protocol === "ark-image" ? arkImageBody : minimaxVideoBody;
   return {

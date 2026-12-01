@@ -1,4 +1,4 @@
-# `@hypit/source`
+# `@arckhe-hypit/source`
 
 The byte-oriented Source contract shared by Author and Run compilation.
 
@@ -6,11 +6,11 @@ The byte-oriented Source contract shared by Author and Run compilation.
 bytes with the exact trusted Frontend selected by the caller, Workspace mount or package Source
 export. Source itself never guesses from a suffix or body and has no default parser.
 
-`@hypit/source/text` is the optional adapter used by Hypit's self-described UTF-8 author files. It
+`@arckhe-hypit/source/text` is the optional adapter used by Hypit's self-described UTF-8 author files. It
 recognizes one bounded Header such as:
 
 ```xml
-<?svml using="@hypit/markup@1"?>
+<?svml using="@arckhe-hypit/markup@1"?>
 ```
 
 The adapter masks the Header while preserving UTF-16 offsets and line breaks. Other Workspaces can

@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { registerTypeValidatorFacets } from "@hypit/admission";
-import { createResolvedClosure, sealBuildRequest, start } from "@hypit/kernel";
-import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@hypit/author";
-import { compileSourceClosure } from "@hypit/compiler";
-import type { ResolvedSource } from "@hypit/source";
-import { resolveSelfDescribedTextSource } from "@hypit/source/text";
+import { registerTypeValidatorFacets } from "@arckhe-hypit/admission";
+import { createResolvedClosure, sealBuildRequest, start } from "@arckhe-hypit/kernel";
+import { AuthorFrontendRegistry, resolveCompiledSourceExport } from "@arckhe-hypit/author";
+import { compileSourceClosure } from "@arckhe-hypit/compiler";
+import type { ResolvedSource } from "@arckhe-hypit/source";
+import { resolveSelfDescribedTextSource } from "@arckhe-hypit/source/text";
 import {
   MarkupSurfaceRegistry,
   createMarkupAuthorFrontend,
-} from "@hypit/markup";
-import { createRecordAdmitter, TypeValidatorRegistry } from "@hypit/admission";
+} from "@arckhe-hypit/markup";
+import { createRecordAdmitter, TypeValidatorRegistry } from "@arckhe-hypit/admission";
 
 import {
   anchoredFrame,
@@ -211,7 +211,7 @@ test("SpatialPath is typed geometry and rejects an empty or stateful command str
 });
 
 function source(text: string): ResolvedSource {
-  return resolveSelfDescribedTextSource({ id: "/project/main.svml", name: "main.svml", text: `<?svml using="@hypit/markup@1"?>\n${text}` });
+  return resolveSelfDescribedTextSource({ id: "/project/main.svml", name: "main.svml", text: `<?svml using="@arckhe-hypit/markup@1"?>\n${text}` });
 }
 
 test("self-described Spatial Surfaces produce explicit static geometry", async () => {
@@ -235,7 +235,7 @@ test("self-described Spatial Surfaces produce explicit static geometry", async (
   registerTypeValidatorFacets(validators, spatialComponent.validators ?? []);
   const compiled = await compileSourceClosure({
     entry: source(`<svml>
-      <import as="space" from="@hypit/spatial@1"/>
+      <import as="space" from="@arckhe-hypit/spatial@1"/>
       <space:Canvas id="vertical" width="1080" height="1920"/>
       <space:Point id="headline-origin" x="120" y="280"/>
       <space:Path id="headline-path">

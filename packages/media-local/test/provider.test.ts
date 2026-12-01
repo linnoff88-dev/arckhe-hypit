@@ -3,26 +3,26 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { blobTypes } from "@hypit/blob";
-import { mediaTypes, sealTimelineVisual, sealTimelineAudio, synchronizedMediaSampleFrames, verifyMediaInspection, verifyMuxedMedia, verifySynchronizedMedia, verifyTimelineAudio } from "@hypit/media";
-import type { MediaAudioStream, MediaInspection, MuxedMedia, SynchronizedMedia, TimelineAudio } from "@hypit/media";
-import { assertSpeechEvidenceAudioIdentity, speechEvidenceCapabilities, speechEvidenceTypes } from "@hypit/speech-evidence";
-import type { SpeechEvidenceAudio } from "@hypit/speech-evidence";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { mediaTypes, sealTimelineVisual, sealTimelineAudio, synchronizedMediaSampleFrames, verifyMediaInspection, verifyMuxedMedia, verifySynchronizedMedia, verifyTimelineAudio } from "@arckhe-hypit/media";
+import type { MediaAudioStream, MediaInspection, MuxedMedia, SynchronizedMedia, TimelineAudio } from "@arckhe-hypit/media";
+import { assertSpeechEvidenceAudioIdentity, speechEvidenceCapabilities, speechEvidenceTypes } from "@arckhe-hypit/speech-evidence";
+import type { SpeechEvidenceAudio } from "@arckhe-hypit/speech-evidence";
 import assert from "node:assert/strict";
 import {
   MemoryResourceStore,
   EndpointRegistry,
-} from "@hypit/executor";
-import type { EndpointRegistration } from "@hypit/executor";
-import type { ImmediateEndpointHandler } from "@hypit/endpoint";
+} from "@arckhe-hypit/executor";
+import type { EndpointRegistration } from "@arckhe-hypit/executor";
+import type { ImmediateEndpointHandler } from "@arckhe-hypit/endpoint";
 import {
   mediaOperationsCapabilities,
   sealAudioProgramPlan,
   sealMediaSelectionRequest,
   selectMediaStreams,
-} from "@hypit/media-operations";
-import { canonicalize } from "@hypit/protocol";
-import type { CapabilityRef, CanonicalValue, Need, TypeRef } from "@hypit/protocol";
+} from "@arckhe-hypit/media-operations";
+import { canonicalize } from "@arckhe-hypit/protocol";
+import type { CapabilityRef, CanonicalValue, Need, TypeRef } from "@arckhe-hypit/protocol";
 
 import { createLocalMediaProvider } from "../src/index.js";
 import { localMediaToolchainProgram } from "../src/program.js";

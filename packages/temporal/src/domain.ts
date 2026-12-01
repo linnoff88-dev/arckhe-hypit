@@ -1,5 +1,5 @@
-import { assertClockIdentity, assertTimelineIdentity } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import { assertClockIdentity, assertTimelineIdentity } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import { assertTemporalWindowFor } from "./projection.js";
 import type { LocalTemporalDomain, TemporalWindow } from "./types.js";

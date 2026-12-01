@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { HtmlVisual } from "@hypit/html-program";
-import type { FontStackRef } from "@hypit/media";
-import type { Timeline } from "@hypit/timeline";
-import { composeTemporalWindow, projectProgramInstant } from "@hypit/temporal";
+import type { HtmlVisual } from "@arckhe-hypit/html-program";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { composeTemporalWindow, projectProgramInstant } from "@arckhe-hypit/temporal";
 import { narrativeProjectionFixture, timelineFixture } from "../../../../../test/timeline-fixture.js";
 import { projectMomentInstantFixture } from "../../../../../test/temporal-fixture.js";
 import { fixtureResource } from "../../../../../test/fixture-resource.js";

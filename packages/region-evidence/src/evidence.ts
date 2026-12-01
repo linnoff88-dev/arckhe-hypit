@@ -1,9 +1,9 @@
-import type { CanonicalValue } from "@hypit/hypit/protocol";
-import { assertSpatialFrame } from "@hypit/spatial";
-import type { SpatialFrame } from "@hypit/spatial";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { assertTimelineIdentity, timelineFrameCount } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
+import type { CanonicalValue } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { assertSpatialFrame } from "@arckhe-hypit/spatial";
+import type { SpatialFrame } from "@arckhe-hypit/spatial";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { assertTimelineIdentity, timelineFrameCount } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import type { RegionEvidence } from "./types.js";
 

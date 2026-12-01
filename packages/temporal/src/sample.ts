@@ -1,4 +1,4 @@
-import type { Timeline } from "@hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
 
 import type { TemporalDuration } from "./types.js";
 

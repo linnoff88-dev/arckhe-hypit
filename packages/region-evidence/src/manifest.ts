@@ -1,9 +1,9 @@
-import type { ModuleManifest, ProducerRef, TypeRef } from "@hypit/hypit/protocol";
-import { spatialDependency, spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+import type { ModuleManifest, ProducerRef, TypeRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { spatialDependency, spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
-export const regionEvidenceModuleRef = { name: "@hypit/region-evidence", version: "1" } as const;
+export const regionEvidenceModuleRef = { name: "@arckhe-hypit/region-evidence", version: "1" } as const;
 export const regionEvidenceTypes = {
   evidence: { module: regionEvidenceModuleRef, name: "RegionEvidence" },
 } satisfies Record<string, TypeRef>;

@@ -11,5 +11,5 @@ npm ci
 npx hypit check build.svrun
 ```
 
-The project installs `@hypit/ranking` from npm. Review its Runtime Profile and
+The project installs `@arckhe-hypit/ranking` from npm. Review its Runtime Profile and
 `npx hypit plan build.svrun --runtime ./hypit.runtime.json` before paid execution.

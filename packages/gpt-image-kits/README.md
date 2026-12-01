@@ -1,9 +1,9 @@
-# `@hypit/gpt-image-kits`
+# `@arckhe-hypit/gpt-image-kits`
 
 `phone-ugc-v1` is a data-only Text Template for assembling image prompts. Its
 [source](kits/phone-ugc-v1.svs) emits a fixed iPhone-video capture paragraph, followed by the supplied
 Text slots in `person` → `shot` → `setting` order, with paragraph separators.
-Import it as `@hypit/gpt-image-kits/phone-ugc-v1`.
+Import it as `@arckhe-hypit/gpt-image-kits/phone-ugc-v1`.
 
 For creative direction, see the Image direction page in the Hypit Skill.
 
@@ -31,9 +31,9 @@ Given authored Text Outputs `portrait-person`, `portrait-shot` and `portrait-set
 prompt and passes it to `gpt:Image`:
 
 ```svml
-<import as="text" from="@hypit/text@1"/>
-<import as="gpt" from="@hypit/gpt-image@1"/>
-<import as="ugc" source="@hypit/gpt-image-kits/phone-ugc-v1"/>
+<import as="text" from="@arckhe-hypit/text@1"/>
+<import as="gpt" from="@arckhe-hypit/gpt-image@1"/>
+<import as="ugc" source="@arckhe-hypit/gpt-image-kits/phone-ugc-v1"/>
 
 <text:Render id="portrait-prompt" template={ugc.phone-ugc-v1}>
   <text:Set name="person" text={portrait-person}/>

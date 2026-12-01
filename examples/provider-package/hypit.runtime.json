@@ -1,7 +1,7 @@
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/execution",
-  "credentials": { "local": { "use": "@hypit/credential-store-local" } },
+  "dataRoot": ".arckhe-hypit/execution",
+  "credentials": { "local": { "use": "@arckhe-hypit/credential-store-local" } },
   "endpoints": {
     "images.personal": {
       "use": "@example/provider-images",
@@ -13,7 +13,7 @@
     }
   },
   "bindings": {
-    "@hypit/gpt-image@1#gpt-image-2": "images.personal",
-    "@hypit/seedance@1#seedance-2-mini": "videos.personal"
+    "@arckhe-hypit/gpt-image@1#gpt-image-2": "images.personal",
+    "@arckhe-hypit/seedance@1#seedance-2-mini": "videos.personal"
   }
 }

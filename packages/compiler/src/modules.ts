@@ -1,9 +1,9 @@
-import { createResolvedClosure } from "@hypit/kernel";
+import { createResolvedClosure } from "@arckhe-hypit/kernel";
 import type {
   ModuleManifest,
   ModuleRef,
   ResolvedModuleClosure,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 
 import { CompilerError } from "./error.js";
 

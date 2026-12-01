@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/speech-estimate",
+  "name": "@arckhe-hypit/speech-estimate",
   "version": "0.1.1",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -12,11 +12,11 @@
     "cmu-pronouncing-dictionary": "3.0.0"
   },
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.0"
+    "@arckhe-hypit/hypit": "workspace:^0.3.0"
   },
   "devDependencies": {
-    "@hypit/hypit": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/text": "workspace:*"
+    "@arckhe-hypit/hypit": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/text": "workspace:*"
   }
 }

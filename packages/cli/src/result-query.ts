@@ -1,6 +1,6 @@
 import { resolve } from "node:path";
 
-import type { BuildResultRepository, FinishedBuildResultManifest } from "@hypit/result";
+import type { BuildResultRepository, FinishedBuildResultManifest } from "@arckhe-hypit/result";
 
 export type BuildOutputHistoryPage = {
   readonly results: readonly FinishedBuildResultManifest[];

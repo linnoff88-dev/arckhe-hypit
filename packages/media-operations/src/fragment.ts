@@ -1,8 +1,8 @@
-import { mediaProducers, mediaTypes } from "@hypit/media";
-import { temporalProducers, temporalTypes } from "@hypit/temporal";
-import { blobTypes } from "@hypit/hypit/blob";
-import { timelineTypes } from "@hypit/timeline";
-import { sealGraphFragment } from "@hypit/hypit/author";
+import { mediaProducers, mediaTypes } from "@arckhe-hypit/media";
+import { temporalProducers, temporalTypes } from "@arckhe-hypit/temporal";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { sealGraphFragment } from "@arckhe-hypit/arckhe-hypit/author";
 
 import {
   mediaOperationsProducers,

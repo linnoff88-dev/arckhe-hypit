@@ -29,8 +29,8 @@ and pricing. Installing the Skill or executable does not include generation cred
 an API key, tell the Agent which service issued it and share its API documentation.
 
 For an existing installation, ask the Agent to check `hypit version --check` and the
-[release notes](https://github.com/hypit-ai/hypit/releases). Older versions can use
-`hypit --version` and `npm view @hypit/hypit@latest version`. The executable and Skill have separate
+[release notes](https://github.com/hypit-ai/arckhe-hypit/releases). Older versions can use
+`hypit --version` and `npm view @arckhe-hypit/hypit@latest version`. The executable and Skill have separate
 update channels; the Agent can update the relevant installation while preserving your project.
 
 ## 2. Bring a reference and explain what should change

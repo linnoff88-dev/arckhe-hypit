@@ -1,4 +1,4 @@
-import { timelineTypes, timelineDependency } from "@hypit/timeline";
+import { timelineTypes, timelineDependency } from "@arckhe-hypit/timeline";
 import { readFile } from "node:fs/promises";
 
 import {
@@ -9,21 +9,21 @@ import {
   visualTextPaintSchema,
   visualTextSequenceSchema,
   visualTextTypographySchema,
-} from "@hypit/composition";
+} from "@arckhe-hypit/composition";
 import {
   spatialDependency,
   spatialFrameSchema,
   spatialPathSchema,
   spatialPointSchema,
   spatialTypes,
-} from "@hypit/spatial";
-import { VISUAL_STYLE_ENUM_VALUES_V1, VISUAL_STYLE_NAMES_V1 } from "@hypit/composition";
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import { recipeType } from "@hypit/hypit/recipe";
-import { textDependency, textTypes } from "@hypit/hypit/text";
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { temporalWindowAttributeVocabulary } from "@hypit/temporal/markup";
+} from "@arckhe-hypit/spatial";
+import { VISUAL_STYLE_ENUM_VALUES_V1, VISUAL_STYLE_NAMES_V1 } from "@arckhe-hypit/composition";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { textDependency, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { temporalWindowAttributeVocabulary } from "@arckhe-hypit/temporal/markup";
 
 const previewImage = (file: string) => ({
   mediaType: "image/png",
@@ -31,7 +31,7 @@ const previewImage = (file: string) => ({
   open: async () => Uint8Array.from(await readFile(new URL(`../preview/${file}`, import.meta.url))),
 });
 
-export const textFineModuleRef = { name: "@hypit/text-fine", version: "1" } as const;
+export const textFineModuleRef = { name: "@arckhe-hypit/text-fine", version: "1" } as const;
 export const textFineTypes = {
   style: { module: textFineModuleRef, name: "TextStyle" },
   motion: { module: textFineModuleRef, name: "TextMotion" },

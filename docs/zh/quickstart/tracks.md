@@ -19,10 +19,10 @@ Script → CaptionDocument + NarrativeCaptionBinding
 ```
 
 ```svml
-<import as="caption" from="@hypit/caption@1"/>
-<import as="caption-fine" from="@hypit/caption-fine@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="fonts" from="@hypit/fontsource@1"/>
+<import as="caption" from="@arckhe-hypit/caption@1"/>
+<import as="caption-fine" from="@arckhe-hypit/caption-fine@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
 ```
 
 公共 Caption 负责包含有序 Word、对应 Unit 和作者 Cue 的 CaptionDocument，以及完整 Alignment Unit 的 Selection/Role 查询、样式分配与扁平 Timeline 时间连接。Fine 是一种样式族，负责呈现这些 Cue，并拥有自己的几何、字形/Cue/Pill Paint 与局部动画。
@@ -103,9 +103,9 @@ CJK 口播可以直接书写。若一个只负责显示的 emoji 仍需跟随语
 B-roll 是 Visual Clip 的一种剪辑用途，不是独立 Track 家族。一个 Clip 可以在语义或绝对窗口内放置图片、生成视频、已规范化含时素材或 Compositable Surface。
 
 ```svml
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
-<import as="wording" from="@hypit/text@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
+<import as="wording" from="@arckhe-hypit/text@1"/>
 <time:Clock id="clock" frame-rate="30"/>
 ```
 
@@ -170,14 +170,14 @@ Clip 模型也能表达全屏切换、分屏和角落小窗。公开 Clip 只有
 
 ## Audio Track
 
-`@hypit/audio-track` 把显式准备好的音频放进与视觉 Track 相同的 Timeline。`Clip`
+`@arckhe-hypit/audio-track` 把显式准备好的音频放进与视觉 Track 相同的 Timeline。`Clip`
 消费 `SynchronizedMedia`；先规范化已声明或生成的音频 Blob，再选择精确节目窗口与源时间关系：
 
 ```svml
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 <media:Audio id="music" src="./assets/music.wav"/>
@@ -210,8 +210,8 @@ Track 都会作为独立输入进入 Film。输出 `{music-bed.audio}` 是普通
 在屏幕上显示的静态或定时文字——标题、标注、下方三分之一字幕条。
 
 ```svml
-<import as="text" from="@hypit/text-fine@1"/>
-<import as="wording" from="@hypit/text@1"/>
+<import as="text" from="@arckhe-hypit/text-fine@1"/>
+<import as="wording" from="@arckhe-hypit/text@1"/>
 ```
 
 ### text:Flow、text:Point 与 text:Path
@@ -299,11 +299,11 @@ Hypit 安装。使用前先把所选发布版本写入视频项目的普通 `pac
 | `ranking:TopThree` | `ranking:TopThreeItem` | `ranking:TopThreeStyle` |
 
 ```bash
-npm install @hypit/ranking
+npm install @arckhe-hypit/ranking
 ```
 
 ```svml
-<import as="ranking" from="@hypit/ranking@1"/>
+<import as="ranking" from="@arckhe-hypit/ranking@1"/>
 ```
 
 ### 样式标签
@@ -352,11 +352,11 @@ npm install @hypit/ranking
 卡片堆按深度排布卡片：一张在最前，其余向后退去，每张新卡在一个 Instant 上发出。Visual Clip 是把一个镜头放进一个 Frame，而卡片堆是在同一个 Frame 里维持一叠并整体移动它们。
 
 ```bash
-npm install @hypit/depth-stack
+npm install @arckhe-hypit/depth-stack
 ```
 
 ```svml
-<import as="deck" from="@hypit/depth-stack@1"/>
+<import as="deck" from="@arckhe-hypit/depth-stack@1"/>
 ```
 
 ### deck:DepthStack
@@ -396,11 +396,11 @@ DepthStack 的直接子元素，自闭合，至少一张，按书写顺序发出
 放置在 Frame 中的社交风格评论卡：头像、作者、评论正文，以及可选的一行附注。
 
 ```bash
-npm install @hypit/comment-sticker
+npm install @arckhe-hypit/comment-sticker
 ```
 
 ```svml
-<import as="comment" from="@hypit/comment-sticker@1"/>
+<import as="comment" from="@arckhe-hypit/comment-sticker@1"/>
 ```
 
 `comment:Style` 必须为空，接受 `id`、`recipe` 与 `font`，全部必填。Recipe 承载整张卡的外观——背景、描边、圆角、气泡尾、头像、三行文字，以及进入/停留/退出的动效——每个键都有默认值，所以一份 recipe 只需写它要改的部分。
@@ -429,16 +429,16 @@ recipe 的 `stack-order`。
 四类 Track 在一个源文件中协同使用：
 
 ```svml
-<import as="caption" from="@hypit/caption@1"/>
-<import as="caption-fine" from="@hypit/caption-fine@1"/>
-<import as="fonts" from="@hypit/fontsource@1"/>
-<import as="media" from="@hypit/media@1"/>
-<import as="mediaop" from="@hypit/media-operations@1"/>
-<import as="visual" from="@hypit/visual-track@1"/>
-<import as="text" from="@hypit/text-fine@1"/>
-<import as="audio" from="@hypit/audio-track@1"/>
-<import as="space" from="@hypit/spatial@1"/>
-<import as="time" from="@hypit/timeline-author@1"/>
+<import as="caption" from="@arckhe-hypit/caption@1"/>
+<import as="caption-fine" from="@arckhe-hypit/caption-fine@1"/>
+<import as="fonts" from="@arckhe-hypit/fontsource@1"/>
+<import as="media" from="@arckhe-hypit/media@1"/>
+<import as="mediaop" from="@arckhe-hypit/media-operations@1"/>
+<import as="visual" from="@arckhe-hypit/visual-track@1"/>
+<import as="text" from="@arckhe-hypit/text-fine@1"/>
+<import as="audio" from="@arckhe-hypit/audio-track@1"/>
+<import as="space" from="@arckhe-hypit/spatial@1"/>
+<import as="time" from="@arckhe-hypit/timeline-author@1"/>
 
 <time:Clock id="clock" frame-rate="30"/>
 

@@ -1,4 +1,4 @@
-import type { BuildDefinition } from "@hypit/hypit/protocol";
+import type { BuildDefinition } from "@arckhe-hypit/arckhe-hypit/protocol";
 import type { BuildCatalogDescriptor } from "./catalog.js";
 import type { BuildExecutionRequest, BuildExecutionSnapshot } from "./execution.js";
 

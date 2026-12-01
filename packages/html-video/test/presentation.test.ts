@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { htmlProgramComponent } from "@hypit/html-program";
+import { htmlProgramComponent } from "@arckhe-hypit/html-program";
 
 test("render requests describe their own frame range and canvas without exposing HTML", () => {
   const present = htmlProgramComponent.plannedNeeds[0]!.present;

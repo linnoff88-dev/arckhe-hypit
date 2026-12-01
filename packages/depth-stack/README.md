@@ -1,9 +1,9 @@
-# `@hypit/depth-stack`
+# `@arckhe-hypit/depth-stack`
 
 Install in the video project alongside Hypit:
 
 ```bash
-npm install @hypit/depth-stack
+npm install @arckhe-hypit/depth-stack
 ```
 
 The DepthStack Surface accepts `timeline={program.timeline}` plus absolute reveal and terminal Instants.
@@ -17,7 +17,7 @@ focused material lowerer, but Deck is not a Visual Clip mode and exports only an
 `VisualTrack`.
 
 ```xml
-<import as="copy" from="@hypit/text@1"/>
+<import as="copy" from="@arckhe-hypit/text@1"/>
 
 <copy:Value id="proof-label">Evidence, not inference</copy:Value>
 <deck:Label id="proof-label-style" content={proof-label}
@@ -56,6 +56,6 @@ The package has no Provider, Need, queue, credential, global z band or cross-Tra
 Deck family can install independently and lower to the same terminal `VisualTrack` without changing
 this package, Core, Film, Composition or the `HtmlProgram`.
 
-The package also owns its Studio companion and publishes it from `@hypit/depth-stack/studio`.
+The package also owns its Studio companion and publishes it from `@arckhe-hypit/depth-stack/studio`.
 Studio observes the same card behavior, activation instants and appearance recipe; it is not a
 separately selected or versioned product.

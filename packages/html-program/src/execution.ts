@@ -1,7 +1,7 @@
-import type { CanonicalValue, BlobRef } from "@hypit/hypit/protocol";
-import { isResourceId } from "@hypit/hypit/protocol";
-import { verifyMediaFrameRange } from "@hypit/media";
-import type { MediaFrameRange } from "@hypit/media";
+import type { CanonicalValue, BlobRef } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { verifyMediaFrameRange } from "@arckhe-hypit/media";
+import type { MediaFrameRange } from "@arckhe-hypit/media";
 import { assertHtmlProgram } from "./document.js";
 import type { HtmlProgram } from "./types.js";
 

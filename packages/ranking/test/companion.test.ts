@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { compositionTypes } from "@hypit/composition";
-import type { StudioTrackCompanionContext } from "@hypit/studio-companion";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import type { StudioTrackCompanionContext } from "@arckhe-hypit/studio-companion";
 import { rankingStudioTrackCompanions } from "../src/studio.js";
 
 test("each Ranking surface has independent visual and audio Companions", () => {

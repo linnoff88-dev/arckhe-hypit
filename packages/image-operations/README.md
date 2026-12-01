@@ -1,4 +1,4 @@
-# `@hypit/image-operations`
+# `@arckhe-hypit/image-operations`
 
 Official deterministic still-image operations for Hypit. One installed package owns two separate
 author meanings and two separate Provider capabilities:
@@ -12,7 +12,7 @@ lifecycle. They do not share one Capability: a Provider may accurately implement
 The package contains no OpenCV, filesystem, queue or Provider policy.
 
 ```xml
-<import as="image" from="@hypit/image-operations@1"/>
+<import as="image" from="@arckhe-hypit/image-operations@1"/>
 
 <image:Program id="soft-denoise">
   <image:Denoise/>

@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { parseStructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference } from "@hypit/markup";
-import { narrativeTypes } from "@hypit/narrative";
+import { parseStructuredElement, type StructuredSurfaceHandler, type SurfaceResolvedReference } from "@arckhe-hypit/markup";
+import { narrativeTypes } from "@arckhe-hypit/narrative";
 import {
   decodeNarrativeInstantSurface,
   decodeNarrativeProjectionSurface,
   decodeNarrativeWindowSurface,
   narrativeProjectionMarkupSurfaces,
   narrativeTemporalTypes,
-} from "@hypit/narrative-temporal";
-import { temporalTypes } from "@hypit/temporal";
-import { timelineTypes } from "@hypit/timeline";
+} from "@arckhe-hypit/narrative-temporal";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { timelineTypes } from "@arckhe-hypit/timeline";
 
 const typed = (path: string, type: SurfaceResolvedReference["type"]): SurfaceResolvedReference =>
   ({ path, type, ref: { kind: "record", id: path } });

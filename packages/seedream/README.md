@@ -1,4 +1,4 @@
-# `@hypit/seedream`
+# `@arckhe-hypit/seedream`
 
 Exact author/compute contracts and package-owned author Surfaces for Seedream image generation.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@hypit/composition",
+  "name": "@arckhe-hypit/composition",
   "version": "0.1.0",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -11,26 +11,26 @@
     "activation": "./src/activation.ts"
   },
   "dependencies": {
-    "@hypit/media": "workspace:^0.1.0",
-    "@hypit/timeline": "workspace:^0.1.0"
+    "@arckhe-hypit/media": "workspace:^0.1.0",
+    "@arckhe-hypit/timeline": "workspace:^0.1.0"
   },
   "devDependencies": {
-    "@hypit/blob": "workspace:*",
-    "@hypit/kernel": "workspace:*",
-    "@hypit/narrative": "workspace:*",
-    "@hypit/recipe": "workspace:*",
-    "@hypit/spatial": "workspace:*",
-    "@hypit/speech-evidence": "workspace:*",
-    "@hypit/admission": "workspace:*",
-    "@hypit/producer": "workspace:*",
-    "@hypit/protocol": "workspace:*",
-    "@hypit/hypit": "workspace:*"
+    "@arckhe-hypit/blob": "workspace:*",
+    "@arckhe-hypit/kernel": "workspace:*",
+    "@arckhe-hypit/narrative": "workspace:*",
+    "@arckhe-hypit/recipe": "workspace:*",
+    "@arckhe-hypit/spatial": "workspace:*",
+    "@arckhe-hypit/speech-evidence": "workspace:*",
+    "@arckhe-hypit/admission": "workspace:*",
+    "@arckhe-hypit/producer": "workspace:*",
+    "@arckhe-hypit/protocol": "workspace:*",
+    "@arckhe-hypit/hypit": "workspace:*"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "peerDependencies": {
-    "@hypit/hypit": "workspace:^0.3.1"
+    "@arckhe-hypit/hypit": "workspace:^0.3.1"
   }
 }

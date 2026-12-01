@@ -1,5 +1,5 @@
-import type { StructuredSurfaceHandler } from "@hypit/hypit/markup";
-import { assertAttributes, assertEmptyElement, textAttribute } from "@hypit/hypit/markup";
+import type { StructuredSurfaceHandler } from "@arckhe-hypit/arckhe-hypit/markup";
+import { assertAttributes, assertEmptyElement, textAttribute } from "@arckhe-hypit/arckhe-hypit/markup";
 import { captionTypes } from "./manifest.js";
 import { sealCaptionStyle } from "./style.js";
 

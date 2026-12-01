@@ -4,17 +4,17 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 import {
   diagnoseRuntimeExecutable,
   resolveRuntimeExecutable,
-} from "@hypit/runtime-local/node";
+} from "@arckhe-hypit/runtime-local/node";
 
 import { createLocalMediaProvider } from "./provider.js";
 import { localMediaToolchainProgram } from "./program.js";
 
 const localMediaRuntimeAdapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/media-local",
+  use: "@arckhe-hypit/media-local",
   activate(context) {
     if (context.pool === undefined) throw new Error("local media Provider Pool is required");
     const config = runtimeConfigObject(context.config, "local media");

@@ -1,8 +1,8 @@
-import { clockFrameSampleBoundary, timelineFrameCount, timelineFrameSampleBoundary } from "@hypit/timeline";
-import type { Timeline } from "@hypit/timeline";
-import { assertAudioLevelAutomation, assertCompositionIdentity } from "@hypit/composition";
-import type { Composition } from "@hypit/composition";
-import { canonicalize, isResourceId } from "@hypit/hypit/protocol";
+import { clockFrameSampleBoundary, timelineFrameCount, timelineFrameSampleBoundary } from "@arckhe-hypit/timeline";
+import type { Timeline } from "@arckhe-hypit/timeline";
+import { assertAudioLevelAutomation, assertCompositionIdentity } from "@arckhe-hypit/composition";
+import type { Composition } from "@arckhe-hypit/composition";
+import { canonicalize, isResourceId } from "@arckhe-hypit/arckhe-hypit/protocol";
 
 import type { AudioProgramPlan } from "./types.js";
 

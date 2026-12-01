@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { compositionTypes } from "@hypit/composition";
-import { createStudioTrackCompanionFacet } from "@hypit/studio-companion";
-import { loadNodePackageSelection } from "@hypit/hypit/loader/node";
-import { temporalProducers } from "@hypit/temporal";
+import { compositionTypes } from "@arckhe-hypit/composition";
+import { createStudioTrackCompanionFacet } from "@arckhe-hypit/studio-companion";
+import { loadNodePackageSelection } from "@arckhe-hypit/arckhe-hypit/loader/node";
+import { temporalProducers } from "@arckhe-hypit/temporal";
 
 import { loadStudioCompanionRegistry } from "../src/companion-assembly.js";
 
@@ -35,7 +35,7 @@ test("Temporal supplies its inverse relations only when the Source selects the p
   const distributionPackageRoot = process.cwd();
   const empty = await loadStudioCompanionRegistry({ distributionPackageRoot, sourcePackages: [] });
   assert.equal(empty.temporalRelationFor(temporalProducers.composeWindow, "window"), undefined);
-  const sourcePackages = await loadNodePackageSelection(["@hypit/temporal"], distributionPackageRoot);
+  const sourcePackages = await loadNodePackageSelection(["@arckhe-hypit/temporal"], distributionPackageRoot);
   const registry = await loadStudioCompanionRegistry({ distributionPackageRoot, sourcePackages });
   assert.ok(registry.temporalRelationFor(temporalProducers.composeWindow, "window"));
 });

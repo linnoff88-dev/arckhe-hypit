@@ -1,4 +1,4 @@
-# `@hypit/executor`
+# `@arckhe-hypit/executor`
 
 Environment-neutral execution of commands produced by the domain-neutral Kernel.
 

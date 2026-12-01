@@ -1,9 +1,9 @@
-import { blobTypes } from "@hypit/blob";
-import { mediaTypes } from "@hypit/media";
-import { timelineTypes } from "@hypit/timeline";
-import { temporalTypes } from "@hypit/temporal";
-import { recipeType } from "@hypit/recipe";
-import { installRunFragmentFacets, RunFragmentRegistry } from "@hypit/run";
+import { blobTypes } from "@arckhe-hypit/blob";
+import { mediaTypes } from "@arckhe-hypit/media";
+import { timelineTypes } from "@arckhe-hypit/timeline";
+import { temporalTypes } from "@arckhe-hypit/temporal";
+import { recipeType } from "@arckhe-hypit/recipe";
+import { installRunFragmentFacets, RunFragmentRegistry } from "@arckhe-hypit/run";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { fixtureResource } from "../../../test/fixture-resource.js";
@@ -29,7 +29,7 @@ import { hypitPackage } from "../src/activation.js";
 test("the package exposes StillVideo as an ordinary Run Fragment", () => {
   const fragments = new RunFragmentRegistry();
   installRunFragmentFacets(hypitPackage.facets, fragments);
-  assert.equal(fragments.resolve("@hypit/media-operations@1", "still-video"), stillVideoFragment);
+  assert.equal(fragments.resolve("@arckhe-hypit/media-operations@1", "still-video"), stillVideoFragment);
 });
 
 test("the Normalize Surface makes inspection and normalization an explicit author graph branch", async () => {

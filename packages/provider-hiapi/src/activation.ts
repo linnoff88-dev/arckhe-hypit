@@ -6,12 +6,12 @@ import {
   runtimeConfigObject,
   runtimeConfigPositiveInteger,
   runtimeConfigString,
-} from "@hypit/runtime-local/extension";
+} from "@arckhe-hypit/runtime-local/extension";
 
 import { createHiApiProvider } from "./provider.js";
 
 const adapter = createRuntimeEndpointAdapterFacet({
-  use: "@hypit/provider-hiapi",
+  use: "@arckhe-hypit/provider-hiapi",
   activate(context) {
     if (context.pool === undefined) throw new Error("HiAPI Provider Pool is required");
     const config = runtimeConfigObject(context.config, "HiAPI");

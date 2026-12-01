@@ -9,12 +9,12 @@ import {
   sealRecord,
   start,
   verifyRecordStructure,
-} from "@hypit/kernel";
+} from "@arckhe-hypit/kernel";
 import {
   ProducerRegistry,
   Executor,
   EndpointRegistry,
-} from "@hypit/executor";
+} from "@arckhe-hypit/executor";
 import type {
   CapabilityRef,
   CompiledGraph,
@@ -22,13 +22,13 @@ import type {
   ModuleManifest,
   ProducerRef,
   TypeRef,
-} from "@hypit/protocol";
+} from "@arckhe-hypit/protocol";
 import {
   TypeValidationError,
   TypeValidatorRegistry,
   admitRecord,
   validateValue,
-} from "@hypit/admission";
+} from "@arckhe-hypit/admission";
 
 const contractModule = { name: "example.measurement-contract", version: "1.0.0" } as const;
 const sensorModule = { name: "example.sensor", version: "1.0.0" } as const;

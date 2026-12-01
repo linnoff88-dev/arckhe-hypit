@@ -1,8 +1,8 @@
-import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@hypit/hypit/protocol";
-import { temporalDependency, temporalTypes } from "@hypit/temporal";
-import { timelineDependency, timelineTypes } from "@hypit/timeline";
+import type { ModuleManifest, ProducerRef, TypeRef, ValueSchema } from "@arckhe-hypit/arckhe-hypit/protocol";
+import { temporalDependency, temporalTypes } from "@arckhe-hypit/temporal";
+import { timelineDependency, timelineTypes } from "@arckhe-hypit/timeline";
 
-export const timelineAuthorModuleRef = { name: "@hypit/timeline-author", version: "1" } as const;
+export const timelineAuthorModuleRef = { name: "@arckhe-hypit/timeline-author", version: "1" } as const;
 export const timelineAuthorTypes = {
   header: { module: timelineAuthorModuleRef, name: "TimelineAuthorHeader" },
   point: { module: timelineAuthorModuleRef, name: "ConstructionPoint" },

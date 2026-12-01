@@ -1,7 +1,7 @@
-import { mediaDependency, mediaTypes } from "@hypit/media";
-import type { ModuleManifest } from "@hypit/hypit/protocol";
+import { mediaDependency, mediaTypes } from "@arckhe-hypit/media";
+import type { ModuleManifest } from "@arckhe-hypit/arckhe-hypit/protocol";
 
-export const fontsourceModuleRef = { name: "@hypit/fontsource", version: "1" } as const;
+export const fontsourceModuleRef = { name: "@arckhe-hypit/fontsource", version: "1" } as const;
 
 export const fontsourceMarkupSurfaces = [{
   name: "face",

@@ -41,7 +41,7 @@ repeated updates or simultaneous events.
 
 ## Keep selection projection and consumption distinct
 
-Script names Narrative meaning: a Selection, Segment or Moment. `@hypit/narrative-temporal`
+Script names Narrative meaning: a Selection, Segment or Moment. `@arckhe-hypit/narrative-temporal`
 combines Alignment, its local domain and an equal-length Window and publishes requested absolute Instants or Windows. The
 component's Surface accepts those values, and its Fragment and
 Producers decide what to do with them.
@@ -58,7 +58,7 @@ This separation lets one projected Instant drive an answer reveal, a short sound
 Consumers can share that one value. Changed speech moves the upstream event without asking each
 component to search for a word, carry a projector or inspect the Script parser.
 
-Use `resolveTemporalContext` from `@hypit/temporal/markup` to resolve the component's
+Use `resolveTemporalContext` from `@arckhe-hypit/temporal/markup` to resolve the component's
 `timeline` input. Pass that same Timeline to its Fragment and Producers, alongside projected
 Instants/Windows. A component can combine directly authored and domain-produced named values without switching
 time models. The installed `examples/semantic-composition/packages/chat-scene` demonstrates repeated
@@ -118,11 +118,11 @@ and any detector in their own execution or measurement boundary.
 ## Write the smallest component that expresses the role
 
 Declare the new package in the project's `packages/` and ordinary package configuration. Read the
-installed `@hypit/hypit/author`, `producer`, `admission` and `markup` READMEs for the public package boundaries and inspect a close installed sibling for
+installed `@arckhe-hypit/arckhe-hypit/author`, `producer`, `admission` and `markup` READMEs for the public package boundaries and inspect a close installed sibling for
 the relevant implementation, rather than depending on a monorepo example directory being present.
-When already selected by a project, `@hypit/interview-emoji-reveal` demonstrates persistent
-Moment-driven state and `@hypit/ranking` demonstrates reveal Windows and settled rows.
-`@hypit/visual-track` is the default example for ordinary Clip occurrences with independent Window,
+When already selected by a project, `@arckhe-hypit/interview-emoji-reveal` demonstrates persistent
+Moment-driven state and `@arckhe-hypit/ranking` demonstrates reveal Windows and settled rows.
+`@arckhe-hypit/visual-track` is the default example for ordinary Clip occurrences with independent Window,
 Frame, fit and source-time relations. Optional examples are evidence, not prerequisites.
 
 Ranking's repository README links its implementation: `surface.ts` resolves authored time references,
@@ -172,7 +172,7 @@ Keep each child's `subjectId` meaningful for inspection while qualifying graph i
 Track, so multiple instances can coexist. Do not use it to reject a deliberately shared Window. A
 finite create/append/finalize graph supports any authored number of messages or cards with ordinary
 fixed Producer ports. The exact helpers and vocabulary
-live in `@hypit/temporal/markup`; the `@example/chat-scene` package demonstrates authored and semantic events on one Timeline.
+live in `@arckhe-hypit/temporal/markup`; the `@example/chat-scene` package demonstrates authored and semantic events on one Timeline.
 
 A scene may publish computed event times when another component needs them, just as it publishes a
 Track. This shares pre-render data. When the author already specifies a common trigger, consumers
@@ -183,7 +183,7 @@ draw nothing; inside it, each slot shows its preset/activated answer or its plac
 entrance motion relative to that slot's activation frame. Deriving state directly from declared inputs
 and the requested frame keeps Studio scrubbing and partial or concurrent rendering deterministic.
 
-Emit the public VisualTrack representation through `@hypit/composition`.
+Emit the public VisualTrack representation through `@arckhe-hypit/composition`.
 [Component visuals](component-visuals.md) explains Presents, element trees, local animation,
 prepared surfaces and a complete drawing function. [Spatial layout](spatial.md) explains incoming
 Frames, and [Fonts and text](fonts-and-text.md) explains font resources.

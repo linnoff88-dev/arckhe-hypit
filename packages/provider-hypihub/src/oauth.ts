@@ -1,9 +1,9 @@
-import type { EndpointCredential } from "@hypit/hypit/endpoint";
+import type { EndpointCredential } from "@arckhe-hypit/arckhe-hypit/endpoint";
 import {
   decodeOAuth2Credential,
   encodeOAuth2Credential,
-} from "@hypit/hypit/endpoint";
-import { EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@hypit/hypit/endpoint/http";
+} from "@arckhe-hypit/arckhe-hypit/endpoint";
+import { EndpointResponseError, EndpointTransportError, withRequestDeadline } from "@arckhe-hypit/arckhe-hypit/endpoint/http";
 import { HypiHubHttpError } from "./errors.js";
 
 const OAUTH_CLIENT_ID = "hyc_d5d5e8e7131b0c877756e66c";

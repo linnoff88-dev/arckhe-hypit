@@ -17,8 +17,8 @@ hard-edged collage can need exactly that operation.
 Declare the Canvas and every rectangular destination explicitly:
 
 ```svml
-<import as="space" from="@hypit/spatial@1"/>
-<import as="image" from="@hypit/image-operations@1"/>
+<import as="space" from="@arckhe-hypit/spatial@1"/>
+<import as="image" from="@arckhe-hypit/image-operations@1"/>
 
 <space:Canvas id="comparison-canvas" width="2048" height="1024"/>
 <space:Frame id="before-panel" within={comparison-canvas.bounds}
@@ -47,7 +47,7 @@ must remain independently timed, clipped, moved or revised in the video, keep th
 Image Transform separates the ordered correction choices from the image they act on:
 
 ```svml
-<import as="image" from="@hypit/image-operations@1"/>
+<import as="image" from="@arckhe-hypit/image-operations@1"/>
 
 <image:Program id="delivery-crop">
   <image:Crop x="0" y="0" width="1080" height="1920" unit="pixel"/>
@@ -60,7 +60,7 @@ Image Transform separates the ordered correction choices from the image they act
 
 Operations run in written order. A Program is authored data and produces no pixels until a
 Transform applies it. Crop, resize, rotate, flip, denoise, color, sharpen, blur, alpha handling and
-encoding are available; use `hypit vocabulary @hypit/image-operations --tag Program` for their
+encoding are available; use `hypit vocabulary @arckhe-hypit/image-operations --tag Program` for their
 installed fields and limits. `{prepared-shot.image}` is the transformed image.
 
 Use correction to express a known production choice. A prompt problem remains owned by the image

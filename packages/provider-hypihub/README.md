@@ -1,11 +1,11 @@
-# `@hypit/provider-hypihub`
+# `@arckhe-hypit/provider-hypihub`
 
 Thin Hypit Runtime Provider for a HypiHub deployment. It is an optional default gateway for
 paid generation and WhisperX alignment requests. Select it for a chosen HypiHub account, with OAuth
 or an API key in the configured Credential Store; other Providers remain ordinary Profile choices.
 
 The implementation uses public Hypit Provider APIs and the Generation and Speech Evidence packages.
-It also declares an explicit peer on `@hypit/whisperx`, whose capability identity, request validation and
+It also declares an explicit peer on `@arckhe-hypit/whisperx`, whose capability identity, request validation and
 wire-response interpretation it implements remotely. Compatible published releases use an ordinary
 SemVer range; the consuming project's npm/pnpm lockfile fixes the installed pair. Hypit performs no
 Provider download, version resolution or Build-time upgrade. The Provider reads its own package
@@ -27,11 +27,11 @@ admits them into the current Build's working byte area. Image references use Hyp
 `reference_image_urls`, `reference_videos`, and `reference_audios` fields. A single reference video
 remains in `reference_videos`; `ref_video_url` is reserved for a model's source-video port. First/last-frame images use `first_frame` and `last_frame`.
 
-Seedance 2.5 (`@hypit/seedance` model `2.5`) maps to `seedance-2.5` and supports
+Seedance 2.5 (`@arckhe-hypit/seedance` model `2.5`) maps to `seedance-2.5` and supports
 `480p`, `720p` and `1080p`. The Provider passes the authored `resolution` to `POST /v1/videos`;
 omitting it in the Seedance Surface defaults to `720p`.
 
-`@hypit/pixverse` models `pixverse-v6` and `pixverse-c1` map to `pixverse/v6` and `pixverse/c1` on
+`@arckhe-hypit/pixverse` models `pixverse-v6` and `pixverse-c1` map to `pixverse/v6` and `pixverse/c1` on
 `POST /v1/videos`. The model's own `quality` band travels as `resolution` and its duration as
 `seconds`; frames use `first_frame` and `last_frame`, image references use `reference_image_urls`,
 and V6's video references use `reference_videos`. A reference-video request carries no `seconds`.
@@ -89,7 +89,7 @@ Immediate Endpoint exceptions keep the same evidence in their message. A `401` a
 choose OAuth over API-key configuration or establish that another login will fix the account.
 
 For moving portraits, [Volcengine Matting](../volcengine-matting/README.md) maps
-`@hypit/volcengine-matting@1#matte-portrait-video` to `POST /v1/videos` with
+`@arckhe-hypit/volcengine-matting@1#matte-portrait-video` to `POST /v1/videos` with
 `model: "matte-portrait-video"`, `ref_video_url` and `format` (`WEBM` by default, or `MOV`).
 Both formats carry transparency. The source video uses the same upload transport as other video
 references; the returned job uses the same polling and asset collection lifecycle. The selected
@@ -102,15 +102,15 @@ Runtime Profile example:
 ```json
 {
   "format": "hypit.runtime-local@1",
-  "dataRoot": ".hypit/runtimes/local",
+  "dataRoot": ".arckhe-hypit/runtimes/local",
   "credentials": {
     "platform": {
-      "use": "@hypit/credential-store-local"
+      "use": "@arckhe-hypit/credential-store-local"
     }
   },
   "endpoints": {
     "hypihub.default": {
-      "use": "@hypit/provider-hypihub",
+      "use": "@arckhe-hypit/provider-hypihub",
       "pool": "hypihub.default",
       "config": {
         "baseUrl": "https://hypit.ai",
@@ -124,7 +124,7 @@ Runtime Profile example:
 }
 ```
 
-Remote transcription exposes the same `@hypit/whisperx` alignment capability implemented by the local
+Remote transcription exposes the same `@arckhe-hypit/whisperx` alignment capability implemented by the local
 WhisperX Provider. The Runtime Profile selects which Endpoint serves it. Run
 `hypit auth login hypihub.default --runtime hypit.runtime.json` to sign in with HypiHub OAuth when
 choosing HypiHub. A Profile may set `baseUrl`
@@ -193,11 +193,11 @@ reference to produce independent speech. All of them use `POST /v1/audio/speech`
 
 | Package | Capability | HypiHub model | Request fields |
 | --- | --- | --- | --- |
-| `@hypit/mimo-speech` | `mimo-v2.5-tts-voicedesign` | `mimo-v2.5-tts-voicedesign` | `input`, `voice_description` |
-| `@hypit/mimo-speech` | `mimo-v2.5-tts-voiceclone` | `mimo-v2.5-tts-voiceclone` | `input`, `reference_audio`, optional `prompt` |
-| `@hypit/fishaudio-speech` | `voice-design-1` | `fishaudio/voice-design-1` | `input`, `voice_description` |
-| `@hypit/fishaudio-speech` | `voice-clone` | `fishaudio/voice-clone` | `input`, `reference_audio`, constant `voice_description` title |
-| `@hypit/elevenlabs-speech` | `eleven_ttv_v3` | `eleven_ttv_v3` | `input`, `voice_description` |
+| `@arckhe-hypit/mimo-speech` | `mimo-v2.5-tts-voicedesign` | `mimo-v2.5-tts-voicedesign` | `input`, `voice_description` |
+| `@arckhe-hypit/mimo-speech` | `mimo-v2.5-tts-voiceclone` | `mimo-v2.5-tts-voiceclone` | `input`, `reference_audio`, optional `prompt` |
+| `@arckhe-hypit/fishaudio-speech` | `voice-design-1` | `fishaudio/voice-design-1` | `input`, `voice_description` |
+| `@arckhe-hypit/fishaudio-speech` | `voice-clone` | `fishaudio/voice-clone` | `input`, `reference_audio`, constant `voice_description` title |
+| `@arckhe-hypit/elevenlabs-speech` | `eleven_ttv_v3` | `eleven_ttv_v3` | `input`, `voice_description` |
 
 Each returned preview becomes one member of the audio set. These Model packages do not expose preset
 voices. When another selected Endpoint offers the same capability (such as local WhisperX or a project-owned speech

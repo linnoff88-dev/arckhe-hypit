@@ -1,8 +1,8 @@
 import {
   sealRecord,
-} from "@hypit/kernel";
-import type { AuthorFrontend, AuthorSourceExport } from "@hypit/author";
-import { decodeSourceText } from "@hypit/source";
+} from "@arckhe-hypit/kernel";
+import type { AuthorFrontend, AuthorSourceExport } from "@arckhe-hypit/author";
+import { decodeSourceText } from "@arckhe-hypit/source";
 
 import { recipeFrontendId, recipeModuleRef, recipeType } from "./manifest.js";
 import { parseRecipe } from "./parser.js";

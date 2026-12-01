@@ -1,16 +1,16 @@
-import { blobTypes } from "@hypit/hypit/blob";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
 import {
   sealGenerationPortRequest,
   sealGenerationRequestDraft,
   sealGenerationPortTable,
-} from "@hypit/generation";
-import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@hypit/generation";
-import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary } from "@hypit/hypit/markup";
-import { defineExactModelModule } from "@hypit/generation/model";
-import { imageOperationsModuleRef, imageTransformTypes } from "@hypit/image-operations";
-import { textTypes } from "@hypit/hypit/text";
+} from "@arckhe-hypit/generation";
+import type { GenerationPortTable, GenerationPortValue, GenerationRequest } from "@arckhe-hypit/generation";
+import type { SurfaceAttributeVocabulary, SurfaceChildVocabulary } from "@arckhe-hypit/arckhe-hypit/markup";
+import { defineExactModelModule } from "@arckhe-hypit/generation/model";
+import { imageOperationsModuleRef, imageTransformTypes } from "@arckhe-hypit/image-operations";
+import { textTypes } from "@arckhe-hypit/arckhe-hypit/text";
 
-export const gptImageModuleRef = { name: "@hypit/gpt-image", version: "1" } as const;
+export const gptImageModuleRef = { name: "@arckhe-hypit/gpt-image", version: "1" } as const;
 
 export const gptImage2Ports: GenerationPortTable = sealGenerationPortTable({
   model: "gpt-image-2",
@@ -160,7 +160,7 @@ export const gptImageDefinition = {
 };
 
 /** Optional authoring submodule; the exact GPT model remains independent of post-processing. */
-export const gptImageCleanModuleRef = { name: "@hypit/gpt-image/clean", version: "1" } as const;
+export const gptImageCleanModuleRef = { name: "@arckhe-hypit/gpt-image/clean", version: "1" } as const;
 
 export const gptImageCleanMarkupSurfaces = [{
     name: "image",

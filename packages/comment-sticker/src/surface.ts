@@ -1,13 +1,13 @@
-import { resolveTemporalContext } from "@hypit/temporal/markup";
-import { blobTypes } from "@hypit/hypit/blob";
-import { mediaTypes } from "@hypit/media";
-import type { FontStackRef } from "@hypit/media";
-import { spatialTypes } from "@hypit/spatial";
-import { recipeType } from "@hypit/hypit/recipe";
-import type { Recipe } from "@hypit/hypit/recipe";
-import { sealText, textTypes } from "@hypit/hypit/text";
-import type { StructuredElement, StructuredSurfaceHandler, SurfaceRecordDraft, SurfaceResolvedReference, MarkupAttributeValue } from "@hypit/hypit/markup";
-import { resolveTemporalWindowReference, temporalWindowAttributeNames } from "@hypit/temporal/markup";
+import { resolveTemporalContext } from "@arckhe-hypit/temporal/markup";
+import { blobTypes } from "@arckhe-hypit/arckhe-hypit/blob";
+import { mediaTypes } from "@arckhe-hypit/media";
+import type { FontStackRef } from "@arckhe-hypit/media";
+import { spatialTypes } from "@arckhe-hypit/spatial";
+import { recipeType } from "@arckhe-hypit/arckhe-hypit/recipe";
+import type { Recipe } from "@arckhe-hypit/arckhe-hypit/recipe";
+import { sealText, textTypes } from "@arckhe-hypit/arckhe-hypit/text";
+import type { StructuredElement, StructuredSurfaceHandler, SurfaceRecordDraft, SurfaceResolvedReference, MarkupAttributeValue } from "@arckhe-hypit/arckhe-hypit/markup";
+import { resolveTemporalWindowReference, temporalWindowAttributeNames } from "@arckhe-hypit/temporal/markup";
 
 import { decodeCommentStickerStyle } from "./author.js";
 import { createCommentStickerFragment } from "./fragment.js";
