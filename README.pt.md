@@ -2,7 +2,7 @@
 
 > Tradução para português do README original. [English](README.md) · [Español](README.es.md)
 
-# Hypit ê¢â¬â fork ARCKHê
+# Hypit ê¢â¬â fork ARCKHÉ
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
