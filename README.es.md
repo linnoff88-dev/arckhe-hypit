@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Hypit: clona el viral](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hypit/
+[![Hypit: clona el viral](https://linnoff88-dev.github.io/arckhe-hypit/guia/)](https://linnoff88-dev.github.io/arckhe-hypit/
 
 ## Qué es
 

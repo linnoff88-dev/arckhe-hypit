@@ -165,7 +165,7 @@ Branch names and commit subjects share the same prefix: `feat/`, `fix/`, `docs/`
 
 Maintainers can request a preliminary AI analysis of an issue or PR from the **Repository analysis**
 Actions workflow. Its advice appears only in that run's summary; issue/PR management stays with
-maintainers. See the [operator guide](.github/ISSUE_AUTOMATION_DESIGN.md) for inputs and limits.
+maintainers. See the [operator guide](https://linnoff88-dev.github.io/arckhe-hypit/) for inputs and limits.
 
 ## Getting help
 

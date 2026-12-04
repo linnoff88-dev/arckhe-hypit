@@ -137,7 +137,7 @@ npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishe
 
 维护者可在 Actions 的 **Repository analysis** 工作流中指定 Issue 或 PR，请求 AI 初步分析。
 建议只显示在该次运行的报告里，Issue 与 PR 的管理仍由维护者操作。
-输入与分析范围详见[维护指南](.github/ISSUE_AUTOMATION_DESIGN.md)。
+输入与分析范围详见[维护指南](https://linnoff88-dev.github.io/arckhe-hypit/)。
 
 ## 获取帮助
 
