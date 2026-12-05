@@ -6,7 +6,7 @@
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>
 
 
@@ -335,5 +335,5 @@ Partnership Community: [LINUX DO](https://linux.do/)
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>

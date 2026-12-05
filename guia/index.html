@@ -1,321 +1,204 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hypit — clone vídeos virais com agentes de IA</title>
-<meta name="description" content="Guia ARCKHÉ do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalaçêo, teste local sem API e o que aproveitar.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-hypit/" 
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hypit — clone vídeos virais com agentes de IA</title><meta name="description" content="Guia ARCKHÉ do Hypit: o agente lê um vídeo viral e refaz o fluxo inteiro (fala, legenda, b-roll e efeitos) como projeto editável. Instalação, teste local sem API e o que aproveitar."><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-hypit/" 
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-hypit/" 
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-hypit/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#fde047; --sky:#697B93; --pro:#cbd5e1;
-    color-scheme:dark;
-  }
-  body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
-    color-scheme:light;
-  }
-  body.light .hero .glow{opacity:.5}
-  body.light pre{background:#0e0e14;color:#d6d6e0}
-  body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#fde047}
-  body.light .btn{background:#6C67BD}
-  body.light .step .b{background:#6C67BD}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
-  a{color:var(--amb);text-decoration:none}
-  code,pre{font-family:"JetBrains Mono",monospace}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-  .mut{color:var(--mut)} .amb{color:var(--amb)}
-  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
-  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
-  body.light nav{background:rgba(246,247,249,.85)}
-  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
-  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
-  nav .brand .emoji{font-size:1.25rem}
-  nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
-  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .pro:hover{filter:brightness(1.15)}
-  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
-  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
-  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
-  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
-  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
-  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
-  .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-  @media(max-width:1000px){nav .links a.sec{display:none}}
-  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.18),transparent 70%);pointer-events:none}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
-  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
-  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
-  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-  .hero figure img{width:100%;display:block}
-  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
-  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
-  section{padding:62px 0;border-bottom:1px solid var(--line)}
-  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
-  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
-  .grid{display:grid;gap:16px}
-  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
-  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .card h3{font-size:1.05rem;margin-bottom:.4em}
-  .card p{color:var(--mut);font-size:.92rem;margin:0}
-  .card pre{margin:.9em 0 0}
-  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
-  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
-  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
-  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
-  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
-  .step>div,.card{min-width:0}
-  p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-  .step h3{font-size:1.12rem;margin-bottom:.3em}
-  .step p{color:var(--mut);margin:.2em 0 .7em}
-  .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:560px}
-  @media(max-width:680px){.ex{grid-template-columns:1fr}}
-  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-  .ex figure img{width:100%;display:block}
-  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
-  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-  .phase:last-child{border:none}
-  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
-  .phase .d strong{display:block;margin-bottom:.2em}
-  .phase .d span{color:var(--mut);font-size:.92rem}
-  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
-  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
-</head>
-<body>
-
-<nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🎬</span> Hypit</a>
-  <span class="sep">|</span>
-  <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
-  </span>
-  <div class="links">
-    <a class="sec" href="#oque">O que é</a>
-    <a class="sec" href="#fluxo">Como funciona</a>
-    <a class="sec" href="#guia">Guia de uso</a>
-    <a class="sec" href="#limites">Limites</a>
-    <a class="sec" href="#roadmap">Para o ARCKHÉ</a>
-    <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-hypit" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-
-<header class="hero" id="top">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div>
-      <span class="chip">Vídeo com agentes · fork ARCKHÉ</span>
-      <h1>Clone o vídeo <span class="amb">viral</span>, nêo só o roteiro</h1>
-      <p class="lead">Você entrega um vídeo e o agente refaz o fluxo inteiro como projeto editável: fala, legenda, b-roll e efeitos.</p>
-      <div class="cta">
-        <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-hypit" target="_blank" rel="noopener">Ver no GitHub</a>
-      </div>
-    </div>
-    <figure><img src="../capa/capa.png" alt="Banner Hypit: clone o viral"></figure>
-  </div>
-</header>
-
-<section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
-  <p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animaçêo feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do ARCKHÉ.</p>
-</div></section>
-
-<section id="oque"><div class="wrap">
-  <span class="chip">O que é</span>
-  <h2>Um vídeo vira um projeto que se refaz</h2>
-  <p class="sub">Em vez de editar na linha do tempo, o agente escreve um arquivo de texto (SVML) que descreve o vídeo. Mudou a fala, o resto acompanha.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-hypit/guia/" alt="As seis partes do Hypit: referência, roteiro SVML, palavra-âncora, legenda karaokê, render local e variações" loading="lazy" style="width:100%;display:block"></figure>
-  <div class="grid g3">
-    <div class="card"><h3>🎯 Clona o sistema, nêo o texto</h3><p>O agente assiste à referência, transcreve com o tempo de cada palavra e anota por que cada corte, imagem e legenda aparece onde aparece.</p></div>
-    <div class="card"><h3>🔗 Eventos presos à palavra</h3><p>No roteiro, <code>@{trofeu} … @{/trofeu}</code> marca quando uma imagem entra e sai. Se a frase muda ou vira outro idioma, o tempo se ajusta sozinho.</p></div>
-    <div class="card"><h3>♻️ Uma base, muitas variações</h3><p>Troque o apresentador, o gancho, o produto ou a língua e renderize de novo, reaproveitando o material que nêo mudou.</p></div>
-  </div>
-</div></section>
-
-<section id="fluxo"><div class="wrap">
-  <span class="chip">Como funciona</span>
-  <h2>Da referência ao MP4</h2>
-  <p class="sub">O agente usa a skill <code>/hypit</code> para ler a referência e escrever o projeto; a CLI <code>hypit</code> confere e renderiza.</p>
-  <div class="flow">
-    <span>Vídeo de referência</span><span class="arr">→</span>
-    <span>Transcriçêo com tempo por palavra</span><span class="arr">→</span>
-    <span>Leitura do porquê funciona</span><span class="arr">→</span>
-    <span>Projeto SVML</span><span class="arr">→</span>
-    <span>hypit check</span><span class="arr">→</span>
-    <span>hypit build</span><span class="arr">→</span>
-    <span>final.video (MP4)</span>
-  </div>
-  <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>SVML</h3><p>Arquivo tipo HTML com roteiro, pedidos de imagem/voz/vídeo, clipes, legenda e componentes visuais.</p></div>
-    <div class="card"><h3>Componentes</h3><p>Pacotes de layout e movimento: placar de ranking, legenda karaokê, sticker de comentário, tela dividida de podcast.</p></div>
-    <div class="card"><h3>Runtime</h3><p>Define onde cada etapa roda: render HTML num Chrome sem janela + FFmpeg local, ou serviços de geraçêo externos.</p></div>
-  </div>
-</div></section>
-
-<section id="pre"><div class="wrap">
-  <span class="chip">Pré-requisitos</span>
-  <h2>O que precisa na máquina</h2>
-  <p class="sub">Para o teste local deste guia nada é pago. Testado em 15/10/2026 num servidor Linux ARM (NVIDIA GB10).</p>
-  <div class="grid g3">
-    <div class="card"><h3>Node 22.15+ e pnpm 10</h3><p>Usamos Node 24 e pnpm 10.33.</p><pre><span class="k">node</span> -v; <span class="k">pnpm</span> -v</pre></div>
-    <div class="card"><h3>FFmpeg</h3><p>Monta o vídeo final e lê as mídias.</p><pre><span class="k">ffmpeg</span> -version | head -1</pre></div>
-    <div class="card"><h3>Chrome sem janela</h3><p>Desenha os quadros. Em x86 o Hypit baixa o dele; em ARM aponte para o do Playwright (passo 4).</p><pre><span class="k">npx</span> playwright install chromium-headless-shell</pre></div>
-  </div>
-</div></section>
-
-<section id="guia"><div class="wrap">
-  <span class="chip">Guia de uso · passo a passo</span>
-  <h2>Do clone ao primeiro vídeo, sem API</h2>
-  <p class="sub">O exemplo <code>chat.svml</code> é uma animaçêo de chat de 8 s desenhada só em código. Nêo usa roteiro falado, IA de imagem nem vídeo de origem.</p>
-
-  <div class="step"><div class="b">1</div><div>
-    <h3>Clone e instale</h3>
-    <p>A instalaçêo só baixa pacotes JavaScript; nêo baixa navegador.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-hypit</span>
-<span class="k">cd</span> hypit
-<span class="k">pnpm install</span> --frozen-lockfile</pre>
-  </div></div>
-
-  <div class="step"><div class="b">2</div><div>
-    <h3>Compile os tipos e o componente do exemplo</h3>
-    <p>O componente <code>@example/chat-scene</code> é o que desenha as mensagens.</p>
-<pre><span class="k">pnpm</span> build:public-types
-<span class="k">pnpm</span> --filter @example/chat-scene build</pre>
-  </div></div>
-
-  <div class="step"><div class="b">3</div><div>
-    <h3>Confira o projeto</h3>
-    <p>O <code>check</code> valida o SVML e nêo chama nenhum serviço.</p>
-<pre><span class="k">node</span> bin/hypit.mjs check examples/semantic-composition/chat.svml \
-  --project examples/semantic-composition
-<span class="c"># ✓ Source is valid · Outputs 11</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">4</div><div>
-    <h3>Só em ARM: aponte o Chrome</h3>
-    <p>O Hypit tenta usar um Chrome x86 que nêo existe em ARM (erro <code>MANAGED_PROGRAM_DOWN</code>). Crie um runtime com <code>chromePath</code> para o headless ARM do Playwright. Em x86, pule este passo e use <code>hypit.runtime.json</code>.</p>
-<pre><span class="c"># examples/semantic-composition/hypit.runtime.arm.json</span>
-{
-  "format": "hypit.runtime-local@1",
-  "dataRoot": ".arckhe-hypit/runtimes/local",
-  "endpoints": {
-    "media.local": { "use": "@arckhe-hypit/media-local", "config": { "defaultConcurrency": 2 } },
-    "html.local": { "use": "@arckhe-hypit/provider-html-local", "config": { "workers": 2,
-      "chromePath": <span class="s">"~/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux-arm64/chrome-headless-shell"</span> } }
-  }
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{
+--bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+--txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#fde047; --sky:#697B93; 
+color-scheme:dark;
 }
-<span class="c"># troque ~ pelo caminho absoluto da sua pasta pessoal</span></pre>
-  </div></div>
+body.light{
+--bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+--txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; 
+color-scheme:light;
+}
+body.light .hero .glow{opacity:.5}
+body.light pre{background:#0e0e14;color:#d6d6e0}
+body.light pre .c{color:#8a8a98}
+body.light pre .k{color:#fde047}
+body.light .btn{background:#6C67BD}
+body.light .step .b{background:#6C67BD}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+a{color:var(--amb);text-decoration:none}
+code,pre{font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mut{color:var(--mut)} .amb{color:var(--amb)}
+.chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+body.light nav{background:rgba(246,247,249,.85)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+nav .brand .emoji{font-size:1.25rem}
+nav .sep{color:var(--mut);opacity:.45}
+nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .ARCKHÉ:hover{filter:brightness(1.15)}
 
-  <div class="step"><div class="b">5</div><div>
-    <h3>Renderize</h3>
-    <p>Aqui levou cerca de 10 s para 240 quadros.</p>
-<pre><span class="k">node</span> bin/hypit.mjs build examples/semantic-composition/chat.svrun \
-  --project examples/semantic-composition \
-  --runtime examples/semantic-composition/hypit.runtime.arm.json --follow
-<span class="c"># ✓ Build complete · Build bld_...</span></pre>
-  </div></div>
 
-  <div class="step"><div class="b">6</div><div>
-    <h3>Exporte o MP4</h3>
-    <p>Use o id do build que apareceu no passo anterior.</p>
-<pre><span class="k">node</span> bin/hypit.mjs get <span class="s">bld_...</span> --output final.video \
-  --project examples/semantic-composition --to chat.mp4
-<span class="c"># 540×960, 8 s, h264 + aac</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">7</div><div>
-    <h3>Peça ao agente</h3>
-    <p>Instale a skill no Claude Code ou no Codex e descreva o vídeo, com ou sem referência.</p>
-<pre><span class="k">npx skills add</span> hypit-ai/hypit -g
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
+nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
+.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+.tgl:hover{border-color:var(--amb)}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+@media(max-width:1000px){nav .links a.sec{display:none}}
+@media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.18),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+.hero figure img{width:100%;display:block}
+.resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+.resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+section{padding:62px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:1.05rem;margin-bottom:.4em}
+.card p{color:var(--mut);font-size:.92rem;margin:0}
+.card pre{margin:.9em 0 0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+.flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+.step>div,.card{min-width:0}
+p code,li code,td code{overflow-wrap:anywhere}
+.step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.12rem;margin-bottom:.3em}
+.step p{color:var(--mut);margin:.2em 0 .7em}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:560px}
+@media(max-width:680px){.ex{grid-template-columns:1fr}}
+.ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.ex figure img{width:100%;display:block}
+.ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+.phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.phase:last-child{border:none}
+.phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+.phase .d strong{display:block;margin-bottom:.2em}
+.phase .d span{color:var(--mut);font-size:.92rem}
+footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="#top"><span class="emoji">🎬</span> Hypit</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="#oque">O que é</a><a class="sec" href="#fluxo">Como funciona</a><a class="sec" href="#guia">Guia de uso</a><a class="sec" href="#limites">Limites</a><a class="sec" href="#roadmap">Para o ARCKHÉ</a><span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-hypit" target="_blank" rel="noopener">GitHub</a></div></div></nav><header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Vídeo com agentes · fork ARCKHÉ</span><h1>Clone o vídeo <span class="amb">viral</span>, não só o roteiro</h1><p class="lead">Você entrega um vídeo e o agente refaz o fluxo inteiro como projeto editável: fala, legenda, b-roll e efeitos.</p><div class="cta"><a class="btn" href="#guia">Começar o guia</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-hypit" target="_blank" rel="noopener">Ver no GitHub</a></div></div><figure><img src="../capa/capa.png" alt="Banner Hypit: clone o viral"></figure></div></header><section id="resumo" class="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>O Hypit é uma ferramenta de código aberto que ensina agentes como o Claude Code e o Codex a produzir vídeo. Você mostra um vídeo de referência e o agente monta um projeto com o mesmo jeito de funcionar: o roteiro, as imagens, a voz, a legenda e as animações, tudo amarrado às palavras faladas. Serve para quem faz vídeo curto e quer variações rápidas (outro apresentador, outro tema, outro idioma). Para rodar precisa de Node, pnpm e FFmpeg; as partes de vídeo e imagem gerados por IA usam serviços pagos, mas animação feita em código renderiza local, sem custo. Este é um fork do <a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a>, testado no servidor do ARCKHÉ.</p></div></section><section id="oque"><div class="wrap"><span class="chip">O que é</span><h2>Um vídeo vira um projeto que se refaz</h2><p class="sub">Em vez de editar na linha do tempo, o agente escreve um arquivo de texto (SVML) que descreve o vídeo. Mudou a fala, o resto acompanha.</p><figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-hypit/guia/" alt="As seis partes do Hypit: referência, roteiro SVML, palavra-âncora, legenda karaokê, render local e variações" loading="lazy" style="width:100%;display:block"></figure><div class="grid g3"><div class="card"><h3>🎯 Clona o sistema, não o texto</h3><p>O agente assiste à referência, transcreve com o tempo de cada palavra e anota por que cada corte, imagem e legenda aparece onde aparece.</p></div><div class="card"><h3>🔗 Eventos presos à palavra</h3><p>No roteiro, <code>@{trofeu} … @{/trofeu}</code> marca quando uma imagem entra e sai. Se a frase muda ou vira outro idioma, o tempo se ajusta sozinho.</p></div><div class="card"><h3>♻️ Uma base, muitas variações</h3><p>Troque o apresentador, o gancho, o produto ou a língua e renderize de novo, reaproveitando o material que não mudou.</p></div></div></div></section><section id="fluxo"><div class="wrap"><span class="chip">Como funciona</span><h2>Da referência ao MP4</h2><p class="sub">O agente usa a skill <code>/hypit</code> para ler a referência e escrever o projeto; a CLI <code>hypit</code> confere e renderiza.</p><div class="flow"><span>Vídeo de referência</span><span class="arr">→</span><span>Transcrição com tempo por palavra</span><span class="arr">→</span><span>Leitura do porquê funciona</span><span class="arr">→</span><span>Projeto SVML</span><span class="arr">→</span><span>hypit check</span><span class="arr">→</span><span>hypit build</span><span class="arr">→</span><span>final.video (MP4)</span></div><div class="grid g3" style="margin-top:26px"><div class="card"><h3>SVML</h3><p>Arquivo tipo HTML com roteiro, pedidos de imagem/voz/vídeo, clipes, legenda e componentes visuais.</p></div><div class="card"><h3>Componentes</h3><p>Pacotes de layout e movimento: placar de ranking, legenda karaokê, sticker de comentário, tela dividida de podcast.</p></div><div class="card"><h3>Runtime</h3><p>Define onde cada etapa roda: render HTML num Chrome sem janela + FFmpeg local, ou serviços de geração externos.</p></div></div></div></section><section id="pre"><div class="wrap"><span class="chip">Pré-requisitos</span><h2>O que precisa na máquina</h2><p class="sub">Para o teste local deste guia nada é pago. Testado em 15/10/2026 num servidor Linux ARM (NVIDIA GB10).</p><div class="grid g3"><div class="card"><h3>Node 22.15+ e pnpm 10</h3><p>Usamos Node 24 e pnpm 10.33.</p><pre><span class="k">node</span> -v; <span class="k">pnpm</span> -v</pre></div><div class="card"><h3>FFmpeg</h3><p>Monta o vídeo final e lê as mídias.</p><pre><span class="k">ffmpeg</span> -version | head -1</pre></div><div class="card"><h3>Chrome sem janela</h3><p>Desenha os quadros. Em x86 o Hypit baixa o dele; em ARM aponte para o do Playwright (passo 4).</p><pre><span class="k">npx</span> playwright install chromium-headless-shell</pre></div></div></div></section><section id="guia"><div class="wrap"><span class="chip">Guia de uso · passo a passo</span><h2>Do clone ao primeiro vídeo, sem API</h2><p class="sub">O exemplo <code>chat.svml</code> é uma animação de chat de 8 s desenhada só em código. Não usa roteiro falado, IA de imagem nem vídeo de origem.</p><div class="step"><div class="b">1</div><div><h3>Clone e instale</h3><p>A instalação só baixa pacotes JavaScript; não baixa navegador.</p><pre><span class="k">git clone</span><span class="s">https://github.com/linnoff88-dev/arckhe-hypit</span><span class="k">cd</span> hypit
+<span class="k">pnpm install</span> --frozen-lockfile</pre></div></div><div class="step"><div class="b">2</div><div><h3>Compile os tipos e o componente do exemplo</h3><p>O componente <code>@example/chat-scene</code> é o que desenha as mensagens.</p><pre><span class="k">pnpm</span> build:public-types
+<span class="k">pnpm</span> --filter @example/chat-scene build</pre></div></div><div class="step"><div class="b">3</div><div><h3>Confira o projeto</h3><p>O <code>check</code> valida o SVML e não chama nenhum serviço.</p><pre><span class="k">node</span> bin/hypit.mjs check examples/semantic-composition/chat.svml \
+--project examples/semantic-composition
+<span class="c"># ✓ Source is valid · Outputs 11</span></pre></div></div><div class="step"><div class="b">4</div><div><h3>Só em ARM: aponte o Chrome</h3><p>O Hypit tenta usar um Chrome x86 que não existe em ARM (erro <code>MANAGED_PROGRAM_DOWN</code>). Crie um runtime com <code>chromePath</code> para o headless ARM do Playwright. Em x86, pule este passo e use <code>hypit.runtime.json</code>.</p><pre><span class="c"># examples/semantic-composition/hypit.runtime.arm.json</span>
+{
+"format": "hypit.runtime-local@1",
+"dataRoot": ".arckhe-hypit/runtimes/local",
+"endpoints": {
+"media.local": { "use": "@arckhe-hypit/media-local", "config": { "defaultConcurrency": 2 } },
+"html.local": { "use": "@arckhe-hypit/provider-html-local", "config": { "workers": 2,
+"chromePath": <span class="s">"~/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux-arm64/chrome-headless-shell"</span> } }
+}
+}
+<span class="c"># troque ~ pelo caminho absoluto da sua pasta pessoal</span></pre></div></div><div class="step"><div class="b">5</div><div><h3>Renderize</h3><p>Aqui levou cerca de 10 s para 240 quadros.</p><pre><span class="k">node</span> bin/hypit.mjs build examples/semantic-composition/chat.svrun \
+--project examples/semantic-composition \
+--runtime examples/semantic-composition/hypit.runtime.arm.json --follow
+<span class="c"># ✓ Build complete · Build bld_...</span></pre></div></div><div class="step"><div class="b">6</div><div><h3>Exporte o MP4</h3><p>Use o id do build que apareceu no passo anterior.</p><pre><span class="k">node</span> bin/hypit.mjs get <span class="s">bld_...</span> --output final.video \
+--project examples/semantic-composition --to chat.mp4
+<span class="c"># 540×960, 8 s, h264 + aac</span></pre></div></div><div class="step"><div class="b">7</div><div><h3>Peça ao agente</h3><p>Instale a skill no Claude Code ou no Codex e descreva o vídeo, com ou sem referência.</p><pre><span class="k">npx skills add</span> hypit-ai/hypit -g
 <span class="c"># dentro do agente:</span>
 /hypit Clone este vídeo: /caminho/video.mp4 e troque o tema por ferramentas de IA
-/hypit Faça um vídeo de ranking que põe o ARCKHÉ AI no S tier</pre>
-  </div></div>
-</div></section>
-
-<section id="exemplos"><div class="wrap">
-  <span class="chip">Exemplos</span>
-  <h2>O que saiu no nosso teste</h2>
-  <p class="sub">Quadros do <code>chat.mp4</code> renderizado no servidor do ARCKHÉ, sem nenhuma chamada de API.</p>
-  <div class="ex">
-    <figure><img src="assets/ex1.jpg" alt="Quadro aos 2,5 s: primeiras mensagens do chat" loading="lazy"><figcaption>2,5 s: as mensagens chegam nos tempos definidos no SVML.</figcaption></figure>
-    <figure><img src="assets/ex2.jpg" alt="Quadro aos 6 s: quatro mensagens na tela" loading="lazy"><figcaption>6 s: a cena inteira é um componente HTML/CSS que continua editável.</figcaption></figure>
-  </div>
-  <p class="sub" style="margin-top:22px">Os exemplos virais do projeto original (ranking de futebol, podcast, entrevista de rua) custaram cerca de US$ 1 cada, em vídeo e imagem gerados por serviços pagos. Veja a pasta <a href="https://github.com/linnoff88-dev/arckhe-hypit/tree/main/examples" target="_blank" rel="noopener">examples/</a>.</p>
-</div></section>
-
-<section id="limites"><div class="wrap">
-  <span class="chip">Limites</span>
-  <h2>O que saber antes de usar</h2>
-  <p class="sub">O que pesamos ao testar.</p>
-  <div class="grid g3">
-    <div class="card"><h3>💳 Geraçêo é paga</h3><p>Os clones virais usam Seedance (vídeo), GPT Image (imagem) e Fish Audio ou ElevenLabs (voz), via conta própria em cada serviço. Sem eles, sobra o que é local: transcriçêo WhisperX, animaçêo em código e FFmpeg.</p></div>
-    <div class="card"><h3>📜 Licença com condições</h3><p>Apache 2.0 modificada: uso próprio, inclusive comercial, é livre. Oferecer como serviço para terceiros ou revender exige licença comercial, e nêo se pode tirar o nome e o logo da CLI. Os vídeos gerados sêo seus.</p></div>
-    <div class="card"><h3>🧩 Mais um motor</h3><p>É um motor de vídeo completo. Quem já usa HyperFrames ou outro motor pode aproveitar as ideias sem trocar de ferramenta.</p></div>
-  </div>
-</div></section>
-
-<section id="roadmap"><div class="wrap">
-  <span class="chip">Para o ARCKHÉ</span>
-  <h2>O que vamos estudar a partir dele</h2>
-  <p class="sub">Ideias anotadas para os motores de vídeo do ARCKHÉ. Nenhuma foi aplicada ainda.</p>
-  <div class="phase"><div class="tag">Ideia 1</div><div class="d"><strong>Deixa presa à palavra</strong><span>Marcar no roteiro onde cada imagem entra e sai, para o tempo acompanhar a fala e as traduções EN/ES.</span></div></div>
-  <div class="phase"><div class="tag">Ideia 2</div><div class="d"><strong>Leitura da referência</strong><span>O roteiro deles para entender por que um vídeo prende: cada elemento ligado à palavra que ele serve.</span></div></div>
-  <div class="phase"><div class="tag">Ideia 3</div><div class="d"><strong>Formatos prontos</strong><span>Ranking/tier list, podcast em tela dividida, entrevista de rua, talking head, short drama e demo narrada.</span></div></div>
-  <div class="phase"><div class="tag">Ideia 4</div><div class="d"><strong>Variações em lote</strong><span>Um vídeo base gerando vários ganchos e idiomas sem refazer o que nêo mudou.</span></div></div>
-</div></section>
-
-<footer>
-  <div class="wrap">
-    <div class="pill">TypeScript</div><div class="pill">SVML</div><div class="pill">Chrome headless</div><div class="pill">FFmpeg</div>
-    <p style="margin-top:18px">Hypit © 2026 Hypit.AI, licença Hypit Open Source · fork
-      <a href="https://github.com/linnoff88-dev/arckhe-hypit">linnoff88-dev/hypit</a> · original
-      <a href="https://github.com/hypit-ai/hypit">hypit-ai/hypit</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-  </div>
-</footer>
-
-<script>
-  (function(){
-    var KEY='hypit-theme';
-    var b=document.body, t=document.getElementById('themeToggle');
-    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
-    t.addEventListener('click',function(){
-      var light=b.classList.toggle('light');
-      t.textContent=light?'☀️':'🌙';
-      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+/hypit Faça um vídeo de ranking que põe o ARCKHÉ AI no S tier</pre></div></div></div></section><section id="exemplos"><div class="wrap"><span class="chip">Exemplos</span><h2>O que saiu no nosso teste</h2><p class="sub">Quadros do <code>chat.mp4</code> renderizado no servidor do ARCKHÉ, sem nenhuma chamada de API.</p><div class="ex"><figure><img src="assets/ex1.jpg" alt="Quadro aos 2,5 s: primeiras mensagens do chat" loading="lazy"><figcaption>2,5 s: as mensagens chegam nos tempos definidos no SVML.</figcaption></figure><figure><img src="assets/ex2.jpg" alt="Quadro aos 6 s: quatro mensagens na tela" loading="lazy"><figcaption>6 s: a cena inteira é um componente HTML/CSS que continua editável.</figcaption></figure></div><p class="sub" style="margin-top:22px">Os exemplos virais do projeto original (ranking de futebol, podcast, entrevista de rua) custaram cerca de US$ 1 cada, em vídeo e imagem gerados por serviços pagos. Veja a pasta <a href="https://github.com/linnoff88-dev/arckhe-hypit/tree/main/examples" target="_blank" rel="noopener">examples/</a>.</p></div></section><section id="limites"><div class="wrap"><span class="chip">Limites</span><h2>O que saber antes de usar</h2><p class="sub">O que pesamos ao testar.</p><div class="grid g3"><div class="card"><h3>💳 Geração é paga</h3><p>Os clones virais usam Seedance (vídeo), GPT Image (imagem) e Fish Audio ou ElevenLabs (voz), via conta própria em cada serviço. Sem eles, sobra o que é local: transcrição WhisperX, animação em código e FFmpeg.</p></div><div class="card"><h3>📜 Licença com condições</h3><p>Apache 2.0 modificada: uso próprio, inclusive comercial, é livre. Oferecer como serviço para terceiros ou revender exige licença comercial, e não se pode tirar o nome e o logo da CLI. Os vídeos gerados são seus.</p></div><div class="card"><h3>🧩 Mais um motor</h3><p>É um motor de vídeo completo. Quem já usa HyperFrames ou outro motor pode aproveitar as ideias sem trocar de ferramenta.</p></div></div></div></section><section id="roadmap"><div class="wrap"><span class="chip">Para o ARCKHÉ</span><h2>O que vamos estudar a partir dele</h2><p class="sub">Ideias anotadas para os motores de vídeo do ARCKHÉ. Nenhuma foi aplicada ainda.</p><div class="phase"><div class="tag">Ideia 1</div><div class="d"><strong>Deixa presa à palavra</strong><span>Marcar no roteiro onde cada imagem entra e sai, para o tempo acompanhar a fala e as traduções EN/ES.</span></div></div><div class="phase"><div class="tag">Ideia 2</div><div class="d"><strong>Leitura da referência</strong><span>O roteiro deles para entender por que um vídeo prende: cada elemento ligado à palavra que ele serve.</span></div></div><div class="phase"><div class="tag">Ideia 3</div><div class="d"><strong>Formatos prontos</strong><span>Ranking/tier list, podcast em tela dividida, entrevista de rua, talking head, short drama e demo narrada.</span></div></div><div class="phase"><div class="tag">Ideia 4</div><div class="d"><strong>Variações em lote</strong><span>Um vídeo base gerando vários ganchos e idiomas sem refazer o que não mudou.</span></div></div></div></section><footer><div class="wrap"><div class="pill">TypeScript</div><div class="pill">SVML</div><div class="pill">Chrome headless</div><div class="pill">FFmpeg</div><p style="margin-top:18px">Hypit © 2026 Hypit.AI, licença Hypit Open Source · fork
+<a href="https://github.com/linnoff88-dev/arckhe-hypit">linnoff88-dev/hypit</a> · original
+<a href="https://github.com/hypit-ai/hypit">hypit-ai/hypit</a> ·
+<a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
+(function(){
+var KEY='hypit-theme';
+var b=document.body, t=document.getElementById('themeToggle');
+try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+t.addEventListener('click',function(){
+var light=b.classList.toggle('light');
+t.textContent=light?'☀️':'🌙';
+try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+});
+})();
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  })();
-</script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
